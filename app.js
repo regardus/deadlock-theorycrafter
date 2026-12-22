@@ -73,8 +73,15 @@ function createItemSlots(box) {
 const itemSelects = createItemSlots(itemsBox);
 const enemySelects = createItemSlots(document.querySelector("#enemy-items"));
 
-
-const shopBox = document.querySelector("#shop");   
+function itemSearchText(key) {
+  const item = SHOP_ITEMS[key];
+  const stats = Object.keys(item)
+    .filter(k => k.startsWith("bonus") && item[k] !== 0)
+    .map(k => STAT_LABELS[k] ?? k);
+  return [item.name, ...(ITEM_KEYWORDS[key] ?? []), ...stats].join(" ").toLowerCase();
+}
+const shopBox = document.querySelector("#shop");
+const shopTiles = [];   
 
 for (const cat of ITEM_CATEGORIES) {
     for (const tier of ITEM_TIERS) {
@@ -91,6 +98,8 @@ for (const cat of ITEM_CATEGORIES) {
             img.src = ITEM_IMAGE_ROOT + ITEM_IMAGES[key];
             img.title = SHOP_ITEMS[key].name;
             img.className = "shop-tile";
+            img.dataset.search = itemSearchText(key);
+            shopTiles.push(img);
             img.style.backgroundColor = colors.bg;
             img.addEventListener("click", () => addItem(key));
             row.appendChild(img);
@@ -98,6 +107,15 @@ for (const cat of ITEM_CATEGORIES) {
         shopBox.appendChild(row);
     }
 }
+const searchBox = document.querySelector("#shop-search");
+
+searchBox.addEventListener("input", () => {
+  const words = searchBox.value.toLowerCase().trim().split(" ");
+  shopTiles.forEach(img => {
+    const matches = words.every(w => img.dataset.search.includes(w));
+    img.style.display = matches ? "" : "none";
+  });
+});
 const abilitiesBox = document.querySelector("#abilities");
 const abilityUI = [];
 
