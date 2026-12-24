@@ -378,262 +378,262 @@ const roster = {
 	abrams: new Hero({
 		name: "Abrams",
 		//Weapon Stats
-		baseBulletDamage: 3.6, pelletCount: 9, ammo: 9, bulletsPerSecond: 1.59, reloadTime: 0.353, bulletVelocity: 610,
+		baseBulletDamage: 3.78, pelletCount: 9, ammo: 9, bulletsPerSecond: 1.5873, reloadTime: 0.3525, bulletVelocity: 609.6,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 800, hpRegen: 1.5,
+		HP: 760, hpRegen: 1.5,
 		moveSpeed: 6.4, sprintSpeed: 1.6, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.1, boonLightMeleeScaling: 1.74, boonHeavyMeleeScaling: 4.03,
-		boonHPScaling: 49, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.105, boonLightMeleeScaling: 1.738, boonHeavyMeleeScaling: 4.0322,
+		boonHPScaling: 51, boonSpiritScaling: 1.1
 	}),
 
 	apollo: new Hero({
 		name: "Apollo",
 		//Weapon Stats
-		baseBulletDamage: 48.7, ammo: 15, bulletsPerSecond: 2.63, reloadTime: 2.5, bulletVelocity: 127,
+		baseBulletDamage: 19.24, ammo: 15, bulletsPerSecond: 2.6316, reloadTime: 2.5, bulletVelocity: 127,
 		meleeDamageLight: 63, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 770, hpRegen: 1,
+		HP: 730, hpRegen: 1,
 		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.825, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.91,
-		boonHPScaling: 45, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.866, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.9092,
+		boonHPScaling: 47, boonSpiritScaling: 1.1
 	}),
 
 	baba: new Hero({
 		// pellets always deal damage once per shot, so DPS = baseBulletDamage x bulletsPerSecond (do NOT multiply by pelletCount)
 		name: "Baba",
 		//Weapon Stats
-		baseBulletDamage: 8.8, pelletCount: 3, ammo: 15, bulletsPerSecond: 3.2258, reloadTime: 2.5, bulletVelocity: 177.8,
+		baseBulletDamage: 9.15, pelletCount: 3, ammo: 15, bulletsPerSecond: 3.2258, reloadTime: 2.5, bulletVelocity: 177.8,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2.5,
-		moveSpeed: 6.5, sprintSpeed: 1.6, dashSpeed: 14.7,
+		HP: 740, hpRegen: 2.5,
+		moveSpeed: 6.4, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 2, staminaCooldown: 4.5,
-		bulletResistance: -0.07, spiritResistance: 0.08,
+		bulletResistance: -0.04, spiritResistance: 0.08,
 		//Scaling Stats
-		boonWpnScaling: 0.41, boonLightMeleeScaling: 0.7, boonHeavyMeleeScaling: 1.624,
-		boonHPScaling: 45, boonSpiritScaling: 1.1,
-		spiritSpiritResistScaling: 0.001
+		boonWpnScaling: 0.431, boonLightMeleeScaling: 0.63, boonHeavyMeleeScaling: 1.4616,
+		boonHPScaling: 47, boonSpiritScaling: 1.1,
+		spiritSpiritResistScaling: 0.0002
 	}),
 
 	bebop: new Hero({
 		name: "Bebop",
 		//Weapon Stats
-		baseBulletDamage: 4.98, ammo: 66, bulletsPerSecond: 11.905, reloadTime: 2.35, bulletVelocity: 508,
+		baseBulletDamage: 5.18, ammo: 66, bulletsPerSecond: 11.905, reloadTime: 2.35, bulletVelocity: 508,
 		meleeDamageLight: 63, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 880, hpRegen: 2.5,
+		HP: 830, hpRegen: 2.5,
 		moveSpeed: 6.45, sprintSpeed: 4, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 5.5,
 		//Scaling Stats
-		boonWpnScaling: 0.115, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.9092,
-		boonHPScaling: 52, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.121, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.9092,
+		boonHPScaling: 55, boonSpiritScaling: 1.1,
 		boonBulletResistScaling: 0.003
 	}),
 
 	billy: new Hero({
 		name: "Billy",
 		//Weapon Stats
-		baseBulletDamage: 6.3, ammo: 30, bulletsPerSecond: 11.77, reloadTime: 2.9, bulletVelocity: 513.1,
+		baseBulletDamage: 6.55, ammo: 30, bulletsPerSecond: 11.765, reloadTime: 2.9, bulletVelocity: 513.1,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 820, hpRegen: 2,
+		HP: 775, hpRegen: 2,
 		moveSpeed: 7, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.127, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 53, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.133, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 55, boonSpiritScaling: 1.1
 	}),
 
 	calico: new Hero({
 		name: "Calico",
 		//Weapon Stats
-		baseBulletDamage: 1.84, pelletCount: 9, ammo: 12, bulletsPerSecond: 4.762, reloadTime: 2.6, bulletVelocity: 317.5,
+		baseBulletDamage: 1.91, pelletCount: 9, ammo: 12, bulletsPerSecond: 4.7619, reloadTime: 2.6, bulletVelocity: 317.5,
 		meleeDamageLight: 63, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 2,
+		HP: 695, hpRegen: 2,
 		moveSpeed: 6.8, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.043, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.91,
-		boonHPScaling: 37, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.045, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.9092,
+		boonHPScaling: 39, boonSpiritScaling: 1.1
 	}),
 
 	celeste: new Hero({
 		name: "Celeste",
 		//Weapon Stats
-		baseBulletDamage: 18, ammo: 8, bulletsPerSecond: 1.724, reloadTime: 2, bulletVelocity: 50,
+		baseBulletDamage: 18.72, ammo: 8, bulletsPerSecond: 1.7241, reloadTime: 2, bulletVelocity: 50,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 690, hpRegen: 1,
+		HP: 655, hpRegen: 1,
 		moveSpeed: 6.2, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 4, staminaCooldown: 5.3,
 		//Scaling Stats
-		boonWpnScaling: 0.82, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 33, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.861, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 35, boonSpiritScaling: 1.1
 	}),
 
 	deadmanDanny: new Hero({
 		// need to add a charged weapon damage
 		name: "Deadman Danny",
 		//Weapon Stats
-		baseBulletDamage: 5.5, ammo: 27, bulletsPerSecond: 9.5238, reloadTime: 2.25, bulletVelocity: 660.4,
+		baseBulletDamage: 15.6, ammo: 14, bulletsPerSecond: 4, reloadTime: 3.2, bulletVelocity: 177.8,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 3.25,
-		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
-		stamina: 3, staminaCooldown: 4.5,
+		HP: 695, hpRegen: 3.25,
+		moveSpeed: 6.4, sprintSpeed: 1.6, dashSpeed: 16.1,
+		stamina: 3, staminaCooldown: 5,
 		//Scaling Stats
-		boonWpnScaling: 0.42, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
-		boonHPScaling: 39, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.441, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 41, boonSpiritScaling: 1.1
 	}),
 
 	doorman: new Hero({
 		name: "The Doorman",
 		//Weapon Stats
-		baseBulletDamage: 24, ammo: 8, bulletsPerSecond: 1.5873, reloadTime: 2.4, bulletVelocity: 203.2,
+		baseBulletDamage: 24.96, ammo: 8, bulletsPerSecond: 1.5873, reloadTime: 2.4, bulletVelocity: 203.2,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 755, hpRegen: 1,
+		HP: 715, hpRegen: 1,
 		moveSpeed: 7.9, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 1.25, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
-		boonHPScaling: 42, boonSpiritScaling: 1.1
+		boonWpnScaling: 1.313, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 44, boonSpiritScaling: 1.1
 	}),
 
 	drifter: new Hero({
 		// pellets always deal damage once per shot, so DPS = baseBulletDamage x bulletsPerSecond (do NOT multiply by pelletCount)
 		name: "Drifter",
 		//Weapon Stats
-		baseBulletDamage: 19.5, pelletCount: 3, ammo: 12, bulletsPerSecond: 2.2676, reloadTime: 2.444, bulletVelocity: 508,
+		baseBulletDamage: 20.9, pelletCount: 3, ammo: 12, bulletsPerSecond: 2.2676, reloadTime: 2.444, bulletVelocity: 508,
 		meleeDamageLight: 51.5, meleeDamageHeavy: 120,
 		//Vitality Stats
-		HP: 755, hpRegen: 3.5,
+		HP: 715, hpRegen: 3.5,
 		moveSpeed: 6.9, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.49, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6816,
-		boonHPScaling: 41, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.515, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6816,
+		boonHPScaling: 43, boonSpiritScaling: 1.1
 	}),
 
 	dynamo: new Hero({
 		name: "Dynamo",
 		//Weapon Stats
-		baseBulletDamage: 12.6, ammo: 20, bulletsPerSecond: 3.8095, reloadTime: 2.35, bulletVelocity: 320,
+		baseBulletDamage: 13.1, ammo: 20, bulletsPerSecond: 3.8095, reloadTime: 2.35, bulletVelocity: 320,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 880, hpRegen: 1.75,
+		HP: 830, hpRegen: 1.75,
 		moveSpeed: 6.7, sprintSpeed: 1.6, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.5, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
-		boonHPScaling: 61, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.525, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 64, boonSpiritScaling: 1.1,
 		boonBulletResistScaling: 0.00625
 	}),
 
 	graves: new Hero({
 		name: "Graves",
 		//Weapon Stats
-		baseBulletDamage: 3.6, ammo: 40, bulletsPerSecond: 9.804, reloadTime: 2.8, bulletVelocity: 635,
+		baseBulletDamage: 3.74, ammo: 40, bulletsPerSecond: 9.3023, reloadTime: 2.8, bulletVelocity: 635,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 1, bulletLifesteal: 0.08,
-		moveSpeed: 7, sprintSpeed: 2.2, dashSpeed: 14.7,
+		HP: 695, hpRegen: 1, bulletLifesteal: 0.08,
+		moveSpeed: 6.5, sprintSpeed: 2.2, dashSpeed: 14.7,
 		stamina: 2, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.054, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 35, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.055, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 37, boonSpiritScaling: 1.1
 	}),
 
 	greyTalon: new Hero({
 		name: "Grey Talon",
 		//Weapon Stats
-		baseBulletDamage: 23.51, ammo: 17, bulletsPerSecond: 1.667, reloadTime: 2.35, bulletVelocity: 495.3,
+		baseBulletDamage: 24.45, ammo: 17, bulletsPerSecond: 1.6667, reloadTime: 2.35, bulletVelocity: 495.3,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 1.5,
+		HP: 740, hpRegen: 1.5,
 		moveSpeed: 6.3, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 4, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.85, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 38, boonSpiritScaling: 1.6,
+		boonWpnScaling: 0.893, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 40, boonSpiritScaling: 1.6,
 		spiritBulletDamageScaling: 0.08, spiritMoveSpeedScaling: 0.0084
 	}),
 
 	haze: new Hero({
 		name: "Haze",
 		//Weapon Stats
-		baseBulletDamage: 5.26, ammo: 25, bulletsPerSecond: 9.524, reloadTime: 2.35, bulletVelocity: 762,
+		baseBulletDamage: 5.26, ammo: 25, bulletsPerSecond: 9.5238, reloadTime: 2.35, bulletVelocity: 762,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 2,
+		HP: 695, hpRegen: 2,
 		moveSpeed: 8.2, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.143, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 33, boonSpiritScaling: 0.5,
+		boonWpnScaling: 0.143, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 35, boonSpiritScaling: 0.5,
 		spiritAmmoScaling: 0.5
 	}),
 
 	holliday: new Hero({
 		name: "Holliday",
 		//Weapon Stats
-		baseBulletDamage: 19.7, ammo: 10, bulletsPerSecond: 2.1164, reloadTime: 2.75, bulletVelocity: 1156,
+		baseBulletDamage: 19.7, ammo: 8, bulletsPerSecond: 2.1164, reloadTime: 2.75, bulletVelocity: 1156,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
+		HP: 740, hpRegen: 2,
 		moveSpeed: 8.2, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 2, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 1.144, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
-		boonHPScaling: 43, boonSpiritScaling: 1.1
+		boonWpnScaling: 1.05, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 45, boonSpiritScaling: 1.1
 	}),
 
 	infernus: new Hero({
 		name: "Infernus",
 		//Weapon Stats
-		baseBulletDamage: 5.5, ammo: 27, bulletsPerSecond: 9.524, reloadTime: 2.25, bulletVelocity: 660.4,
+		baseBulletDamage: 5.72, ammo: 27, bulletsPerSecond: 9.5238, reloadTime: 2.25, bulletVelocity: 660.4,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 830, hpRegen: 2,
+		HP: 785, hpRegen: 2,
 		moveSpeed: 6.7, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.088, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 39, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.092, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 41, boonSpiritScaling: 1.1
 	}),
 
 	ivy: new Hero({
 		name: "Ivy",
 		//Weapon Stats
-		baseBulletDamage: 4.45, ammo: 33, bulletsPerSecond: 13.61, reloadTime: 2.444, bulletVelocity: 571.5,
+		baseBulletDamage: 4.63, ammo: 33, bulletsPerSecond: 13.605, reloadTime: 2.444, bulletVelocity: 571.5,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 755, hpRegen: 2,
+		HP: 715, hpRegen: 2,
 		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 4, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.08, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 45, boonSpiritScaling: 1.2
+		boonWpnScaling: 0.084, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 44, boonSpiritScaling: 1.2
 	}),
 
 	kelvin: new Hero({
 		name: "Kelvin",
 		//Weapon Stats
-		baseBulletDamage: 18.6, ammo: 14, bulletsPerSecond: 3.81, reloadTime: 2.585, bulletVelocity: 160,
+		baseBulletDamage: 18.6, ammo: 14, bulletsPerSecond: 3.8095, reloadTime: 2.585, bulletVelocity: 160,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 880, hpRegen: 1,
-		moveSpeed: 6.7, sprintSpeed: 1.1, dashSpeed: 13.9,
+		HP: 830, hpRegen: 1,
+		moveSpeed: 6.5, sprintSpeed: 1.1, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 5.5,
 		//Scaling Stats
-		boonWpnScaling: 0.418, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 60, boonSpiritScaling: 1.3,
+		boonWpnScaling: 0.439, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 63, boonSpiritScaling: 1.3,
 		boonSpiritResistScaling: 0.00625
 	}),
 
@@ -643,114 +643,115 @@ const roster = {
 		baseBulletDamage: 20.7, ammo: 9, bulletsPerSecond: 2.1164, reloadTime: 2.585, bulletVelocity: 828,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 880, hpRegen: 1,
+		HP: 830, hpRegen: 1,
 		moveSpeed: 6.3, sprintSpeed: 2.4, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 1, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
-		boonHPScaling: 51, boonSpiritScaling: 1.1
+		boonWpnScaling: 1.05, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 54, boonSpiritScaling: 1.1
 	}),
 
 	lash: new Hero({
 		// burst fire: 3 rounds per burst
 		name: "Lash",
 		//Weapon Stats
-		baseBulletDamage: 8.46, ammo: 29, bulletsPerSecond: 5.831, reloadTime: 2.35, bulletVelocity: 635,
+		baseBulletDamage: 8.8, ammo: 29, bulletsPerSecond: 5.8309, reloadTime: 2.35, bulletVelocity: 635,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
+		HP: 740, hpRegen: 2,
 		moveSpeed: 7.2, sprintSpeed: 2.1, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		spiritResistance: 0.1,
 		//Scaling Stats
-		boonWpnScaling: 0.31, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 50, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.326, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 52, boonSpiritScaling: 1.1
 	}),
 
 	mcginnis: new Hero({
 		// minigun spins up: 4.762 bullets/sec at start, 11.9 at max spin (bulletsPerSecond below is the start value)
 		name: "McGinnis",
 		//Weapon Stats
-		baseBulletDamage: 6.08, ammo: 66, bulletsPerSecond: 4.7619, reloadTime: 3.29, bulletVelocity: 650,
+		baseBulletDamage: 6.32, ammo: 66, bulletsPerSecond: 4.7619, reloadTime: 3.29, bulletVelocity: 650,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
+		HP: 740, hpRegen: 2,
 		moveSpeed: 6.7, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 2, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.171, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
-		boonHPScaling: 52, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.18, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 54, boonSpiritScaling: 1.1,
 		boonSpiritResistScaling: 0.0035
 	}),
 
 	mina: new Hero({
 		name: "Mina",
 		//Weapon Stats
-		baseBulletDamage: 7.31, ammo: 12, bulletsPerSecond: 3.968, reloadTime: 1.7, bulletVelocity: 762,
+		baseBulletDamage: 7.6, ammo: 12, bulletsPerSecond: 3.9683, reloadTime: 1.7, bulletVelocity: 762,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 660, hpRegen: 2,
+		HP: 630, hpRegen: 1.5,
 		moveSpeed: 6.5, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 2, staminaCooldown: 4.2,
+		debuffResistance: -0.08,
 		//Scaling Stats
-		boonWpnScaling: 0.275, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 27, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.289, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 29, boonSpiritScaling: 1.1
 	}),
 
 	mirage: new Hero({
 		name: "Mirage",
 		//Weapon Stats
-		baseBulletDamage: 14.8, ammo: 16, bulletsPerSecond: 2.721, reloadTime: 2.6, bulletVelocity: 828,
+		baseBulletDamage: 15.39, ammo: 16, bulletsPerSecond: 2.7211, reloadTime: 2.6, bulletVelocity: 828,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 1.5,
+		HP: 695, hpRegen: 1.5,
 		moveSpeed: 7, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.3, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 45, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.315, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 47, boonSpiritScaling: 1.1
 	}),
 
 	moAndKrill: new Hero({
 		name: "Mo & Krill",
 		//Weapon Stats
-		baseBulletDamage: 2.82, pelletCount: 4, ammo: 20, bulletsPerSecond: 5.291, reloadTime: 2.82, bulletVelocity: 320,
+		baseBulletDamage: 2.93, pelletCount: 4, ammo: 25, bulletsPerSecond: 5.291, reloadTime: 2.82, bulletVelocity: 320,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 930, hpRegen: 1,
+		HP: 880, hpRegen: 1,
 		moveSpeed: 8, sprintSpeed: 1.6, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.0847, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 65, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.0925, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 68, boonSpiritScaling: 0.6
 	}),
 
 	nurseHarrow: new Hero({
 		name: "Nurse Harrow",
 		//Weapon Stats
-		baseBulletDamage: 5.5, ammo: 27, bulletsPerSecond: 9.524, reloadTime: 2.25, bulletVelocity: 660.4,
+		baseBulletDamage: 15.02, ammo: 11, bulletsPerSecond: 2.6316, reloadTime: 1.9, bulletVelocity: 355.6,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
-		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
+		HP: 695, hpRegen: 0,
+		moveSpeed: 6.8, sprintSpeed: 2.5, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.425, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 31, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.39308, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 34, boonSpiritScaling: 1.1
 	}),
 
 	paige: new Hero({
 		name: "Paige",
 		//Weapon Stats
-		baseBulletDamage: 35, ammo: 14, bulletsPerSecond: 2, reloadTime: 2.5, bulletVelocity: 43.43,
+		baseBulletDamage: 33.28, ammo: 14, bulletsPerSecond: 2, reloadTime: 2.5, bulletVelocity: 43.43,
 		meleeDamageLight: 42, meleeDamageHeavy: 120,
 		//Vitality Stats
-		HP: 680, hpRegen: 2,
+		HP: 650, hpRegen: 2,
 		moveSpeed: 6.9, sprintSpeed: 3.5, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.52, boonLightMeleeScaling: 1.2, boonHeavyMeleeScaling: 3.43,
-		boonHPScaling: 31, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.641, boonLightMeleeScaling: 1.2, boonHeavyMeleeScaling: 3.4286,
+		boonHPScaling: 33, boonSpiritScaling: 1.1,
 		spiritHeavyMeleeScaling: 0.45
 	}),
 
@@ -758,102 +759,103 @@ const roster = {
 		// burst fire: 5 rounds per burst
 		name: "Paradox",
 		//Weapon Stats
-		baseBulletDamage: 6.8, ammo: 40, bulletsPerSecond: 7.559, reloadTime: 2.585, bulletVelocity: 525,
+		baseBulletDamage: 7.07, ammo: 40, bulletsPerSecond: 7.5586, reloadTime: 2.585, bulletVelocity: 525,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 1,
+		HP: 695, hpRegen: 1,
 		moveSpeed: 6.7, sprintSpeed: 1.6, dashSpeed: 16.1,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.26, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 46, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.273, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 48, boonSpiritScaling: 1.1
 	}),
 
 	pocket: new Hero({
 		name: "Pocket",
 		//Weapon Stats
-		baseBulletDamage: 4.28, pelletCount: 7, ammo: 11, bulletsPerSecond: 1.905, reloadTime: 2.82, bulletVelocity: 558.8,
+		baseBulletDamage: 4.45, pelletCount: 7, ammo: 11, bulletsPerSecond: 1.9048, reloadTime: 2.82, bulletVelocity: 558.8,
 		meleeDamageLight: 60, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 1,
+		HP: 740, hpRegen: 1,
 		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		spiritResistance: -0.15,
 		//Scaling Stats
-		boonWpnScaling: 0.14, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.05,
-		boonHPScaling: 36, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.147, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.0547,
+		boonHPScaling: 38, boonSpiritScaling: 1.1
 	}),
 
 	ratKing: new Hero({
 		name: "Rat King",
 		//Weapon Stats
-		baseBulletDamage: 6, pelletCount: 2, ammo: 24, bulletsPerSecond: 5, reloadTime: 2.8, bulletVelocity: 203.2,
+		baseBulletDamage: 5.8, pelletCount: 2, ammo: 26, bulletsPerSecond: 5, reloadTime: 2.8, bulletVelocity: 203.2,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 800, hpRegen: 2, lifestealEffectiveness:0.75,
+		HP: 760, hpRegen: 2, lifestealEffectiveness:0.75,
 		moveSpeed: 6.8, sprintSpeed: 1.6, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 3.802,
 		//Scaling Stats
-		boonWpnScaling: 0.18, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 50, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.151, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 52, boonSpiritScaling: 1.1
 	}),
 
 	rem: new Hero({
 		name: "Rem",
 		//Weapon Stats
-		baseBulletDamage: 16, ammo: 13, bulletsPerSecond: 3.846, reloadTime: 2, bulletVelocity: 160,
+		baseBulletDamage: 16.64, ammo: 13, bulletsPerSecond: 3.8462, reloadTime: 2, bulletVelocity: 160,
 		meleeDamageLight: 58, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 680, hpRegen: 2,
+		HP: 650, hpRegen: 2,
 		moveSpeed: 7.2, sprintSpeed: 4, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
+		meleeResistance: -0.05,
 		//Scaling Stats
-		boonWpnScaling: 0.34, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.16,
-		boonHPScaling: 28, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.357, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.16,
+		boonHPScaling: 30, boonSpiritScaling: 1.1
 	}),
 
 	seven: new Hero({
 		// burst fire: 3 rounds per burst
 		name: "Seven",
 		//Weapon Stats
-		baseBulletDamage: 10.8, ammo: 29, bulletsPerSecond: 5.831, reloadTime: 2.35, bulletVelocity: 635,
+		baseBulletDamage: 11.23, ammo: 29, bulletsPerSecond: 5.8309, reloadTime: 2.35, bulletVelocity: 635,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 1,
+		HP: 695, hpRegen: 1,
 		moveSpeed: 6.7, sprintSpeed: 1.8, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.24, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 41, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.252, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 43, boonSpiritScaling: 1.1
 	}),
 
 	shiv: new Hero({
 		// alt fire: 4.53 dmg / +0.24 per boon
 		name: "Shiv",
 		//Weapon Stats
-		baseBulletDamage: 4.8, pelletCount: 6, ammo: 10, bulletsPerSecond: 1.814, reloadTime: 2.8, bulletVelocity: 609.6,
+		baseBulletDamage: 4.99, pelletCount: 6, ammo: 10, bulletsPerSecond: 1.8141, reloadTime: 2.8, bulletVelocity: 609.6,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 830, hpRegen: 2,
+		HP: 785, hpRegen: 2,
 		moveSpeed: 6.5, sprintSpeed: 1.6, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 6,
 		//Scaling Stats
-		boonWpnScaling: 0.165, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 46, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.173, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 48, boonSpiritScaling: 1.1
 	}),
 
 	silver: new Hero({
 		name: "Silver",
 		//Weapon Stats
-		baseBulletDamage: 5.1, pelletCount: 7, ammo: 7, bulletsPerSecond: 1.177, reloadTime: 0.3, bulletVelocity: 812.8,
+		baseBulletDamage: 5.3, pelletCount: 7, ammo: 7, bulletsPerSecond: 1.1765, reloadTime: 0.3, bulletVelocity: 812.8,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 830, hpRegen: 2.5,
+		HP: 785, hpRegen: 3,
 		moveSpeed: 6.7, sprintSpeed: 2.5, dashSpeed: 14.7,
 		stamina: 2, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.117, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 31, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.123, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 33, boonSpiritScaling: 1.1
 	}),
 
 	silverTransformed: new Hero({
@@ -862,72 +864,72 @@ const roster = {
 		baseBulletDamage: 25, ammo: 12, bulletsPerSecond: 2, reloadTime: 1.5, bulletVelocity: 254,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 955, hpRegen: 2.5,
+		HP: 910, hpRegen: 3,
 		moveSpeed: 8.2, sprintSpeed: 2.5, dashSpeed: 14.7,
 		stamina: 2, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.774, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 46, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.8122, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 48, boonSpiritScaling: 1.1
 	}),
 
 	sinclair: new Hero({
 		// burst fire: 2 rounds per burst
 		name: "Sinclair",
 		//Weapon Stats
-		baseBulletDamage: 16.5, ammo: 16, bulletsPerSecond: 2.721, reloadTime: 2.5, bulletVelocity: 300,
+		baseBulletDamage: 17.16, ammo: 16, bulletsPerSecond: 2.7211, reloadTime: 2.5, bulletVelocity: 300,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 1,
+		HP: 695, hpRegen: 1,
 		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.55, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 38, boonSpiritScaling: 1.3,
+		boonWpnScaling: 0.578, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 40, boonSpiritScaling: 1.3,
 		spiritMoveSpeedScaling: 0.0138
 	}),
 
 	solomon: new Hero({
 		name: "Solomon",
 		//Weapon Stats
-		baseBulletDamage: 5.5, ammo: 27, bulletsPerSecond: 9.524, reloadTime: 2.25, bulletVelocity: 660.4,
+		baseBulletDamage: 26, ammo: 8, bulletsPerSecond: 2, reloadTime: 3, bulletVelocity: 355.6,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
-		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
-		stamina: 3, staminaCooldown: 4.5,
+		HP: 740, hpRegen: 2,
+		moveSpeed: 6.7, sprintSpeed: 3.25, dashSpeed: 13.9,
+		stamina: 2, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.4, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 38, boonSpiritScaling: 1.1, spiritBulletDamageScaling: 0.14
+		boonWpnScaling: 0.42, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 42, boonSpiritScaling: 1.1, spiritBulletDamageScaling: 0.14
 	}),
 
 	venator: new Hero({
 		name: "Venator",
 		//Weapon Stats
-		baseBulletDamage: 8, ammo: 33, bulletsPerSecond: 7.937, reloadTime: 2.8, bulletVelocity: 1588,
+		baseBulletDamage: 8, ammo: 33, bulletsPerSecond: 7.9365, reloadTime: 2.8, bulletVelocity: 1588,
 		meleeDamageLight: 50, meleeDamageHeavy: 125,
 		//Vitality Stats
-		HP: 820, hpRegen: 2,
+		HP: 775, hpRegen: 2,
 		moveSpeed: 6.4, sprintSpeed: 1, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
 		boonWpnScaling: 0.27, boonLightMeleeScaling: 1.7, boonHeavyMeleeScaling: 4.25,
-		boonHPScaling: 43, boonSpiritScaling: 1.1,
-		spiritBulletResistScaling: 0.00122, spiritSpiritResistScaling: 0.00122
+		boonHPScaling: 45, boonSpiritScaling: 1.1,
+		spiritBulletResistScaling: 0.0012178, spiritSpiritResistScaling: 0.0012178
 	}),
 
 	victor: new Hero({
 		// weapon spins up: 5.051 bullets/sec at start, 5.848 at max spin (bulletsPerSecond below is the start value)
 		name: "Victor",
 		//Weapon Stats
-		baseBulletDamage: 12, ammo: 24, bulletsPerSecond: 5.051, reloadTime: 2.4, bulletVelocity: 203.2,
+		baseBulletDamage: 12.48, ammo: 24, bulletsPerSecond: 5.0505, reloadTime: 2.4, bulletVelocity: 203.2,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 800, hpRegen: 1.5,
+		HP: 760, hpRegen: 1.5,
 		moveSpeed: 6.3, sprintSpeed: 1.1, dashSpeed: 13.9,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.26, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 34, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.273, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 36, boonSpiritScaling: 1.1,
 		spiritHPRegenScaling: 0.08
 	}),
 
@@ -937,56 +939,56 @@ const roster = {
 		baseBulletDamage: 12.33, ammo: 19, bulletsPerSecond: 4.329, reloadTime: 2.914, bulletVelocity: 660,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 755, hpRegen: 2,
+		HP: 715, hpRegen: 2,
 		moveSpeed: 7.9, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 2, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.495, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 28, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.495, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 30, boonSpiritScaling: 1.1,
 		spiritBulletDamageScaling: 0.022
 	}),
 
 	violet: new Hero({
 		name: "Violet",
 		//Weapon Stats
-		baseBulletDamage: 5.5, ammo: 27, bulletsPerSecond: 9.524, reloadTime: 2.25, bulletVelocity: 660.4,
+		baseBulletDamage: 31.2, ammo: 15, bulletsPerSecond: 1.5385, reloadTime: 2.7, bulletVelocity: 495.3,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
-		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
+		HP: 675, hpRegen: 2,
+		moveSpeed: 6.9, sprintSpeed: 2.5, dashSpeed: 16.1,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.55, boonLightMeleeScaling: 1.2, boonHeavyMeleeScaling: 2.78,
-		boonHPScaling: 34, boonSpiritScaling: 1.1
+		boonWpnScaling: 0.578, boonLightMeleeScaling: 1.2, boonHeavyMeleeScaling: 2.784,
+		boonHPScaling: 36, boonSpiritScaling: 1.1
 	}),
 
 	viscous: new Hero({
 		// alt fire: 42 dmg / +1.44 per boon
 		name: "Viscous",
 		//Weapon Stats
-		baseBulletDamage: 10.34, ammo: 20, bulletsPerSecond: 4.762, reloadTime: 2.5, bulletVelocity: 254,
+		baseBulletDamage: 10.75, ammo: 20, bulletsPerSecond: 4.7619, reloadTime: 2.5, bulletVelocity: 254,
 		meleeDamageLight: 63, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
+		HP: 740, hpRegen: 2,
 		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.36, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.91,
-		boonHPScaling: 45, boonSpiritScaling: 1.3
+		boonWpnScaling: 0.378, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 2.9092,
+		boonHPScaling: 47, boonSpiritScaling: 1.3
 	}),
 
 	vyper: new Hero({
 		name: "Vyper",
 		//Weapon Stats
-		baseBulletDamage: 6.58, ammo: 24, bulletsPerSecond: 14.29, reloadTime: 1.6, bulletVelocity: 411.5,
+		baseBulletDamage: 6.58, ammo: 24, bulletsPerSecond: 14.286, reloadTime: 1.6, bulletVelocity: 411.5,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 780, hpRegen: 2,
+		HP: 740, hpRegen: 2,
 		moveSpeed: 6.9, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 4, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.178, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 35, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.187, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 37, boonSpiritScaling: 1.1,
 		spiritMoveSpeedScaling: 0.0138
 	}),
 
@@ -994,30 +996,30 @@ const roster = {
 		// spiritBulletsPerSecScaling is flat bullets/sec per spirit power (0.008 / 3.81 base = ~0.21% fire rate per spirit)
 		name: "Warden",
 		//Weapon Stats
-		baseBulletDamage: 17.34, ammo: 17, bulletsPerSecond: 3.81, reloadTime: 2.914, bulletVelocity: 290,
+		baseBulletDamage: 17.34, ammo: 17, bulletsPerSecond: 3.8095, reloadTime: 2.914, bulletVelocity: 290,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 805, hpRegen: 2,
+		HP: 765, hpRegen: 2,
 		moveSpeed: 6.3, sprintSpeed: 1.6, dashSpeed: 14.7,
-		stamina: 3, staminaCooldown: 4.5,
+		stamina: 3, staminaCooldown: 5.25,
 		//Scaling Stats
-		boonWpnScaling: 0.25, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 60, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.25, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 67, boonSpiritScaling: 1.1,
 		spiritBulletsPerSecScaling: 0.008
 	}),
 
 	wraith: new Hero({
 		name: "Wraith",
 		//Weapon Stats
-		baseBulletDamage: 5.64, ammo: 52, bulletsPerSecond: 10.58, reloadTime: 2.82, bulletVelocity: 571.5,
+		baseBulletDamage: 5.64, ammo: 52, bulletsPerSecond: 10.582, reloadTime: 2.82, bulletVelocity: 571.5,
 		meleeDamageLight: 50, meleeDamageHeavy: 116,
 		//Vitality Stats
-		HP: 730, hpRegen: 2,
-		moveSpeed: 7.2, sprintSpeed: 1.6, dashSpeed: 14.7,
+		HP: 695, hpRegen: 1,
+		moveSpeed: 6.8, sprintSpeed: 1.2, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.14, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.67,
-		boonHPScaling: 35, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.14, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6656,
+		boonHPScaling: 37, boonSpiritScaling: 1.1,
 		spiritSprintSpeedScaling: 0.05
 	}),
 
@@ -1025,15 +1027,15 @@ const roster = {
 		// alt fire: 50 dmg / +0.7 per boon
 		name: "Yamato",
 		//Weapon Stats
-		baseBulletDamage: 5.31, pelletCount: 5, ammo: 12, bulletsPerSecond: 2.38, reloadTime: 2.44, bulletVelocity: 254,
+		baseBulletDamage: 5.52, pelletCount: 5, ammo: 12, bulletsPerSecond: 2.381, reloadTime: 2.444, bulletVelocity: 254,
 		meleeDamageLight: 55, meleeDamageHeavy: 128,
 		//Vitality Stats
-		HP: 730, hpRegen: 1,
+		HP: 695, hpRegen: 1,
 		moveSpeed: 8.2, sprintSpeed: 1.6, dashSpeed: 14.7,
 		stamina: 3, staminaCooldown: 4.5,
 		//Scaling Stats
-		boonWpnScaling: 0.154, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.68,
-		boonHPScaling: 45, boonSpiritScaling: 1.1,
+		boonWpnScaling: 0.162, boonLightMeleeScaling: 1.58, boonHeavyMeleeScaling: 3.6771,
+		boonHPScaling: 47, boonSpiritScaling: 1.1,
 		spiritAmmoScaling: 0.15
 	})
 };
@@ -1051,12 +1053,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ cooldown: -20 },   // T1
 				{ duration: 2 },   // T2
-				{ damage: 18, spiritScaling: 0.12, radius: 2 }   // T3
+				{ damage: 22, spiritScaling: 0.12, radius: 2 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -20 Ability Cooldown",
 				"T2: +2 Ability Duration",
-				"T3: +18 DPS, +0.12 DPS spirit scaling, +2m Radius"
+				"T3: +22 DPS, +0.12 DPS spirit scaling, +2 Radius"
 			]
 		},
 		shoulderCharge: {
@@ -1126,7 +1128,7 @@ const HERO_ABILITIES = {
 		disengagingSigil: {
 			name: "Disengaging Sigil",
 			damageLabel: "Damage",
-			cooldown: 12,
+			cooldown: 11,
 			damage: 85,
 			spiritScaling: 1.3,
 			resetsAirLimit: 0,
@@ -1148,26 +1150,31 @@ const HERO_ABILITIES = {
 		},
 		riposte: {
 			name: "Riposte",
-			cooldown: 22,
-			stunDuration: 0.8,
-			meleeResistReduction: -0.25,
+			damageLabel: "Damage",
+			cooldown: 20,
 			targetLifesteal: 0,
 			targetLifestealDuration: 0,
+			damage: 100,
+			spiritScaling: 1.5,
+			slowPercent: 0.5,
+			slowDuration: 2,
+			castRange: 35,
+			channelTime: 0.8,
 			upgrades: [
-				{ cooldown: -8 },   // T1
-				{ meleeResistReduction: -0.25, stunDuration: 0.4 },   // T2
+				{ cooldown: -9 },   // T1
+				{ damage: 100, slowDuration: 1.25 },   // T2
 				{ targetLifesteal: 0.75, targetLifestealDuration: 13 }   // T3
 			],
 			upgradeNotes: [
-				"T1: -8 Ability Cooldown",
-				"T2: -25 Melee Resist Reduction, +0.4 Stun Duration",
+				"T1: -9 Ability Cooldown",
+				"T2: +100 Damage, +1.25 Slow Duration",
 				"T3: +75 Target Lifesteal, +13 Target Lifesteal Duration"
 			]
 		},
 		flawlessAdvance: {
 			name: "Flawless Advance",
 			damageLabel: "Perfect Damage",
-			cooldown: 26,
+			cooldown: 30,
 			duration: 8,
 			abilityDashSpeed: 1100, // renamed from dashSpeed so it doesn't collide with the hero's dashSpeed stat
 			attackDashRange: 3,
@@ -1205,50 +1212,50 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ dashRange: 8 },   // T1
 				{ cooldown: -35 },   // T2
-				{ bonusDamagePercent: 0.5 }   // T3
+				{ bonusDamagePercent: 0.6 }   // T3
 			],
-			upgradeNotes: ["T1: +8m Dash Range", "T2: -35 Ability Cooldown", "T3: +50 Bonus Damage Percent"]
+			upgradeNotes: ["T1: +8m Dash Range", "T2: -35 Ability Cooldown", "T3: +60 Bonus Damage Percent"]
 		}
 	},
 	baba: {
 		threadsap: {
 			name: "Thread Sap",
 			damageLabel: "Damage",
-			cooldown: 28,
+			cooldown: 26,
 			charges: 1,
 			damage: 50,
 			spiritScaling: 0,
-			bulletDamage: 8,
-			bulletDamageScale: 0.26,
-			debuffDuration: 22,
+			bulletDamage: 18,
+			bulletDamageScale: 0.3,
+			debuffDuration: 10,
 			stolenSpiritEffectiveness: 1.75,
 			maxStolenSpirit: 45,
 			pullDistance: 0,
 			upgrades: [
 				{ bulletDamage: 8 },   // T1
-				{ cooldown: -12, debuffDuration: 8 },   // T2
+				{ cooldown: -12, debuffDuration: 6 },   // T2
 				{ charges: 1, pullDistance: 7 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +8 Bullet Damage",
-				"T2: -12 Ability Cooldown, +8 Debuff Duration",
+				"T2: -12 Ability Cooldown, +6 Debuff Duration",
 				"T3: +1 Ability Charges, +7m Pull Distance"
 			]
 		},
 		grannyLongLegs: {
 			name: "Granny Long Legs",
 			damageLabel: "Damage",
-			cooldown: 32,
+			cooldown: 30,
 			duration: 10,
 			castRange: 8,
 			damage: 75,
-			spiritScaling: 0.6,
+			spiritScaling: 0.9,
 			moveSpeed: 5,
-			debuffResistance: 0.3,
-			meleeResistance: 0.3,
-			lightMeleeKnockback: 10,
+			debuffResistance: 0.25,
+			meleeResistance: 0.25,
+			lightMeleeKnockback: 8,
 			heavymeleeSlow: 0.5,
-			debuffDuration: 4,
+			debuffDuration: 2,
 			meleeLifesteal: 0,
 			upgrades: [
 				{ moveSpeed: 2.5 },   // T1
@@ -1264,13 +1271,13 @@ const HERO_ABILITIES = {
 		babasBrew: {
 			name: "Baba's Brew",
 			damageLabel: "Damage",
-			cooldown: 27,
+			cooldown: 28,
 			radius: 6,
 			damage: 12,
 			spiritScaling: 0.152,
 			barrier: 90,
 			barrierScale: 0.7,
-			silenceDuration: 3,
+			silenceDuration: 2.75,
 			effectiveness: 1,
 			effectivenessApplies: ["damage", "barrier", "silenceDuration"],
 			upgrades: [
@@ -1288,18 +1295,18 @@ const HERO_ABILITIES = {
 			name: "Feed The Birds",
 			damageLabel: "Damage",
 			cooldown: 150,
-			castRange: 18,
-			damage: 450,
+			castRange: 20,
+			damage: 650,
 			spiritScaling: 1.6,
 			maxSlow: 0.32,
 			maxDuration: 2.75,
 			upgrades: [
-				{ castRange: 4, maxSlow: 0.32 },   // T1
+				{ maxSlow: 0.32, castRange: 5 },   // T1
 				{ cooldown: -55 },   // T2
 				{ damage: 125, spiritScaling: 1.5, maxDuration: 0.5 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +4m Ability Cast Range, +32 Max Slow",
+				"T1: +32 Max Slow, +5 Ability Cast Range",
 				"T2: -55 Ability Cooldown",
 				"T3: +125 Damage, +1.5 Damage spirit scaling, +0.5 Max Duration"
 			]
@@ -1341,7 +1348,7 @@ const HERO_ABILITIES = {
 			bonusDamagePctPerPlayerKilled: 0.025,
 			bonusDamagePctPerPlayerKilledScale: 0.0001,
 			bonusDamagePctPerPlayerHit: 0.01,
-			bonusDamagePctPerPlayerHitScale: 0.00002,
+			bonusDamagePctPerPlayerHitScale: 0.000015,
 			moveSpeed: 0,
 			movementSpeedBonusDuration: 0,
 			debuffResistance: 0,
@@ -1437,17 +1444,17 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ weaponDamageBurst: 0.25, weaponDamageBurstDuration: 5 },   // T1
 				{ duration: 0.4 },   // T2
-				{ maxHealthBuffPct: 0.1, maxHealthBuffDuration: 16, cooldown: -13 }   // T3
+				{ maxHealthBuffPct: 0.15, maxHealthBuffDuration: 20, cooldown: -13 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +25 Weapon Damage Burst, +5 Weapon Damage Burst Duration",
 				"T2: +0.4 Ability Duration",
-				"T3: +10 Max Health Buff Pct, +16 Max Health Buff Duration, -13 Ability Cooldown"
+				"T3: +15 Max Health Buff Pct, +20 Max Health Buff Duration, -13 Ability Cooldown"
 			]
 		},
 		blasted: {
 			name: "Blasted",
-			cooldown: 27,
+			cooldown: 25,
 			duration: 8,
 			moveSpeed: 0,
 			gainSlamOnUse: 0,
@@ -1467,12 +1474,12 @@ const HERO_ABILITIES = {
 		},
 		chainGang: {
 			name: "Chain Gang",
-			damageLabel: "DPS",
+			damageLabel: "Damage",
 			cooldown: 175,
 			duration: 2.8,
 			castRange: 12,
-			damage: 45,
-			spiritScaling: 0.9,
+			damage: 120,
+			spiritScaling: 0.7,
 			bulletResistance: 0,
 			spiritResistance: 0,
 			unstoppablePerHero: 0,
@@ -1525,12 +1532,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ healAmount: 25 },   // T1
 				{ bonusGoldOnKill: 200, bountyDuration: 3 },   // T2
-				{ cooldownRefundPercent: 0.5, damage: 60 }   // T3
+				{ cooldownRefundPercent: 0.6, damage: 100 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +25 Heal Amount",
 				"T2: +200 Bonus Gold On Kill, +3 Bounty Duration",
-				"T3: +50 Cooldown Refund Percent, +60 Impact Damage"
+				"T3: +60 Cooldown Refund Percent, +100 Impact Damage"
 			],
 			notes: ["Impact Damage also scales with LightMeleeDamage (x0.8)"]
 		},
@@ -1546,12 +1553,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ buffDuration: 15 },   // T1
 				{ maxBonusMoveSpeedPercent: 0.4, hpRegen: 15 },   // T2
-				{ outgoingDamagePercent: 0.18, damageAmpDuration: 6, damageAmpBuildDuration: 10 }   // T3
+				{ outgoingDamagePercent: 0.18, damageAmpDuration: 8, damageAmpBuildDuration: 10 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +15 Buff Duration",
 				"T2: +40 Max Bonus Move Speed Percent, +15 Health Regen",
-				"T3: +18 Outgoing Damage Percent, +6 Damage Amp Duration, +10 Damage Amp Build Duration"
+				"T3: +18 Outgoing Damage Percent, +8 Damage Amp Duration, +10 Damage Amp Build Duration"
 			]
 		},
 		returnToShadows: {
@@ -1560,7 +1567,7 @@ const HERO_ABILITIES = {
 			cooldown: 115,
 			radius: 7.5,
 			damage: 150,
-			spiritScaling: 0.609,
+			spiritScaling: 0.60934,
 			bonusMoveSpeedPercent: 0.2,
 			refundCooldowns: 0,
 			healAmount: 0,
@@ -1584,13 +1591,15 @@ const HERO_ABILITIES = {
 			duration: 8,
 			durationScale: 0.05,
 			castRange: 10,
-			damage: 15,
-			spiritScaling: 0.34,
+			damage: 40,
+			spiritScaling: 0.47,
 			spiritLifesteal: 0.18,
+			bulletHitDamage: 15,
+			bulletHitDamageScale: 0.34,
 			upgrades: [
 				{ spiritLifesteal: 0.15 },   // T1
 				{ castRange: 3, cooldown: -10 },   // T2
-				{ damage: 22, spiritScaling: 0.2 }   // T3
+				{ bulletHitDamage: 22, bulletHitDamageScale: 0.2 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +15 Ability Lifesteal Percent Hero",
@@ -1608,52 +1617,52 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ moveSpeed: 3.5 },   // T1
 				{ combatBarrier: 70, combatBarrierScale: 0.76 },   // T2
-				{ debuffDuration: 1.25, cooldown: -20 }   // T3
+				{ debuffDuration: 0.75, cooldown: -20 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +3.5m Bonus Move Speed",
 				"T2: +70 Combat Barrier, +0.76 Combat Barrier spirit scaling",
-				"T3: +1.25 Debuff Duration, -20 Ability Cooldown"
+				"T3: +0.75 Debuff Duration, -20 Ability Cooldown"
 			]
 		},
 		radiantDaggers: {
 			name: "Radiant Daggers",
 			damageLabel: "Impact Damage",
 			cooldown: 33,
-			castRange: 30,
+			castRange: 25,
 			charges: 1,
 			chargeCooldown: 2,
 			damage: 55,
 			spiritScaling: 0.63,
-			magicIncreasePerStack: 0.07,
+			magicIncreasePerStack: 0.06,
 			fireRatePerStack: 0,
 			upgrades: [
 				{ charges: 2 },   // T1
-				{ damage: 70, cooldown: -22 },   // T2
-				{ magicIncreasePerStack: 0.04, fireRatePerStack: 0.09 }   // T3
+				{ damage: 70, cooldown: -22, castRange: 5 },   // T2
+				{ magicIncreasePerStack: 0.05, fireRatePerStack: 0.09 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +2 Ability Charges",
-				"T2: +70 Impact Damage, -22 Ability Cooldown",
-				"T3: +4 Magic Increase Per Stack, +9 Fire Rate Per Stack"
+				"T2: +70 Impact Damage, -22 Ability Cooldown, +5 Ability Cast Range",
+				"T3: +5 Magic Increase Per Stack, +9 Fire Rate Per Stack"
 			]
 		},
 		shiningWonder: {
 			name: "Shining Wonder",
 			damageLabel: "Damage",
-			cooldown: 160,
-			damage: 140,
+			cooldown: 170,
+			damage: 125,
 			spiritScaling: 0.6,
-			slowPercent: 0.32,
+			slowPercent: 0.28,
 			groundDashReductionPercent: -0.22,
 			maxBounces: 8,
 			upgrades: [
-				{ groundDashReductionPercent: -0.14, slowPercent: 0.16 },   // T1
+				{ groundDashReductionPercent: -0.14, slowPercent: 0.14 },   // T1
 				{ damage: 90, spiritScaling: 0.45 },   // T2
 				{ maxBounces: 6, cooldown: -30 }   // T3
 			],
 			upgradeNotes: [
-				"T1: -14 Ground Dash Reduction Percent, +16 Slow Percent",
+				"T1: -14 Ground Dash Reduction Percent, +14 Slow Percent",
 				"T2: +90 Damage, +0.45 Damage spirit scaling",
 				"T3: +6 Max Bounces, -30 Ability Cooldown"
 			]
@@ -1663,28 +1672,28 @@ const HERO_ABILITIES = {
 		strixSalvo: {
 			name: "Strix Salvo",
 			damageLabel: "Coated Damage",
-			cooldown: 25,
+			cooldown: 26,
 			castRange: 35,
 			damage: 45,
-			spiritScaling: 1.1,
+			spiritScaling: 1.012,
 			marksTotal: 3,
 			range: 21,
 			upgrades: [
 				{ cooldown: -12 },   // T1
-				{ damage: 65 },   // T2
-				{ marksTotal: 2, range: 14, spiritScaling: 0.35 }   // T3
+				{ damage: 45 },   // T2
+				{ marksTotal: 2, range: 14, spiritScaling: 0.322 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -12 Ability Cooldown",
 				"T2: +30 Damage, +45 Coated Damage",
-				"T3: +2 Marks Total, +14m Range, +0.2 Coated Damage spirit scaling, +0.225 Damage spirit scaling"
+				"T3: +2 Marks Total, +14 Range, +0.322 Coated Damage spirit scaling, +0.322 Damage spirit scaling"
 			]
 		},
 		chimeraMk1: {
 			name: "Chimera Mk1",
 			damageLabel: "Explosion Damage",
 			cooldown: 21,
-			radius: 8,
+			radius: 6.5,
 			damage: 70,
 			spiritScaling: 1.5,
 			heatDrainRate: -3,
@@ -1692,15 +1701,17 @@ const HERO_ABILITIES = {
 			selfDamageReductionOnPlayerHitPercent: 0,
 			healOnHit: 0,
 			healOnHitScale: 0,
+			weaponScaling: { explosionBulletDamage: 1.4 },
+			explosionBulletDamage: 70,
 			upgrades: [
 				{ heatDrainRate: -4 },   // T1
-				{ healOnHit: 150, selfDamageReductionOnPlayerHitPercent: 1, healOnHitScale: 2 },   // T2
-				{ damage: 120, overheatLockoutDurationReductionOnPlayerHitPercent: 0.4 }   // T3
+				{ healOnHit: 125, healOnHitScale: 1.7, selfDamageReductionOnPlayerHitPercent: 1 },   // T2
+				{ damage: 120, overheatLockoutDurationReductionOnPlayerHitPercent: 0.5 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -4 Heat Drain Rate",
-				"T2: +150 Heal On Hit, +100 Self Damage Reduction On Player Hit Percent, +1 Heal On Hit spirit scaling",
-				"T3: +120 Explosion Damage, +40 Overheat Lockout Duration Reduction On Player Hit Percent"
+				"T2: +125 Heal On Hit, +1.7 Heal On Hit spirit scaling, +100 Self Damage Reduction On Player Hit Percent",
+				"T3: +120 Explosion Damage, +50 Overheat Lockout Duration Reduction On Player Hit Percent"
 			],
 			notes: ["Ability Cooldown also scales with LevelUpBoons (x-0.25), Rocket Jumping - Self damage 5% max HP spirit damage"]
 		},
@@ -1716,6 +1727,8 @@ const HERO_ABILITIES = {
 			bonusFireRate: 0,
 			buffDuration: 0,
 			burstMarkStacks: 0,
+			weaponScaling: { dPS: 0.8 },
+			dPS: 30,
 			upgrades: [
 				{ cooldown: -8 },   // T1
 				{ damage: 60, bonusFireRate: 0.18, buffDuration: 7 },   // T2
@@ -1805,13 +1818,13 @@ const HERO_ABILITIES = {
 			wallImpactDamageScale: 0,
 			upgrades: [
 				{ damage: 80 },   // T1
-				{ castRange: 25, wallImpactDamage: 75, wallImpactDamageScale: 0.6 },   // T2
-				{ stunDuration: 1.25, cooldown: -15 }   // T3
+				{ castRange: 25, wallImpactDamage: 90, wallImpactDamageScale: 0.6 },   // T2
+				{ stunDuration: 1.25, cooldown: -18 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +80 Cart Damage",
-				"T2: +25m Ability Cast Range, +75 Wall Impact Damage, +0.6 Wall Impact Damage spirit scaling",
-				"T3: +1.25 Stun Duration, -15 Ability Cooldown"
+				"T2: +25 Ability Cast Range, +90 Wall Impact Damage, +0.6 Wall Impact Damage spirit scaling",
+				"T3: +1.25 Stun Duration, -18 Ability Cooldown"
 			]
 		},
 		hotelGuest: {
@@ -1828,7 +1841,7 @@ const HERO_ABILITIES = {
 			lateCheckoutStun: 0,
 			upgrades: [
 				{ cooldown: -20, staminaDrain: 1 },   // T1
-				{ damage: 300, lateCheckoutStun: 1.5 },   // T2
+				{ damage: 150, lateCheckoutStun: 1.5 },   // T2
 				{ unstoppableWhileHotelOccupied: 1, lateCheckoutCooldown: 15 }   // T3
 			],
 			upgradeNotes: [
@@ -1896,12 +1909,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ moveSpeed: 3 },   // T1
 				{ healOnKillPct: 0.24, staminaToRestore: 2 },   // T2
-				{ ampDamagePercent: 0.11 }   // T3
+				{ ampDamagePercent: 0.12 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +3m Bonus Move Speed",
 				"T2: +24 Heal On Kill Pct, +2 Stamina To Restore",
-				"T3: +11 Amp Damage Percent"
+				"T3: +12 Amp Damage Percent"
 			]
 		},
 		eternalNight: {
@@ -1914,12 +1927,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ sprintSpeed: 10 },   // T1
 				{ cooldown: -40 },   // T2
-				{ duration: 2.5, maxTargets: 1 }   // T3
+				{ duration: 2.75, maxTargets: 1 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +10m Bonus Sprint Speed",
 				"T2: -40 Ability Cooldown",
-				"T3: +2.5 Ability Duration, +1 Max Targets"
+				"T3: +2.75 Ability Duration, +1 Max Targets"
 			]
 		}
 	},
@@ -2091,13 +2104,13 @@ const HERO_ABILITIES = {
 			currentHealthDamagePercentage: 0,
 			upgrades: [
 				{ cooldown: -15, moveSpeedPercent: 0.25 },   // T1
-				{ duration: 10, summonFrequency: -0.3 },   // T2
-				{ currentHealthDamagePercentage: 0.05 }   // T3
+				{ duration: 10 },   // T2
+				{ currentHealthDamagePercentage: 0.05, summonFrequency: -0.3 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -15 Ability Cooldown, +25 Move Speed Percent",
-				"T2: +10 Ability Duration, -0.3 Summon Frequency",
-				"T3: +5 Current Health Damage Percentage"
+				"T2: +10 Ability Duration",
+				"T3: +5 Current Health Damage Percentage, -0.3 Summon Frequency"
 			]
 		}
 	},
@@ -2110,15 +2123,16 @@ const HERO_ABILITIES = {
 			chargeCooldown: 4,
 			damage: 80,
 			spiritScaling: 1,
+			wallRicochet: 0,
 			upgrades: [
 				{ charges: 1 },   // T1
-				{ damage: 54 },   // T2
-				{ chargeCooldown: -3, spiritScaling: 1 }   // T3
+				{ damage: 54, chargeCooldown: -2 },   // T2
+				{ wallRicochet: 1, spiritScaling: 1 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +1 Ability Charges",
-				"T2: +54 Damage",
-				"T3: -3 Ability Cooldown Between Charge, +1 Damage spirit scaling"
+				"T2: +54 Damage, -2 Ability Cooldown Between Charge",
+				"T3: +1 Wall Ricochet, +1 Damage spirit scaling"
 			]
 		},
 		rainOfArrows: {
@@ -2170,7 +2184,7 @@ const HERO_ABILITIES = {
 			damageLabel: "Damage",
 			cooldown: 125,
 			damage: 230,
-			spiritScaling: 0.937,
+			spiritScaling: 0.93744,
 			lowHealthEnemyThresholdPct: 0,
 			upgrades: [
 				{ damage: 85 },   // T1
@@ -2245,12 +2259,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ procDamage: 40, procDamageScale: 0.8, procDamageStackCount: 20, slowPercent: 0.12, slowDuration: 2 },   // T1
 				{ duration: 5, maxStacks: 40 },   // T2
-				{ damage: 0.11 }   // T3
+				{ damage: 0.11, weaponScaling: { damage: 0.00035 } }   // T3
 			],
 			upgradeNotes: [
 				"T1: +40 Proc Damage, +0.8 Proc Damage spirit scaling, +20 Proc Damage Stack Count, +12 Slow Percent, +2 Slow Duration",
 				"T2: +5 Ability Duration, +40 Max Stacks",
-				"T3: +0.11 Damage Bonus Fixed Per Stack, Damage Bonus Fixed Per Stack changed (game value 0.0, EBaseWeaponDamageIncrease; not applied by abilityAt)"
+				"T3: +0.11 Damage Bonus Fixed Per Stack, +0.00035 Damage Bonus Fixed Per Stack weapon damage increase scaling"
 			],
 			notes: ["Damage Bonus Fixed Per Stack also scales with BaseWeaponDamageIncrease (x0)"]
 		},
@@ -2288,17 +2302,17 @@ const HERO_ABILITIES = {
 			chargeCooldown: 7.5,
 			damage: 40,
 			spiritScaling: 0.525,
-			dPS: 13.333,
+			dPS: 13.3333,
 			dPSScale: 0.175,
 			upgrades: [
 				{ cooldown: -10 },   // T1
 				{ charges: 1 },   // T2
-				{ damage: 40, dPS: 13.333, chargeCooldown: -5, spiritScaling: 0.25, dPSScale: 0.083 }   // T3
+				{ damage: 40, spiritScaling: 0.25, dPS: 13.3333, dPSScale: 0.083333, chargeCooldown: -5 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -10 Ability Cooldown",
 				"T2: +1 Ability Charges",
-				"T3: +40 Impact Damage, +13.333 DPS, -5 Ability Cooldown Between Charge, +0.25 Impact Damage spirit scaling, +0.083 DPS spirit scaling"
+				"T3: +40 Impact Damage, +0.25 Impact Damage spirit scaling, +13.3333 DPS, +0.083333 DPS spirit scaling, -5 Ability Cooldown Between Charge"
 			]
 		},
 		bouncePad: {
@@ -2330,7 +2344,7 @@ const HERO_ABILITIES = {
 			damageLabel: "Damage",
 			cooldown: 20,
 			damage: 55,
-			spiritScaling: 1.116,
+			spiritScaling: 0.9,
 			fadingSlowPercent: 0.4,
 			abilityCooldownPerHeadshot: 0,
 			abilityCooldownPerHeadshotNPC: 0,
@@ -2379,12 +2393,12 @@ const HERO_ABILITIES = {
 			healAmpRegenPenaltyPercent: 0,
 			upgrades: [
 				{ charges: 1 },   // T1
-				{ spiritLifesteal: 0.15 },   // T2
+				{ spiritLifesteal: 0.2 },   // T2
 				{ incomingDamagePercentFromCaster: 0.17, healAmpReceivePenaltyPercent: -0.33, healAmpRegenPenaltyPercent: -0.33 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +1 Ability Charges",
-				"T2: +15 Lifesteal Percent Hero",
+				"T2: +20 Lifesteal Percent Hero",
 				"T3: +17 Incoming Damage Percent From Caster, -33 Heal Amp Receive Penalty Percent, -33 Heal Amp Regen Penalty Percent"
 			]
 		},
@@ -2430,18 +2444,18 @@ const HERO_ABILITIES = {
 			cooldown: 190,
 			radius: 12,
 			damage: 125,
-			spiritScaling: 0.975,
+			spiritScaling: 0.97494,
 			stunDuration: 1.25,
 			spiritLifesteal: 0,
 			upgrades: [
 				{ damage: 100 },   // T1
 				{ cooldown: -65, spiritLifesteal: 1 },   // T2
-				{ stunDuration: 0.9, radius: 10 }   // T3
+				{ stunDuration: 0.9, radius: 10, spiritScaling: 0.4 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +100 Damage",
 				"T2: -65 Ability Cooldown, +100 Life Steal Percent On Hit",
-				"T3: +0.9 Stun Duration, +10m Radius"
+				"T3: +0.9 Stun Duration, +10 Radius, +0.4 Damage spirit scaling"
 			]
 		}
 	},
@@ -2502,13 +2516,13 @@ const HERO_ABILITIES = {
 			stunDuration: 0.75,
 			upgrades: [
 				{ maxHealthRegen: 0.06 },   // T1
-				{ cooldown: -25 },   // T2
-				{ stunDuration: 0.75, spiritScaling: 1.5 }   // T3
+				{ stunDuration: 0.75 },   // T2
+				{ cooldown: -25, spiritScaling: 1.2 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +6 Max Health Regen",
-				"T2: -25 Ability Cooldown",
-				"T3: +0.75 Stun Duration, +1.5 Damage spirit scaling"
+				"T2: +0.75 Stun Duration",
+				"T3: -25 Ability Cooldown, +1.2 Damage spirit scaling"
 			]
 		},
 		airDrop: {
@@ -2525,13 +2539,13 @@ const HERO_ABILITIES = {
 			debuffDuration: 0,
 			silenceDuration: 0,
 			upgrades: [
-				{ airDropBulletShield: 300, airDropBulletShieldScale: 0.7 },   // T1
-				{ slowPercent: 0.32, debuffDuration: 3 },   // T2
+				{ slowPercent: 0.32, debuffDuration: 3 },   // T1
+				{ airDropBulletShield: 300, airDropBulletShieldScale: 0.7 },   // T2
 				{ silenceDuration: 3, spiritScaling: 1.5, airDropBulletShieldScale: 1 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +300 Air Drop Bullet Shield, +0.7 Air Drop Bullet Shield spirit scaling",
-				"T2: +32 Slow Percent, +3 Debuff Duration",
+				"T1: +32 Slow Percent, +3 Debuff Duration",
+				"T2: +300 Air Drop Bullet Shield, +0.7 Air Drop Bullet Shield spirit scaling",
 				"T3: +3 Silence Duration, +1.5 Explode Damage spirit scaling, +1 Air Drop Bullet Shield spirit scaling"
 			]
 		}
@@ -2575,21 +2589,21 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ moveSpeed: 2, bulletResistance: 0.35 },   // T1
 				{ cooldown: -25 },   // T2
-				{ pctSpiritPower: 0.35, spiritPower: 20 }   // T3
+				{ pctSpiritPower: 0.3, spiritPower: 20 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +2m Move Speed Bonus, +35 Bullet Resist",
 				"T2: -25 Ability Cooldown",
-				"T3: +35 Bonus Spirit Pct, +20 Bonus Spirit"
+				"T3: +30 Bonus Spirit Pct, +20 Bonus Spirit"
 			]
 		},
 		arcticBeam: {
 			name: "Arctic Beam",
 			damageLabel: "DPS",
-			cooldown: 28,
+			cooldown: 29,
 			duration: 5,
 			damage: 45,
-			spiritScaling: 0.38,
+			spiritScaling: 0.32,
 			maxSlowPercent: 0.16,
 			maxFireRateSlowPercent: 0.2,
 			beamSplitCount: 0,
@@ -2598,34 +2612,35 @@ const HERO_ABILITIES = {
 			beamHealPerSecondScale: 0.6,
 			upgrades: [
 				{ maxSlowPercent: 0.2, maxFireRateSlowPercent: 0.25 },   // T1
-				{ damage: 20, spiritScaling: 0.6 },   // T2
+				{ damage: 20, spiritScaling: 0.5 },   // T2
 				{ beamSplit: 10, beamSplitCount: 2, cooldown: -13 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +20 Max Slow Percent, +25 Max Fire Rate Slow Percent",
-				"T2: +20 DPS, +0.6 DPS spirit scaling",
+				"T2: +20 DPS, +0.5 DPS spirit scaling",
 				"T3: +10m Beam Split, Beam Split changed (game value 0.93, ETechRange; not applied by abilityAt), +2 Beam Split Count, -13 Ability Cooldown"
 			],
 			notes: ["Beam Split also scales with TechRange (x0)"]
 		},
 		frozenShelter: {
 			name: "Frozen Shelter",
-			cooldown: 185,
+			cooldown: 190,
 			duration: 5,
 			castRange: 8,
 			radius: 10,
 			hpRegen: 90,
 			hpRegenScale: 0.2,
 			purgeOnCast: 0,
+			fireRateSlow: 0,
 			upgrades: [
-				{ cooldown: -20 },   // T1
-				{ duration: 1.5 },   // T2
-				{ hpRegen: 65, hpRegenScale: 1, purgeOnCast: 1 }   // T3
+				{ cooldown: -30 },   // T1
+				{ duration: 1.5, fireRateSlow: 0.2 },   // T2
+				{ hpRegen: 75, hpRegenScale: 1, purgeOnCast: 1 }   // T3
 			],
 			upgradeNotes: [
-				"T1: -20 Ability Cooldown",
-				"T2: +1.5 Ability Duration",
-				"T3: +65 Bonus Health Regen, +1 Bonus Health Regen spirit scaling, +1 Purge On Cast"
+				"T1: -30 Ability Cooldown",
+				"T2: +1.5 Ability Duration, +20 Fire Rate Slow",
+				"T3: +75 Bonus Health Regen, +1 Bonus Health Regen spirit scaling, +1 Purge On Cast"
 			]
 		}
 	},
@@ -2635,18 +2650,18 @@ const HERO_ABILITIES = {
 			damageLabel: "Damage",
 			cooldown: 14,
 			radius: 7,
-			damage: 90,
-			spiritScaling: 1.22,
+			damage: 85,
+			spiritScaling: 1.3,
 			bloodSpillDPSPercent: 0,
 			bloodSpillDuration: 0,
 			upgrades: [
 				{ cooldown: -5 },   // T1
-				{ damage: 50, radius: 2 },   // T2
+				{ damage: 45, radius: 2 },   // T2
 				{ bloodSpillDPSPercent: 0.3, bloodSpillDuration: 6 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -5 Ability Cooldown",
-				"T2: +50 Damage, +2m Radius",
+				"T2: +45 Damage, +2 Radius",
 				"T3: +30 Blood Spill DPSPercent, +6 Blood Spill Duration"
 			]
 		},
@@ -2658,7 +2673,7 @@ const HERO_ABILITIES = {
 			charges: 1,
 			chargeCooldown: 0,
 			lifeDrainPerSecond: 24,
-			lifeDrainPerSecondScale: 0.323,
+			lifeDrainPerSecondScale: 0.3225,
 			upgrades: [
 				{ lifeDrainPerSecond: 13 },   // T1
 				{ duration: 2.5 },   // T2
@@ -2719,7 +2734,7 @@ const HERO_ABILITIES = {
 			cooldown: 18,
 			radius: 10,
 			damage: 60,
-			spiritScaling: 0.79,
+			spiritScaling: 0.7905,
 			stompDamagePerMeterPrimary: 5.5,
 			stompDamagePerMeterPrimaryScale: 0.04,
 			stompDamagePerMeterSecondary: 4.2,
@@ -2749,15 +2764,16 @@ const HERO_ABILITIES = {
 			weaponDamageBonus: 0,
 			weaponDamageBonusDuration: 0,
 			airControlPercent: 0,
+			jumpVelocity: 20,
 			upgrades: [
 				{ cooldown: -17 },   // T1
 				{ castRange: 20, weaponDamageBonus: 7, weaponDamageBonusDuration: 6 },   // T2
-				{ charges: 1, restoreStaminaOnUse: 1, airControlPercent: 0.6 }   // T3
+				{ charges: 1, restoreStaminaOnUse: 1, airControlPercent: 0.6, jumpVelocity: 4 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -17 Ability Cooldown",
 				"T2: +20m Ability Cast Range, +7 Weapon Damage Bonus, +6 Weapon Damage Bonus Duration",
-				"T3: +1 Ability Charges, +1 Restore Stamina On Use, +60 Air Control Percent"
+				"T3: +1 Ability Charges, +1 Restore Stamina On Use, +60 Air Control Percent, +4 Jump Velocity"
 			]
 		},
 		flog: {
@@ -2790,7 +2806,7 @@ const HERO_ABILITIES = {
 			cooldown: 170,
 			castRange: 20,
 			damage: 105,
-			spiritScaling: 0.975,
+			spiritScaling: 0.97494,
 			throwDistance: 14,
 			throwDistanceScale: 0.14,
 			stunDuration: 0,
@@ -2859,7 +2875,7 @@ const HERO_ABILITIES = {
 			duration: 6,
 			castRange: 50,
 			damage: 60,
-			spiritScaling: 0.731,
+			spiritScaling: 0.7312,
 			bonusDamagePercent: 0,
 			debuffDuration: 0,
 			slowPercent: 0.16,
@@ -2907,7 +2923,7 @@ const HERO_ABILITIES = {
 			cooldown: 16,
 			castRange: 10,
 			damage: 60,
-			spiritScaling: 0,
+			spiritScaling: 1,
 			missingHealthDamagePercentage: 0.06,
 			rakeHealPerKill: 25,
 			rakeHealPerKillScale: 0.3,
@@ -2936,12 +2952,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ bonusFireRate: 0.25, buffDuration: 8, bonusBullets: 8 },   // T1
 				{ cooldown: -10 },   // T2
-				{ maxRecasts: 1, castRange: 4 }   // T3
+				{ maxRecasts: 1, castRange: 3 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +25 Bonus Fire Rate, +8 Buff Duration, +8 Bonus Bullets",
 				"T2: -10 Ability Cooldown",
-				"T3: +1 Max Recasts, +4m Ability Cast Range"
+				"T3: +1 Max Recasts, +3 Ability Cast Range"
 			]
 		},
 		loveBites: {
@@ -2949,7 +2965,7 @@ const HERO_ABILITIES = {
 			damageLabel: "Bonus Damage",
 			cooldown: 0,
 			damage: 45,
-			spiritScaling: 1.85,
+			spiritScaling: 1.5,
 			magicDamagePerBullet: 4,
 			magicDamagePerBulletScale: 0.09,
 			perTargetCooldown: 10,
@@ -2959,12 +2975,12 @@ const HERO_ABILITIES = {
 			buffDuration: 0,
 			upgrades: [
 				{ slowDuration: 3, slowPercent: 0.24 },   // T1
-				{ magicDamagePerBullet: 3, damage: 45 },   // T2
+				{ magicDamagePerBullet: 3, damage: 45, spiritScaling: 0.35 },   // T2
 				{ perTargetCooldown: -5, bonusFireRate: 0.25, buffDuration: 5 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +3 Slow Duration, +24 Slow Percent",
-				"T2: +3 Magic Damage Per Bullet, +45 Bonus Damage",
+				"T2: +3 Magic Damage Per Bullet, +45 Bonus Damage, +0.35 Bonus Damage spirit scaling",
 				"T3: -5 Per Target Cooldown, +25 Bonus Fire Rate, +5 Buff Duration"
 			]
 		},
@@ -3055,18 +3071,19 @@ const HERO_ABILITIES = {
 			cooldown: 140,
 			moveSpeed: 0,
 			bonusFireRate: 0,
-			movementSpeedBonusDuration: 0,
-			combatBarrier: 0,
+			movementSpeedBonusDuration: 12,
+			combatBarrier: 400,
 			combatBarrierScale: 0,
+			uninterruptibleByDamage: 0,
 			upgrades: [
-				{ moveSpeed: 3, bonusFireRate: 0.2, movementSpeedBonusDuration: 12 },   // T1
-				{ combatBarrier: 400, combatBarrierScale: 0.6 },   // T2
-				{ cooldown: -90 }   // T3
+				{ moveSpeed: 3, bonusFireRate: 0.2 },   // T1
+				{ cooldown: -65 },   // T2
+				{ uninterruptibleByDamage: 1, combatBarrierScale: 0.8 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +3m Bonus Move Speed, +20 Bonus Fire Rate, +12 Movement Speed Bonus Duration",
-				"T2: +400 Combat Barrier, +0.6 Combat Barrier spirit scaling",
-				"T3: -90 Ability Cooldown"
+				"T1: +3 Bonus Move Speed, +20 Bonus Fire Rate",
+				"T2: -65 Ability Cooldown",
+				"T3: +1 Uninterruptible By Damage, +0.8 Combat Barrier spirit scaling"
 			]
 		}
 	},
@@ -3076,17 +3093,17 @@ const HERO_ABILITIES = {
 			damageLabel: "Damage",
 			cooldown: 13,
 			radius: 9,
-			damage: 50,
-			spiritScaling: 0.75,
+			damage: 45,
+			spiritScaling: 0.675,
 			damageBonus: 0,
 			debuffDuration: 0,
 			upgrades: [
-				{ damage: 35 },   // T1
+				{ damage: 30 },   // T1
 				{ cooldown: -5, radius: 1 },   // T2
 				{ damageBonus: 15, debuffDuration: 16 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +35 Damage",
+				"T1: +30 Damage",
 				"T2: -5 Ability Cooldown, +1m Radius",
 				"T3: +15 Damage Bonus, +16 Debuff Duration"
 			]
@@ -3095,18 +3112,18 @@ const HERO_ABILITIES = {
 			name: "Burrow",
 			damageLabel: "DPS",
 			cooldown: 40,
-			radius: 5,
+			radius: 5.5,
 			channelTime: 5,
-			damage: 75,
-			spiritScaling: 1.488,
+			damage: 65,
+			spiritScaling: 1.339,
 			moveSpeed: 5,
 			upgrades: [
-				{ damage: 50 },   // T1
+				{ damage: 45 },   // T1
 				{ channelTime: 4, radius: 2 },   // T2
 				{ cooldown: -20, moveSpeed: 4 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +50 DPS",
+				"T1: +45 DPS",
 				"T2: +4 Ability Channel Time, +2m Radius",
 				"T3: -20 Ability Cooldown, +4m Bonus Move Speed"
 			]
@@ -3117,18 +3134,18 @@ const HERO_ABILITIES = {
 			cooldown: 40,
 			duration: 2.5,
 			castRange: 25,
-			damage: 40,
+			damage: 35,
 			spiritScaling: 0,
 			slowPercent: 0,
 			groundDashReductionPercent: 0,
 			upgrades: [
-				{ damage: 50, castRange: 5 },   // T1
-				{ slowPercent: 0.24, groundDashReductionPercent: -0.26 },   // T2
+				{ damage: 45, castRange: 5 },   // T1
+				{ slowPercent: 0.28, groundDashReductionPercent: -0.28 },   // T2
 				{ cooldown: -25, duration: 1.5 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +50 Damage, +5m Ability Cast Range",
-				"T2: +24 Slow Percent, -26 Ground Dash Reduction Percent",
+				"T1: +45 Damage, +5 Ability Cast Range",
+				"T2: +28 Slow Percent, -28 Ground Dash Reduction Percent",
 				"T3: -25 Ability Cooldown, +1.5 Ability Duration"
 			]
 		},
@@ -3138,19 +3155,19 @@ const HERO_ABILITIES = {
 			cooldown: 150,
 			castRange: 4,
 			channelTime: 2.4,
-			damage: 40,
-			spiritScaling: 0.6,
+			damage: 35,
+			spiritScaling: 0.54,
 			spiritLifesteal: 0,
 			bulletResistance: 0,
 			upgrades: [
 				{ spiritLifesteal: 1 },   // T1
 				{ cooldown: -30, bulletResistance: 0.5 },   // T2
-				{ channelTime: 0.7, damage: 40, spiritScaling: 0.4 }   // T3
+				{ channelTime: 0.7, damage: 35, spiritScaling: 0.36 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +100 Life Steal Percent On Hit",
 				"T2: -30 Ability Cooldown, +50 Bullet Resist",
-				"T3: +0.7 Ability Channel Time, +40 DPS, +0.4 DPS spirit scaling"
+				"T3: +0.7 Ability Channel Time, +35 DPS, +0.36 DPS spirit scaling"
 			]
 		}
 	},
@@ -3190,30 +3207,30 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ cooldown: -15, castRange: 7 },   // T1
 				{ duration: 1, healingEffectiveness: 0.2, healAmpRegen: 0.2 },   // T2
-				{ rushSpeedBonus: 0.15, dispelDebuffs: 1 }   // T3
+				{ rushSpeedBonus: 0.2, dispelDebuffs: 1 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -15s Cooldown, +7m Cast Range",
 				"T2: +1s Duration, +20% Healing Effectiveness, +20% Heal Amp Regen",
-				"T3: +15% Rush Speed Bonus, Dispels Debuffs"
+				"T3: +20 Rush Time Scale Bonus Percent, +1 Dispel Debuffs"
 			]
 		},
 		healingNeedles: {
 			name: "Healing Needles",
 			cooldown: 0,
 			charges: 1,
-			healRegen: 25,                 // healing per syringe
-			healRegenScale: 0.2,
+			healRegen: 22,                 // healing per syringe
+			healRegenScale: 0.24,
 			staminaRestorePerHit: 0,
 			buffExtendPerShot: 0,          // decimal (0.06 = 6%)
 			upgrades: [
 				{ charges: 1 },   // T1
-				{ staminaRestorePerHit: 0.6, healRegen: 20 },   // T2
+				{ staminaRestorePerHit: 0.6, healRegen: 16 },   // T2
 				{ healRegenScale: 0.4, buffExtendPerShot: 0.06 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +1 Charge",
-				"T2: +0.6 Stamina Restore per Hit, +20 Heal Regen",
+				"T2: +0.6 Stamina Restore Per Hit, +16 Heal Regen",
 				"T3: +0.4 Heal Regen spirit scaling, +6% Buff Extend per Shot"
 			]
 		},
@@ -3227,16 +3244,16 @@ const HERO_ABILITIES = {
 			spiritScaling: 0.3,
 			slowPercent: 0.3,
 			fireRateSlow: 0.3,
-			channelDamageImmune: 0,        // flag: 1 = immune to damage while channeling
+			damageResistPctWhileChanneling: 0,
 			upgrades: [
 				{ cooldown: -50 },   // T1
 				{ slowPercent: 0.2, fireRateSlow: 0.2, damage: 30 },   // T2
-				{ channelDamageImmune: 1, channelTime: 3, spiritScaling: 0.5 }   // T3
+				{ damageResistPctWhileChanneling: 0.5, channelTime: 3, spiritScaling: 0.5 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -50s Cooldown",
 				"T2: +20% Slow, +20% Fire Rate Slow, +30 DPS",
-				"T3: Damage immune while channeling, +3s Channel Time, +0.5 DPS spirit scaling"
+				"T3: +50 Damage Resist Pct While Channeling, +3 Ability Channel Time, +0.5 DPS spirit scaling"
 			]
 		}
 	}, 
@@ -3412,7 +3429,7 @@ const HERO_ABILITIES = {
 		paradoxicalSwap: {
 			name: "Paradoxical Swap",
 			damageLabel: "Swap Damage",
-			cooldown: 110,
+			cooldown: 95,
 			castRange: 25,
 			damage: 150,
 			spiritScaling: 1.1,
@@ -3522,7 +3539,7 @@ const HERO_ABILITIES = {
 			name: "Scrap Grenade",
 			damageLabel: "Damage Per Shrapnel",
 			cooldown: 26,
-			damage: 70,
+			damage: 60,
 			spiritScaling: 0,
 			slowPercent: 0.2,
 			slowPercentScale: 0.0008,
@@ -3534,13 +3551,13 @@ const HERO_ABILITIES = {
 			weaponScaling: { damage: 0.6 },
 			upgrades: [
     			{ cooldown: -8 },
-    			{ damage: 70 },
-    			{ detonations: 1, bigExplosionDamage: 300, weaponScaling: { bigExplosionDamage: 1 }, bigExplosionRadius: 14, bigExplosionSlowPercentScale: 0.0012 }
+				{ damage: 60 },   // T2
+				{ detonations: 1, bigExplosionDamage: 275, weaponScaling: { bigExplosionDamage: 1 }, bigExplosionRadius: 14, bigExplosionSlowPercentScale: 0.0012 }   // T3
   			],
 			upgradeNotes: [
 				"T1: -8 Ability Cooldown",
-				"T2: +70 Damage Per Shrapnel",
-				"T3: +1 Detonations, +300 Big Explosion Damage, +1 Big Explosion Damage spirit scaling, +14m Big Explosion Radius, Big Explosion Radius changed (game value 1, ETechRange; not applied by abilityAt), +0.12 Big Explosion Slow Percent spirit scaling"
+				"T2: +60 Damage Per Shrapnel",
+				"T3: +1 Detonations, +275 Big Explosion Damage, +1 Big Explosion Damage weapon damage increase scaling, +14 Big Explosion Radius, +0.0254 Big Explosion Radius range scaling, +0.12 Big Explosion Slow Percent spirit scaling"
 			],
 			notes: [
 				"Damage Per Shrapnel also scales with BaseWeaponDamageIncrease (x0.6)",
@@ -3585,33 +3602,34 @@ const HERO_ABILITIES = {
 			returnFireChanceScale: 0.001,
 			upgrades: [
 				{ duration: 4 },   // T1
-				{ returnFireChance: 0.15, cooldown: -8 },   // T2
+				{ returnFireChance: 0.2, cooldown: -8 },   // T2
 				{ maxHealthPct: 0.1, maxDamagePerHit: 250 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +4 Ability Duration",
-				"T2: +15 Return Fire Chance, -8 Ability Cooldown",
+				"T2: +20 Return Fire Chance, -8 Ability Cooldown",
 				"T3: +10 Max Health Pct, +250 Max Damage Per Hit"
 			]
 		},
 		ruleRatannia: {
 			name: "Rule, Ratannia!",
 			damageLabel: "Damage",
-			cooldown: 160,
+			cooldown: 180,
 			duration: 10,
 			radius: 20,
 			damage: 200,
 			spiritScaling: 0,
 			flagDuration: 12,
-			moveSpeed: 3,
+			moveSpeed: 5,
 			allyDamageReduction: 0.15,
+			weaponScaling: { damage: 1.2 },
 			upgrades: [
-				{ moveSpeed: 2 },   // T1
+				{ moveSpeed: 2, cooldown: -25 },   // T1
 				{ flagDuration: 5, radius: 8 },   // T2
 				{ damage: 150, allyDamageReduction: 0.1 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +2m Bonus Move Speed",
+				"T1: +2 Bonus Move Speed, -25 Ability Cooldown",
 				"T2: +5 Flag Duration, +8m Radius",
 				"T3: +150 Damage, +10 Ally Damage Reduction"
 			],
@@ -3746,18 +3764,18 @@ const HERO_ABILITIES = {
 			cooldown: 42,
 			castRange: 15,
 			damage: 35,
-			spiritScaling: 0.792,
+			spiritScaling: 0.79214,
 			shockRadius: 5,
 			stunDuration: 0.9,
 			upgrades: [
 				{ cooldown: -20 },   // T1
 				{ shockRadius: 7, castRange: 5 },   // T2
-				{ stunDuration: 0.9, damage: 160 }   // T3
+				{ stunDuration: 1.1, damage: 160 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -20 Ability Cooldown",
 				"T2: +7m Shock Radius, +5m Ability Cast Range",
-				"T3: +0.9 Stun Duration, +160 Damage"
+				"T3: +1.1 Stun Duration, +160 Damage"
 			]
 		},
 		powerSurge: {
@@ -3775,12 +3793,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ cooldown: -18 },   // T1
 				{ moveSpeed: 3, bonusPerChain: 8, damage: 8, bonusPerChainScale: 0.23, spiritScaling: 0.23 },   // T2
-				{ techResistDebuff: -0.15, debuffDuration: 10, duration: 10 }   // T3
+				{ techResistDebuff: -0.15, duration: 10 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -18 Ability Cooldown",
 				"T2: +3m Bonus Move Speed, +8 Bonus Per Chain, +8 Damage Per Chain, +0.23 Bonus Per Chain spirit scaling, +0.23 Damage Per Chain spirit scaling",
-				"T3: -15 Spirit Resist Debuff, +10 Debuff Duration, +10 Ability Duration"
+				"T3: -15 Tech Resist Debuff, +10 Ability Duration"
 			]
 		},
 		stormCloud: {
@@ -3818,17 +3836,17 @@ const HERO_ABILITIES = {
 			damage: 10,
 			spiritScaling: 0.13,
 			bleedDuration: 5,
-			fullRageCurrentHealthDamagePct: 0.035,
-			fullRageCurrentHealthDamagePctScale: 0.0001,
+			fullRageCurrentHealthDamagePct: 0.04,
+			fullRageCurrentHealthDamagePctScale: 0.00015,
 			upgrades: [
 				{ bleedDuration: 2 },   // T1
 				{ charges: 2 },   // T2
-				{ damage: 12, spiritScaling: 0.07 }   // T3
+				{ damage: 12, spiritScaling: 0.07, fullRageCurrentHealthDamagePctScale: 0.0001 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +2 Bleed Duration",
 				"T2: +2 Ability Charges",
-				"T3: +12 Bleed DPSPer Stack, +0.07 Bleed DPSPer Stack spirit scaling"
+				"T3: +12 Bleed DPS Per Stack, +0.07 Bleed DPS Per Stack spirit scaling, +0.01 Full Rage Current Health Damage Pct spirit scaling"
 			]
 		},
 		sliceAndDice: {
@@ -3844,13 +3862,13 @@ const HERO_ABILITIES = {
 			techArmorDamageReduction: -0.06,
 			upgrades: [
 				{ cooldown: -6 },   // T1
-				{ techArmorDamageReduction: -0.04, dashRange: 2 },   // T2
-				{ damage: 50, cooldownReductionOnHit: 2, cooldownReductionOnHitNonHero: 1, maxCooldownReductionsFromHits: 8 }   // T3
+				{ damage: 50, dashRange: 2 },   // T2
+				{ techArmorDamageReduction: -0.04, cooldownReductionOnHit: 2, cooldownReductionOnHitNonHero: 1, maxCooldownReductionsFromHits: 8 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -6 Ability Cooldown",
-				"T2: -4 Spirit Armor Damage Reduction, +2m Dash Range",
-				"T3: +50 Impact Damage, +2 Cooldown Reduction On Hit, +1 Cooldown Reduction On Hit Non Hero, +8 Max Cooldown Reductions From Hits"
+				"T2: +50 Impact Damage, +2 Dash Range",
+				"T3: -4 Tech Armor Damage Reduction, +2 Cooldown Reduction On Hit, +1 Cooldown Reduction On Hit Non Hero, +8 Max Cooldown Reductions From Hits"
 			]
 		},
 		bloodletting: {
@@ -3878,12 +3896,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ moveSpeed: 2, castRange: 6 },   // T1
 				{ buffDamage: 16, cooldown: -25 },   // T2
-				{ enemyHealthPercent: 0.1 }   // T3
+				{ enemyHealthPercent: 0.08 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +2m Bonus Move Speed, +6m Ability Cast Range",
 				"T2: +16 Buff Damage, -25 Ability Cooldown",
-				"T3: +10 Enemy Health Percent"
+				"T3: +8 Enemy Health Percent"
 			]
 		}
 	},
@@ -4034,7 +4052,7 @@ const HERO_ABILITIES = {
 			castRange: 24,
 			radius: 6,
 			damageAmpPercentage: 0.15,
-			damageAmpPercentageScale: 0.00056,
+			damageAmpPercentageScale: 0.000558,
 			hexDuration: 2,
 			upgrades: [
 				{ cooldown: -10 },   // T1
@@ -4062,10 +4080,8 @@ const HERO_ABILITIES = {
 			cooldown: 12,
 			castRange: 20,
 			radius: 3.5,
-			damage: 25,
-			spiritScaling: 0.64,
-			dPS: 30,
-			dPSScale: 0.7,
+			damage: 70,
+			spiritScaling: 2,
 			moveDistance: 12,
 			maxPieces: 1,
 			fadingSlowPercent: 0.3,
@@ -4074,15 +4090,17 @@ const HERO_ABILITIES = {
 			stackDuration: 0,
 			recastWindow: 0,
 			tileSteps: 2,
+			squareDamage: 25,
+			squareDamageScale: 0.85,
 			upgrades: [
-				{ moveDistance: 5, fadingSlowPercent: 0.15 },   // T1
+				{ moveDistance: 5, fadingSlowPercent: 0.25 },   // T1
 				{ maxPieces: 1, recastWindow: 8 },   // T2
-				{ techArmorDamageReductionPerStack: -0.025, maxStacks: 10, stackDuration: 10, tileSteps: 1 }   // T3
+				{ techArmorDamageReductionPerStack: -0.05, maxStacks: 5, stackDuration: 10, tileSteps: 1 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +5m Move Distance, +15 Fading Slow Percent",
+				"T1: +5 Move Distance, +25 Fading Slow Percent",
 				"T2: +1 Max Pieces, +8 Recast Window",
-				"T3: -2.5 Spirit Armor Damage Reduction Per Stack, +10 Max Stacks, +10 Stack Duration, +1 Tile Steps"
+				"T3: -5 Tech Armor Damage Reduction Per Stack, +5 Max Stacks, +10 Stack Duration, +1 Tile Steps"
 			],
 			notes: [
 				"Move Distance also scales with LevelUpBoons (x0.23)",
@@ -4115,7 +4133,7 @@ const HERO_ABILITIES = {
 			damageLabel: "Damage",
 			cooldown: 33,
 			damage: 50,
-			spiritScaling: 1.3,
+			spiritScaling: 0.9,
 			debuffDuration: 0,
 			fireRateSlow: 0,
 			bonusMoveSpeedPercent: 0,
@@ -4126,36 +4144,36 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ fireRateSlow: 0.25, debuffDuration: 5 },   // T1
 				{ currentHealthPercent: 0.05 },   // T2
-				{ cooldown: -12, immobilizeDuration: 0.5, maxReflectCount: 1 }   // T3
+				{ cooldown: -10, immobilizeDuration: 0.5, maxReflectCount: 1 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +25 Fire Rate Slow, +5 Debuff Duration",
 				"T2: +5 Current Health Percent",
-				"T3: -12 Ability Cooldown, +0.5 Immobilize Duration, +1 Max Reflect Count"
+				"T3: -10 Ability Cooldown, +0.5 Immobilize Duration, +1 Max Reflect Count"
 			],
 			notes: ["Current Health Percent also scales with TechArmorDamageReduction (x0)"]
 		},
 		developQueen: {
 			name: "Develop Queen",
 			damageLabel: "Damage",
-			cooldown: 210,
+			cooldown: 240,
 			castRange: 30,
 			damage: 120,
-			spiritScaling: 1.4,
+			spiritScaling: 1.6,
 			dPS: 50,
 			dPSScale: 0.7,
 			queenBonusMoves: 2,
 			slowPercent: 0.15,
-			checkmateThreshold: 0,
+			checkmateThreshold: 100,
 			tileSteps: 3,
 			upgrades: [
 				{ cooldown: -40 },   // T1
-				{ checkmateThreshold: 200, slowPercent: 0.15 },   // T2
+				{ checkmateThreshold: 150, slowPercent: 0.15 },   // T2
 				{ tileSteps: 1, queenBonusMoves: 2 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -40 Ability Cooldown",
-				"T2: +200 Checkmate Threshold, Checkmate Threshold changed (game value 5, ELevelUpBoons; not applied by abilityAt), +15 Slow Percent",
+				"T2: +150 Checkmate Threshold, +15 Slow Percent",
 				"T3: +1 Tile Steps, +2 Queen Bonus Moves"
 			],
 			notes: ["Checkmate Threshold also scales with LevelUpBoons (x0)"]
@@ -4175,6 +4193,7 @@ const HERO_ABILITIES = {
 			burnRadius: 4.5,
 			healAmpReceivePenaltyPercent: -0.3,
 			healAmpRegenPenaltyPercent: -0.3,
+			weaponScaling: { damage: 1 },
 			upgrades: [
 				{ cooldown: -5 },   // T1
 				{ radius: 1.5, burnRadius: 1.5, burnDuration: 1 },   // T2
@@ -4190,12 +4209,14 @@ const HERO_ABILITIES = {
 		gutshot: {
 			name: "Gutshot",
 			damageLabel: "Damage",
-			cooldown: 23,
+			cooldown: 20,
 			castRange: 10,
 			damage: 60,
 			spiritScaling: 0,
 			stunDuration: 0.6,
 			buffDuration: 0,
+			weaponScaling: { damage: 0.7, bonusDamage: 0.8 },
+			bonusDamage: 30,
 			upgrades: [
 				{ damage: 25 },   // T1
 				{ cooldown: -10, stunDuration: 0.4 },   // T2
@@ -4233,9 +4254,10 @@ const HERO_ABILITIES = {
 			duration: 15,
 			damage: 120,
 			spiritScaling: 0,
-			bonusDamage: 115,
+			bonusDamage: 95,
 			allStakesBlessed: 0,
 			moveSpeed: 0,
+			weaponScaling: { damage: 1.5 },
 			upgrades: [
 				{ moveSpeed: 1.2 },   // T1
 				{ bonusDamage: 65, cooldown: -15 },   // T2
@@ -4314,12 +4336,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ slowPercent: 0.2, enemyDashSlowPercent: -0.22, debuffDuration: 0.5 },   // T1
 				{ minDps: 6, damage: 34 },   // T2
-				{ incomingDamagePercent: 0.15, radius: 1 }   // T3
+				{ incomingDamagePercent: 0.16, radius: 1 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +20 Slow Percent, -22 Enemy Dash Slow Percent, +0.5 Debuff Duration",
 				"T2: +6 Min Dps, +34 Max DPS",
-				"T3: +15 Incoming Damage Percent, +1m Radius"
+				"T3: +16 Incoming Damage Percent, +1 Radius"
 			]
 		},
 		shockingReanimation: {
@@ -4447,12 +4469,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ cooldown: -4, maxDrawDistance: 15 },   // T1
 				{ maxStacks: 5, stackDuration: 10, bonusFireRatePerStack: 0.1 },   // T2
-				{ bulletDamageMultiplier: 0.3, cooldownReductionPerHit: 1, spiritScaling: 0.4 }   // T3
+				{ bulletDamageMultiplier: 0.45, cooldownReductionPerHit: 1, spiritScaling: 0.4 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -4s Cooldown, +15m Max Draw Distance",
 				"T2: +5 Max Stacks, +10s Stack Duration, +10% Fire Rate per Stack",
-				"T3: +30% Bullet Damage Multiplier, +1s Cooldown Reduction per Hit, +0.4 Damage spirit scaling"
+				"T3: +45 Bullet Damage Multiplier, +1 Cooldown Reduction Per Hit, +0.4 Damage spirit scaling"
 			]
 		},
 		flowState: {
@@ -4489,27 +4511,27 @@ const HERO_ABILITIES = {
 			spiritScaling: 1.4,
 			sketchDps: 30,                 // DPS while you look at the subject
 			sketchDpsScale: 0.7,
-			stunDuration: 1,
+			stunDuration: 0.9,
 			buffDuration: 0,
 			hpRegen: 0,
 			hpRegenScale: 0,
 			targetOutgoingDamage: 0,       // decimal; negative = the subject deals less damage
 			moveSpeedBonus: 0,             // decimal (0.2 = 20%)
 			upgrades: [
-				{ buffDuration: 4, hpRegen: 15, hpRegenScale: 0.25 },   // T1
+				{ buffDuration: 4, hpRegen: 15, hpRegenScale: 0.15 },   // T1
 				{ targetOutgoingDamage: -0.35 },   // T2
-				{ cooldown: -11, stunDuration: 0.35, moveSpeedBonus: 0.2 }   // T3
+				{ cooldown: -11, stunDuration: 0.45, moveSpeedBonus: 0.2 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +4s Buff Duration, +15 Health Regen, +0.25 Health Regen spirit scaling",
+				"T1: +4 Buff Duration, +15 Health Regen, +0.15 Health Regen spirit scaling",
 				"T2: Subject deals -35% damage",
-				"T3: -11s Cooldown, +0.35s Stun Duration, +20% Move Speed"
+				"T3: -11 Ability Cooldown, +0.45 Stun Duration, +20 Bonus Move Speed Percent"
 			]
 		},
 		abstractLandscape: {
 			name: "Abstract Landscape",
 			damageLabel: "Damage",
-			cooldown: 165,
+			cooldown: 180,
 			duration: 6,
 			durationScale: 0.04,
 			damage: 100,
@@ -4521,12 +4543,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ cooldown: -20 },   // T1
 				{ spiritLifesteal: 0.25, spiritPower: 15 },   // T2
-				{ silenceDuration: 1.25, duration: 4, destroyOnDamage: -1 }   // T3
+				{ silenceDuration: 1.25, duration: 4 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -20s Cooldown",
 				"T2: +25% Spirit Lifesteal vs heroes, +15 Spirit Power",
-				"T3: +1.25s Silence, +4s Duration, ink no longer breaks"
+				"T3: +1.25 Silence Duration, +4 Ability Duration"
 			]
 		}
 	},
@@ -4540,12 +4562,12 @@ const HERO_ABILITIES = {
 			spiritScaling: 0.7,
 			maxBounces: 2,
 			upgrades: [
-				{ damage: 36, radius: 1.5 },   // T1
+				{ damage: 45, radius: 1.5 },   // T1
 				{ cooldown: -14 },   // T2
 				{ maxBounces: 1, spiritScaling: 0.9 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +36 Damage, +1.5m Radius",
+				"T1: +45 Damage, +1.5 Radius",
 				"T2: -14 Ability Cooldown",
 				"T3: +1 Max Bounces, +0.9 Damage spirit scaling"
 			]
@@ -4716,7 +4738,7 @@ const HERO_ABILITIES = {
 			radius: 5.5,
 			damage: 60,
 			spiritScaling: 0.63,
-			weaponPowerDebuff: -0.25,
+			weaponPowerDebuff: -0.3,
 			fireRateSlow: 0,
 			staminaReduction: 0,
 			upgrades: [
@@ -4734,17 +4756,17 @@ const HERO_ABILITIES = {
 			name: "Willpower",
 			cooldown: 40,
 			duration: 5,
-			moveSpeedBonusPct: 0.15,
+			moveSpeedBonusPct: 0.2,
 			combatBarrier: 125,
 			combatBarrierScale: 0.8,
 			debuffResistance: 0,
 			upgrades: [
-				{ moveSpeedBonusPct: 0.2 },   // T1
+				{ moveSpeedBonusPct: 0.2, combatBarrier: 50 },   // T1
 				{ cooldown: -24, duration: 2 },   // T2
 				{ debuffResistance: 0.3, combatBarrierScale: 2.1 }   // T3
 			],
 			upgradeNotes: [
-				"T1: +20 Move Speed Bonus Pct",
+				"T1: +20 Move Speed Bonus Pct, +50 Combat Barrier",
 				"T2: -24 Ability Cooldown, +2 Ability Duration",
 				"T3: +30 Status Resistance Percent, +2.1 Combat Barrier spirit scaling"
 			]
@@ -4755,7 +4777,7 @@ const HERO_ABILITIES = {
 			cooldown: 34,
 			castRange: 15,
 			damage: 110,
-			spiritScaling: 2.437,
+			spiritScaling: 2.43734,
 			immobilizeDuration: 1.75,
 			bulletArmorReduction: 0,
 			bulletArmorReductionDuration: 0,
@@ -4776,20 +4798,21 @@ const HERO_ABILITIES = {
 			damageLabel: "Pulse DPS",
 			cooldown: 180,
 			duration: 6,
-			radius: 12,
-			damage: 70,
+			radius: 11,
+			damage: 65,
 			spiritScaling: 1.3,
 			bulletResistance: 0.5,
 			spiritResistance: 0.5,
 			unstoppableCastDelay: 0,
+			healthStealPctHero: 0.7,
 			upgrades: [
 				{ radius: 4 },   // T1
-				{ damage: 40.5, cooldown: -30 },   // T2
+				{ damage: 40, cooldown: -40, healthStealPctHero: 0.2 },   // T2
 				{ duration: 4, unstoppableCastDelay: 1, bulletResistance: 0.3, spiritResistance: 0.3 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +4m Radius",
-				"T2: +40.5 Pulse DPS, -30 Ability Cooldown",
+				"T2: +40 Pulse DPS, -40 Ability Cooldown, +20 Health Steal Pct Hero",
 				"T3: +4 Ability Duration, +1 Unstoppable Cast Delay, +30 Bullet Resist, +30 Spirit Resist"
 			]
 		}
@@ -4807,18 +4830,19 @@ const HERO_ABILITIES = {
 			clubSlowPercent: 0.24,
 			diamondResistShred: -0.07,
 			improvedJokerChance: 0,
-			heartHeal: 60,
+			heartHeal: 45,
 			heartHealScale: 0.5,
 			spadeDamageBonus: 60,
+			cardResourceGenBonusPct: 0,
 			upgrades: [
 				{ charges: 2 },   // T1
 				{ damage: 40, spiritScaling: 0.4 },   // T2
-				{ improvedJokerChance: 1, spadeDamageBonus: 40, diamondResistShred: -0.04, heartHeal: 75, heartHealScale: 0.5, clubSlowPercent: 0.12 }   // T3
+				{ improvedJokerChance: 1, spadeDamageBonus: 40, diamondResistShred: -0.04, heartHeal: 75, heartHealScale: 0.5, cardResourceGenBonusPct: 0.08, clubSlowPercent: 0.12 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +2 Ability Charges",
 				"T2: +40 Damage, +0.4 Damage spirit scaling",
-				"T3: +1 Improved Joker Chance, +40 Spade Damage Bonus, -4 Diamond Resist Shred, +75 Heart Heal, +0.5 Heart Heal spirit scaling, +12 Club Slow Percent"
+				"T3: +1 Improved Joker Chance, +40 Spade Damage Bonus, -4 Diamond Resist Shred, +75 Heart Heal, +0.5 Heart Heal spirit scaling, +8 Card Resource Gen Pct Scale, +12 Club Slow Percent"
 			],
 			notes: [
 				"Ability Cooldown also scales with TechCooldown (x0)",
@@ -4827,7 +4851,7 @@ const HERO_ABILITIES = {
 		},
 		projectMind: {
 			name: "Project Mind",
-			cooldown: 46,
+			cooldown: 50,
 			castRange: 25,
 			combatBarrier: 0,
 			combatBarrierScale: 0,
@@ -4855,12 +4879,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ cooldown: -20 },   // T1
 				{ bonusFireRate: 0.1, duration: 3 },   // T2
-				{ spiritScaling: 0.045, unlimitedAmmo: 1 }   // T3
+				{ spiritScaling: 0.03, unlimitedAmmo: 1 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -20 Ability Cooldown",
 				"T2: +10 Bonus Fire Rate, +3 Ability Duration",
-				"T3: +0.045 Magic Damage Per Bullet spirit scaling, +1 Unlimited Ammo"
+				"T3: +0.03 Magic Damage Per Bullet spirit scaling, +1 Unlimited Ammo"
 			]
 		},
 		telekinesis: {
@@ -4890,25 +4914,25 @@ const HERO_ABILITIES = {
 			damageLabel: "Full Charge Damage",
 			cooldown: 12,
 			damage: 145,
-			spiritScaling: 1.85,
+			spiritScaling: 1.96,
 			slashLength: 22,
 			slowDuration: 0,
 			slowPercent: 0,
 			upgrades: [
 				{ slowDuration: 3, slowPercent: 0.32 },   // T1
 				{ cooldown: -4 },   // T2
-				{ damage: 150, spiritScaling: 0.5, slashLength: 8 }   // T3
+				{ damage: 150, spiritScaling: 0.53, slashLength: 8 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +3 Slow Duration, +32 Slow Percent",
 				"T2: -4 Ability Cooldown",
-				"T3: +150 Full Charge Damage, +0.5 Full Charge Damage spirit scaling, +8m Slash Length"
+				"T3: +150 Full Charge Damage, +0.53 Full Charge Damage spirit scaling, +8 Slash Length"
 			]
 		},
 		flyingSlash: {
 			name: "Flying Slash",
 			cooldown: 36,
-			castRange: 26,
+			castRange: 23,
 			charges: 1,
 			chargeCooldown: 0,
 			spiritPower: 0,
@@ -4917,12 +4941,12 @@ const HERO_ABILITIES = {
 			upgrades: [
 				{ cooldown: -18 },   // T1
 				{ spiritPower: 35, buffDuration: 6 },   // T2
-				{ castRange: 15, canGrappleAllyHeroes: 1, charges: 2, chargeCooldown: 5 }   // T3
+				{ castRange: 8, canGrappleAllyHeroes: 1, charges: 2, chargeCooldown: 5 }   // T3
 			],
 			upgradeNotes: [
 				"T1: -18 Ability Cooldown",
 				"T2: +35 Spirit Bonus, +6 Buff Duration",
-				"T3: +15m Ability Cast Range, +1 Can Grapple Ally Heroes, +2 Ability Charges, +5 Ability Cooldown Between Charge"
+				"T3: +8 Ability Cast Range, +1 Can Grapple Ally Heroes, +2 Ability Charges"
 			]
 		},
 		crimsonSlash: {
@@ -4933,7 +4957,7 @@ const HERO_ABILITIES = {
 			damage: 55,
 			spiritScaling: 0.37,
 			healFixedHealth: 55,
-			healFixedHealthScale: 1.036,
+			healFixedHealthScale: 1.03587,
 			healMaxHealth: 0,
 			buffDuration: 0,
 			buffMeleeDamage: 0,
@@ -4951,7 +4975,7 @@ const HERO_ABILITIES = {
 		},
 		shadowTransformation: {
 			name: "Shadow Transformation",
-			cooldown: 150,
+			cooldown: 160,
 			duration: 5,
 			moveSpeed: 0,
 			weaponDamageBonus: 0,
@@ -4959,12 +4983,12 @@ const HERO_ABILITIES = {
 			spiritResistance: 0.3,
 			upgrades: [
 				{ weaponDamageBonus: 7 },   // T1
-				{ moveSpeed: 4, cooldown: -20 },   // T2
+				{ moveSpeed: 4, cooldown: -30 },   // T2
 				{ duration: 3, bulletResistance: 0.3, spiritResistance: 0.3 }   // T3
 			],
 			upgradeNotes: [
 				"T1: +7 Weapon Damage Bonus",
-				"T2: +4m Bonus Move Speed, -20 Ability Cooldown",
+				"T2: +4 Bonus Move Speed, -30 Ability Cooldown",
 				"T3: +3 Ability Duration, +30 Bullet Resist, +30 Spirit Resist"
 			]
 		}
@@ -5258,7 +5282,7 @@ const SHOP_ITEMS = {
 		cost: 800,
 		category: "Spirit",
 		type: "Active",
-		bonusDamageAmp: -0.15, //percentage, a damage PENALTY while held
+		bonusDamageAmp: -0.12, //percentage, a damage PENALTY while held
 		bonusSprintSpeed: 1, //meters
 		bonusOutOfCombatRegen: 1,
 		passiveEffect: "Accrues 80 souls per minute. Hatching grants the accrued souls plus a permanent buff for every 80 souls accrued."
@@ -5308,7 +5332,7 @@ const SHOP_ITEMS = {
 		category: "Spirit",
 		type: "Basic",
 		bonusSpiritDamage: 40,
-		itemSpiritScale: 0.37,
+		itemSpiritScale: 0.372,
 		itemPassiveCooldown: 8, //seconds (16s after a light melee)
 		itemDuration: 6, //seconds
 		debuffEffect: "-6% Spirit Resist",
@@ -5345,7 +5369,7 @@ const SHOP_ITEMS = {
 		type: "Active",
 		bonusSpiritResistance: 0.06, //percentage
 		bonusSpiritDamage: 95,
-		itemSpiritScale: 0.47,
+		itemSpiritScale: 0.465,
 		itemActiveCooldown: 25, //seconds
 		itemDuration: 4, //seconds
 		debuffEffect: "-48% Move Speed",
@@ -5424,9 +5448,9 @@ const SHOP_ITEMS = {
 		category: "Spirit",
 		type: "Active",
 		bonusMaxHealth: 50,
-		itemActiveCooldown: 18, //seconds
+		itemActiveCooldown: 22, //seconds
 		itemDuration: 12, //seconds
-		itemActiveCastRange: 40, //meters
+		itemActiveCastRange: 35, //meters
 		debuffEffect: "-9% Spirit Resist / -30 Spirit Power"
 	}),
 	suppressor: new Item({
@@ -5519,7 +5543,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Active",
-		bonusMaxHealth: 50,
+		bonusMaxHealth: 90,
 		bonusSpiritDamage: 75,
 		itemSpiritScale: 0.7,
 		itemActiveCooldown: 42, //seconds
@@ -5586,7 +5610,7 @@ const SHOP_ITEMS = {
 		category: "Spirit",
 		type: "Basic",
 		bonusMaxHealth: 100,
-		bonusMeleeResist: 0.18, //percentage
+		bonusMeleeResist: 0.22, //percentage
 		bonusSpiritDamage: 25,
 		itemSpiritScale: 0.23,
 		itemPassiveCooldown: 1.4, //seconds
@@ -5602,7 +5626,7 @@ const SHOP_ITEMS = {
 		buildsFrom: "coldFront",
 		bonusSpiritResistance: 0.1, //percentage
 		bonusSpiritDamage: 175,
-		itemSpiritScale: 0.7,
+		itemSpiritScale: 0.6975,
 		itemActiveCooldown: 24, //seconds
 		itemDuration: 1, //seconds, freeze
 		passiveEffect: "Expanding ice blast (16m radius) that freezes, then slows."
@@ -5666,7 +5690,7 @@ const SHOP_ITEMS = {
 		type: "Active",
 		buildsFrom: "spiritSap",
 		bonusFireRate: 0.1, //percentage
-		itemActiveCooldown: 45, //seconds
+		itemActiveCooldown: 40, //seconds
 		itemDuration: 12, //seconds
 		itemActiveCastRange: 25, //meters
 		debuffEffect: "Silence / -9% Spirit Resist / -30 Spirit Power; 35% of damage dealt repeats when it ends"
@@ -5802,7 +5826,7 @@ const SHOP_ITEMS = {
 		cost: 800,
 		category: "Weapon",
 		bonusWeaponDamage: 0.08,
-		bonusVelocity: 0.6
+		bonusVelocity: 0.45
 	}),
 	monsterRounds: new Item({
 		name: "Monster Rounds",
@@ -6108,7 +6132,7 @@ const SHOP_ITEMS = {
 		bonusWeaponDamage: 0.1,
 		bonusSprintSpeed: 1,
 		bonusMovementSpeed: -0.7,
-		bonusFalloffRange: 0.2,
+		bonusFalloffRange: 0.18,
 		passiveEffect: "Also: Bonus Zoom Percent 25 | Passive: Deal additional Weapon Damage when beyond a minimum distance from your target. [Long Range Bonus Weapon Power Min Range 15m, Long Range Bonus Weapon Power 60]",
 		buildsFrom: "longRange"
 	}),
@@ -6198,7 +6222,7 @@ const SHOP_ITEMS = {
 		name: "Glass Cannon",
 		cost: 6400,
 		category: "Weapon",
-		bonusWeaponDamage: 0.8,
+		bonusWeaponDamage: 0.85,
 		bonusBaseHealth: -0.13,
 		passiveEffect: "Passive: Each hero kill grants permanent Fire Rate (up to a max of 8 times). Death results in the loss of 1 stack. [Fire Rate Per Kill 7]"
 	}),
@@ -6235,9 +6259,9 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Weapon",
 		bonusAbilityDuration: 0.13,
-		bonusSpiritLifeSteal: 0.13,
+		bonusSpiritLifeSteal: 0.15,
 		bonusMaxHealth: 90,
-		bonusSpiritPower: 6,
+		bonusSpiritPower: 8,
 		passiveEffect: "Passive: Gain bonus Fire Rate, Spirit Power and Spirit Lifesteal by charging up when shooting enemy heroes. [Build Up Per Shot 1.08, Ability Duration 15s, Bonus Fire Rate 25, Bonus Spirit 30, Bonus Spirit Lifesteal 10]",
 		itemDuration: 15,
 		buildsFrom: "spiritLifesteal"
@@ -6319,13 +6343,14 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Vitality",
 		bonusMaxHealth: 90,
-		bonusWeaponDamage: 0.06,
-		bonusWeaponLifeSteal: 0.13
+		bonusWeaponDamage: 0.1,
+		bonusWeaponLifeSteal: 0.15
 	}),
 	debuffReducer: new Item({
 		name: "Debuff Reducer",
 		cost: 1600,
 		category: "Vitality",
+		bonusDebuffResistance: 0.25,
 		bonusMaxHealth: 90,
 		passiveEffect: "Passive: Reduces the duration of all negative effects applied to you. [Status Resistance Percent 25s]"
 	}),
@@ -6371,7 +6396,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Vitality",
 		bonusHealthRegen: 3,
-		bonusOutOfCombatRegen: 1,
+		bonusOutOfCombatRegen: 2,
 		passiveEffect: "Passive: Increases the effectiveness of your healing. [Heal Amp Cast Percent 20]",
 		buildsFrom: "extraRegen"
 	}),
@@ -6400,6 +6425,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Vitality",
 		type: "Active",
+		bonusWeaponResistance: 0.1,
 		passiveEffect: "Active: Automatically fire a bullet towards any attacker who damages you with their abilities or weapon. [Ability Duration 6.5s, Bullet Damage Reflected Pct 65, Spirit Damage Reflected Pct 25]",
 		itemActiveCooldown: 23,
 		itemDuration: 6.5
@@ -6409,8 +6435,8 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Vitality",
 		bonusMaxHealth: 90,
-		bonusSpiritPower: 6,
-		bonusSpiritLifeSteal: 0.13
+		bonusSpiritPower: 8,
+		bonusSpiritLifeSteal: 0.15
 	}),
 	spiritShielding: new Item({
 		name: "Spirit Shielding",
@@ -6445,8 +6471,8 @@ const SHOP_ITEMS = {
 		name: "Bullet Resilience",
 		cost: 3200,
 		category: "Vitality",
-		bonusOutOfCombatRegen: 3,
-		bonusWeaponResistance: 0.3,
+		bonusOutOfCombatRegen: 5,
+		bonusWeaponResistance: 0.35,
 		passiveEffect: "Passive: When below 50% health, gain additional Bullet Resist. [Health Threshold 50, Bullet Resist Below Threshold 15]"
 	}),
 	counterspell: new Item({
@@ -6465,7 +6491,7 @@ const SHOP_ITEMS = {
 		type: "Active",
 		bonusSpiritResistance: 0.1,
 		passiveEffect: "Active: Purge all non-ultimate negative effects currently applied to you. If any effects were removed, heal yourself and gain a move speed bonus. Cannot be used while Stunned or Slept. [Active Bonus Move Speed 2m, Buff Duration 3s, Heal On Activate 250]",
-		itemActiveCooldown: 45
+		itemActiveCooldown: 52
 	}),
 	fortitude: new Item({
 		name: "Fortitude",
@@ -6480,9 +6506,9 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Vitality",
 		type: "Active",
-		bonusWeaponLifeSteal: 0.14,
+		bonusWeaponLifeSteal: 0.15,
 		bonusMaxHealth: 100,
-		bonusWeaponDamage: 0.06,
+		bonusWeaponDamage: 0.1,
 		passiveEffect: "Active: Grants Fire Rate, Spirit Resistance and Move Speed, and removes the Move Speed penalty while shooting, but Silences you and disables stamina usage and regeneration. [Ability Duration 6.5s, Active Bonus Fire Rate 32, Active Bonus Move Speed 1m, Spirit Resist 40]",
 		itemActiveCooldown: 18,
 		itemDuration: 6.5,
@@ -6584,7 +6610,7 @@ const SHOP_ITEMS = {
 		bonusMaxHealth: 200,
 		bonusWeaponResistance: 0.15,
 		passiveEffect: "Passive: When you would take lethal damage, instead become temporarily death immune and remove all non-stun debuffs. While death immune, you deal reduced damage and have reduced healing. [Death Immunity Damage Reduction -60, Heal Amp Receive Penalty Percent -60, Death Immunity Duration 4.5s]",
-		itemPassiveCooldown: 90
+		itemPassiveCooldown: 105
 	}),
 	colossus: new Item({
 		name: "Colossus",
@@ -6606,7 +6632,7 @@ const SHOP_ITEMS = {
 		bonusAbilityRange: 0.1,
 		bonusOutOfCombatRegen: 1.5,
 		passiveEffect: "Active: Remove all non-stun debuffs from the target and provide them with a Barrier and Move Speed. Can be self-cast. Cooldown is reduced by half when cast on someone else. [Buff Duration 6s, Ability Cast Range 40m, Combat Barrier 600, Bonus Move Speed 2.75m]",
-		itemActiveCooldown: 45,
+		itemActiveCooldown: 55,
 		itemActiveCastRange: 40,
 		buildsFrom: "guardianWard"
 	}),
@@ -6647,10 +6673,10 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Vitality",
 		type: "Active",
-		bonusSpiritLifeSteal: 0.13,
+		bonusSpiritLifeSteal: 0.15,
 		bonusSpiritResistance: 0.1,
 		bonusMaxHealth: 100,
-		bonusSpiritPower: 6,
+		bonusSpiritPower: 8,
 		passiveEffect: "Active: Gain Spirit Lifesteal and Spirit Power. [Ability Duration 7s, Ability Lifesteal Percent Hero 70, Bonus Spirit 30]",
 		itemActiveCooldown: 30,
 		itemDuration: 7,
@@ -6670,7 +6696,7 @@ const SHOP_ITEMS = {
 		category: "Vitality",
 		bonusMovementSpeed: 2.5,
 		bonusMeleeResist: 0.25,
-		bonusHealthRegen: 8,
+		bonusHealthRegen: 15,
 		passiveEffect: "Also: Slow Resistance Percent 50 | Effect: Enemies that shoot you have their Fire Rate slowed. [Fire Rate Slow Duration 4s, Fire Rate Slow 40]",
 		buildsFrom: "enduringSpeed"
 	}),
@@ -6681,8 +6707,8 @@ const SHOP_ITEMS = {
 		bonusMaxHealth: 180,
 		bonusWeaponDamage: 0.12,
 		bonusSpiritPower: 12,
-		bonusSpiritLifeSteal: 0.28,
-		bonusWeaponLifeSteal: 0.28,
+		bonusSpiritLifeSteal: 0.3,
+		bonusWeaponLifeSteal: 0.3,
 		buildsFrom: "bulletLifesteal"
 	}),
 	phantomStrike: new Item({
@@ -6740,10 +6766,10 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Vitality",
 		type: "Active",
-		bonusWeaponLifeSteal: 0.13,
+		bonusWeaponLifeSteal: 0.15,
 		bonusWeaponResistance: 0.1,
 		bonusMaxHealth: 100,
-		bonusWeaponDamage: 0.06,
+		bonusWeaponDamage: 0.1,
 		passiveEffect: "Active: Grants Lifesteal, Fire Rate, and Ammo. This added Ammo is not limited by your max magazine size. [Active Reload Percent 75, Ability Duration 5s, Active Bonus Lifesteal 70, Active Bonus Fire Rate 34]",
 		itemActiveCooldown: 30,
 		itemDuration: 5,

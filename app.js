@@ -78,7 +78,7 @@ function itemSearchText(key) {
   const stats = Object.keys(item)
     .filter(k => k.startsWith("bonus") && item[k] !== 0)
     .map(k => STAT_LABELS[k] ?? k);
-  return [item.name, ...(ITEM_KEYWORDS[key] ?? []), ...stats].join(" ").toLowerCase();
+  return [item.name, ...(ITEM_KEYWORDS[key] ?? []), ...stats, item.passiveEffect ?? ""].join(" ").toLowerCase();
 }
 const shopBox = document.querySelector("#shop");
 const shopTiles = [];   
@@ -96,7 +96,7 @@ for (const cat of ITEM_CATEGORIES) {
         for (const key of sortedItemKeys.filter(k => SHOP_ITEMS[k].category === cat && SHOP_ITEMS[k].cost === tier)) {
             const img = document.createElement("img");
             img.src = ITEM_IMAGE_ROOT + ITEM_IMAGES[key];
-            img.title = SHOP_ITEMS[key].name;
+            img.title = [SHOP_ITEMS[key].name, itemTooltip(key)].filter(Boolean).join("\n\n");
             img.className = "shop-tile";
             img.dataset.search = itemSearchText(key);
             shopTiles.push(img);
@@ -156,16 +156,7 @@ function formatStat(key, value) {
 function colorSelect(sel){
     const key = sel.value;
     const item = SHOP_ITEMS[key];
-    const stats = item ? Object.keys(item)
-    .filter(k => k.startsWith("bonus") && item[k] !== 0)
-    .map(k => {
-      const label = STAT_LABELS[k] ?? " " + k;
-      const v = label.startsWith("%") ? round2(item[k] * 100) : item[k];                             
-      return "+" + v + label;
-    })
-    .join("\n") : "";
-
-  sel.title = [item?.passiveEffect, stats].filter(Boolean).join("\n\n");
+    sel.title = itemTooltip(sel.value);
     const colors = item ? ITEM_COLORS[item.category]?.[item.cost] : null;
     if (colors) {
         sel.style.backgroundColor = colors.bg;
@@ -174,6 +165,21 @@ function colorSelect(sel){
         sel.style.backgroundColor = "";
         sel.style.color = "";
     }    
+}
+function itemTooltip(key) {
+  const item = SHOP_ITEMS[key];
+  if (!item) return "";
+
+  const stats = Object.keys(item)
+    .filter(k => k.startsWith("bonus") && item[k] !== 0)
+    .map(k => {
+      const label = STAT_LABELS[k] ?? " " + k;
+      const v = label.startsWith("%") ? round2(item[k] * 100) : item[k];
+      return "+" + v + label;
+    })
+    .join("\n");
+
+  return [item.passiveEffect, stats].filter(Boolean).join("\n\n");
 }
 function update() {
     const hero = roster[heroSelect.value];  
