@@ -70,3 +70,16 @@ tr:nth-child(even) td { background: #f4f4f4; }
 .tabs { display: flex; gap: 4px; margin: 12px 0; }
 .tab { padding: 6px 14px; border: 1px solid #ccc; border-radius: 6px 6px 0 0; background: #f4f4f4; cursor: pointer; }
 .tab.active { background: white; font-weight: bold; border-bottom-color: white; }
+
+#preview-window {
+  position: fixed;
+  background-color: dimgray;
+  color: white;
+  padding: 8px 12px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  font-size: 14px;
+  display: none;
+  z-index: 1000;
+  pointer-events: none;
+}

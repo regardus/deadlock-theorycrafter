@@ -1,6 +1,7 @@
 const heroSelect = document.querySelector("#hero");
 const enemySelect = document.querySelector("#enemy-hero");
 const itemsBox = document.querySelector("#items");
+const previewWindow = document.querySelector("#preview-window");
 const STAT_DISPLAY = {
   // Vitality
   hp:           { label: "Health", group: "Vitality" },
@@ -80,6 +81,18 @@ function itemSearchText(key) {
     .map(k => STAT_LABELS[k] ?? k);
   return [item.name, ...(ITEM_KEYWORDS[key] ?? []), ...stats, item.passiveEffect ?? ""].join(" ").toLowerCase();
 }
+function showItemPreview(key) {
+  const hero = roster[heroSelect.value];
+  if (!hero) return;
+  const build = itemSelects
+    .map(sel => sel.value)
+    .filter(v => v !== ""); 
+  const previewData = previewItemStats(hero, build, key);
+  const previewText = Object.keys(previewData)
+    .map(k => `${STAT_DISPLAY[k].label}: ${formatStat(k, previewData[k])}`);
+  previewWindow.innerHTML = `<strong>${SHOP_ITEMS[key].name}</strong><br>` + previewText.join("<br>");
+  previewWindow.style.display = "block";
+}
 const shopBox = document.querySelector("#shop");
 const shopTiles = [];   
 
@@ -102,6 +115,12 @@ for (const cat of ITEM_CATEGORIES) {
             shopTiles.push(img);
             img.style.backgroundColor = colors.bg;
             img.addEventListener("click", () => addItem(key));
+            img.addEventListener("mouseenter", () => showItemPreview(key));
+            img.addEventListener("mouseleave", () => previewWindow.style.display = "none");
+            img.addEventListener("mousemove", (e) => {
+                previewWindow.style.left = e.clientX + 15 + "px";
+                previewWindow.style.top = e.clientY + 15 + "px";
+            });
             row.appendChild(img);
         }
         shopBox.appendChild(row);
@@ -180,6 +199,23 @@ function itemTooltip(key) {
     .join("\n");
 
   return [item.passiveEffect, stats].filter(Boolean).join("\n\n");
+}
+function previewItemStats(hero, currentBuild, itemKey) {
+    //Guard Clause: if the item is already in the current build, return an empty object.
+    if (currentBuild.includes(itemKey)) {
+        return {};
+    }
+    //-----------------------------------------------------------------------------------
+    const statsBefore = buildStats(hero, currentBuild);
+    const statsAfter = buildStats(hero, [...currentBuild, itemKey]);
+    const statChanges = {};
+    for (const stat in statsAfter) {
+        const change = round2(statsAfter[stat] - statsBefore[stat]);
+        if (change !== 0) {
+            statChanges[stat] = change;
+        }
+    }
+    return statChanges;
 }
 function update() {
     const hero = roster[heroSelect.value];  
