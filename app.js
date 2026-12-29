@@ -179,10 +179,10 @@ function addItem(key) {
   // Guard clause: if the item is already in the build stop
   if (userBuild.includes(key)) return;
   // Guard clause: if the clicked item is a component of another item that is already in the build, stop
-  if (userBuild.some(k => SHOP_ITEMS[k].buildsFrom === key)) return;
+  if (userBuild.some(k => SHOP_ITEMS[k].buildsFrom.includes(key))) return;
   // Remove the component this item builds from from the current build if it exists
-  const component = SHOP_ITEMS[key].buildsFrom;
-  userBuild = userBuild.filter(k => k !== component);  
+  const components = SHOP_ITEMS[key].buildsFrom;
+  userBuild = userBuild.filter(k => !components.includes(k));  
   // Guard clause: if the build is full stop
   if (userBuild.length >= 12) return;
   userBuild.push(key);

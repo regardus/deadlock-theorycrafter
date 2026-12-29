@@ -363,7 +363,7 @@ Item.DEFAULTS = {
 	itemBoonScale: 0, 				// flat amount
 
 	// Added for the full spirit list
-	buildsFrom: "",                 // key of the component item this upgrades from, e.g. "extraSpirit"
+	buildsFrom: [],                 // keys of the component items this upgrades from, e.g. ["extraSpirit"] (two for Sharpshooter and Leech)
 	bonusOutOfCombatRegen: 0, 		// flat amount
 	bonusItemCooldown: 0, 			// decimal (0.25 = 25%)           
 	bonusMeleeResist: 0, 			// decimal (0.25 = 25%)
@@ -5345,7 +5345,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "extraStamina", // vitality item, not added yet
+		buildsFrom: ["extraStamina"], // vitality item, not added yet
 		bonusStamina: 1,
 		bonusStaminaRecovery: 0.12, //percentage
 		itemDuration: 7, //seconds, cast window
@@ -5396,7 +5396,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "extraSpirit",
+		buildsFrom: ["extraSpirit"],
 		bonusSpiritPower: 18,
 		bonusOutOfCombatRegen: 1.5
 	}),
@@ -5484,7 +5484,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Active",
-		buildsFrom: "rustedBarrel",
+		buildsFrom: ["rustedBarrel"],
 		bonusMaxHealth: 75,
 		bonusSprintSpeed: 0.75, //meters
 		itemActiveCooldown: 16, //seconds
@@ -5497,7 +5497,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "mysticExpansion",
+		buildsFrom: ["mysticExpansion"],
 		bonusSpiritResistance: 0.1, //percentage
 		bonusAbilityRange: 0.3 //percentage
 	}),
@@ -5517,7 +5517,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "mysticRegeneration",
+		buildsFrom: ["mysticRegeneration"],
 		bonusMaxHealth: 90,
 		itemHealthRegen: 4,
 		itemSpiritScale: 0.035, // regen per spirit power
@@ -5532,7 +5532,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "extraCharge",
+		buildsFrom: ["extraCharge"],
 		bonusAbilityCharges: 2,
 		bonusChargeRecharge: 0.3, //percentage
 		bonusChargedCooldown: 0.14, //percentage
@@ -5555,7 +5555,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "spiritStrike",
+		buildsFrom: ["spiritStrike"],
 		bonusMeleeDamage: 0.07, //percentage
 		bonusMaxHealth: 75,
 		bonusSpiritDamage: 50,
@@ -5570,7 +5570,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "compressCooldown",
+		buildsFrom: ["compressCooldown"],
 		bonusOutOfCombatRegen: 4,
 		bonusAbilityCooldown: 0.2 //percentage
 	}),
@@ -5579,7 +5579,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "durationExtender",
+		buildsFrom: ["durationExtender"],
 		bonusWeaponResistance: 0.08, //percentage
 		bonusAbilityDuration: 0.28 //percentage
 	}),
@@ -5588,7 +5588,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Imbue",
-		buildsFrom: "extraSpirit",
+		buildsFrom: ["extraSpirit"],
 		itemPassiveCooldown: 14, //seconds
 		itemDuration: 8, //seconds
 		passiveEffect: "+28 spirit power on the imbued ability; using it grants +20% fire rate and +1.75m move speed for 8s."
@@ -5598,7 +5598,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "mysticBurst",
+		buildsFrom: ["mysticBurst"],
 		bonusMaxHealth: 50,
 		bonusSpiritDamage: 40,
 		chargeUpTime: 14, //seconds
@@ -5623,7 +5623,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Active",
-		buildsFrom: "coldFront",
+		buildsFrom: ["coldFront"],
 		bonusSpiritResistance: 0.1, //percentage
 		bonusSpiritDamage: 175,
 		itemSpiritScale: 0.6975,
@@ -5636,7 +5636,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "improvedSpirit",
+		buildsFrom: ["improvedSpirit"],
 		bonusSpiritPower: 30,
 		bonusSpiritPowerPercent: 0.15, //percentage
 		bonusMaxHealth: 75,
@@ -5668,7 +5668,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "mysticVulnerability",
+		buildsFrom: ["mysticVulnerability"],
 		bonusSpiritResistance: 0.17, //percentage
 		itemPassiveCooldown: 0.7, //seconds
 		itemDuration: 12, //seconds
@@ -5688,7 +5688,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Active",
-		buildsFrom: "spiritSap",
+		buildsFrom: ["spiritSap"],
 		bonusFireRate: 0.1, //percentage
 		itemActiveCooldown: 40, //seconds
 		itemDuration: 12, //seconds
@@ -5700,7 +5700,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "mysticSlow",
+		buildsFrom: ["mysticSlow"],
 		bonusMaxHealth: 50,
 		bonusSprintSpeed: 0.75, //meters
 		bonusSpiritDamage: 150,
@@ -5725,7 +5725,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Imbue",
-		buildsFrom: "quicksilverReload",
+		buildsFrom: ["quicksilverReload"],
 		bonusAmmoPercent: 0.2, //percentage
 		bonusSpiritPower: 7,
 		chargeUpTime: 14, //seconds
@@ -5780,7 +5780,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Basic",
-		buildsFrom: "superiorCooldown",
+		buildsFrom: ["superiorCooldown"],
 		bonusOutOfCombatRegen: 4,
 		bonusAbilityCooldown: 0.25, //percentage
 		bonusItemCooldown: 0.25 //percentage
@@ -5790,7 +5790,7 @@ const SHOP_ITEMS = {
 		cost: 6400,
 		category: "Spirit",
 		type: "Active",
-		buildsFrom: "slowingHex",
+		buildsFrom: ["slowingHex"],
 		bonusAbilityRange: 0.08, //percentage
 		bonusSprintSpeed: 0.75, //meters
 		itemActiveCooldown: 42, //seconds
@@ -5887,7 +5887,7 @@ const SHOP_ITEMS = {
 		bonusStaminaRecovery: 0.12,
 		passiveEffect: "Passive: When you Dash-Jump you gain Fire Rate and bonus Ammo until your next reload. Lasts up to 7s. [Ability Duration 7s, Bonus Fire Rate 25, Bonus Clip Size 6]",
 		itemDuration: 7,
-		buildsFrom: "extraStamina"
+		buildsFrom: ["extraStamina"]
 	}),
 	longRange: new Item({
 		name: "Long Range",
@@ -5923,7 +5923,7 @@ const SHOP_ITEMS = {
 		bonusWeaponDamage: 0.08,
 		bonusSpiritPower: 7,
 		passiveEffect: "Passive: Your attacks have additional Weapon Damage against enemies above 50% health. [Base Attack Damage Percent Bonus 25]",
-		buildsFrom: "highVelocityRounds"
+		buildsFrom: ["highVelocityRounds"]
 	}),
 	rechargingRush: new Item({
 		name: "Recharging Rush",
@@ -5969,7 +5969,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusSprintSpeed: 0.75,
 		bonusFireRate: 0.2,
-		buildsFrom: "rapidRounds"
+		buildsFrom: ["rapidRounds"]
 	}),
 	titanicMagazine: new Item({
 		name: "Titanic Magazine",
@@ -5977,7 +5977,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusWeaponDamage: 0.14,
 		bonusAmmoPercent: 1,
-		buildsFrom: "extendedMagazine"
+		buildsFrom: ["extendedMagazine"]
 	}),
 	weakeningHeadshot: new Item({
 		name: "Weakening Headshot",
@@ -6005,7 +6005,7 @@ const SHOP_ITEMS = {
 		type: "Imbue",
 		passiveEffect: "Passive: Imbue an ability with increased range. Dealing damage with that ability grants you increased weapon damage per unique hero hit. Has reduced effect on non-heroes. [Ability Duration 20s, Weapon Power Per Stack Non Hero 5, Non Hero Stack Limit 8, Weapon Power Per Stack 20, Spirit Range Multiplier 22]",
 		itemDuration: 20,
-		buildsFrom: "mysticExpansion"
+		buildsFrom: ["mysticExpansion"]
 	}),
 	berserker: new Item({
 		name: "Berserker",
@@ -6033,7 +6033,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Effect: Briefly gain Fire Rate and Move Speed when one of your bullets hits an enemy hero. [Cooldown 9s,Ability Duration 4.5s, Activated Fire Rate 32, Bonus Move Speed 1.25m]",
 		itemPassiveCooldown: 9,
 		itemDuration: 4.5,
-		buildsFrom: "rapidRounds"
+		buildsFrom: ["rapidRounds"]
 	}),
 	cultistSacrifice: new Item({
 		name: "Cultist Sacrifice",
@@ -6045,7 +6045,7 @@ const SHOP_ITEMS = {
 		itemActiveCooldown: 270,
 		itemDuration: 160,
 		itemActiveCastRange: 7,
-		buildsFrom: "monsterRounds"
+		buildsFrom: ["monsterRounds"]
 	}),
 	escalatingResilience: new Item({
 		name: "Escalating Resilience",
@@ -6055,7 +6055,7 @@ const SHOP_ITEMS = {
 		bonusWeaponDamage: 0.18,
 		bonusAmmoPercent: 0.35,
 		passiveEffect: "Passive: Grants Bullet Resist when your bullets hit an enemy hero. Each shot can only grant one stack. [Bullet Resist Per Stack 2, Bullet Resist Duration 24, Max Armor Stacks 30]",
-		buildsFrom: "extendedMagazine"
+		buildsFrom: ["extendedMagazine"]
 	}),
 	expressShot: new Item({
 		name: "Express Shot",
@@ -6065,7 +6065,7 @@ const SHOP_ITEMS = {
 		bonusVelocity: 0.6,
 		passiveEffect: "Passive: Your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo. [Cooldown 8s,Proc Bullet Velocity 100, Proc Ammo Consumed 2, Proc Base Attack Damage Percent 125, Proc Base Attack Damage Percent Alt Fire 40]",
 		itemPassiveCooldown: 8,
-		buildsFrom: "highVelocityRounds"
+		buildsFrom: ["highVelocityRounds"]
 	}),
 	headhunter: new Item({
 		name: "Headhunter",
@@ -6075,7 +6075,7 @@ const SHOP_ITEMS = {
 		bonusMaxHealth: 50,
 		passiveEffect: "Passive: Your next headshot against an enemy Hero deals Bonus Weapon Damage, Heal you, and briefly grants Bonus Move Speed. [Cooldown 8s, Bonus Move Speed 1.75m, Movement Speed Bonus Duration 3s, Head Shot Bonus Damage 75, Heal Percent Per Headshot 4]",
 		itemPassiveCooldown: 8,
-		buildsFrom: "headshotBooster"
+		buildsFrom: ["headshotBooster"]
 	}),
 	heroicAura: new Item({
 		name: "Heroic Aura",
@@ -6110,7 +6110,7 @@ const SHOP_ITEMS = {
 		bonusMaxHealth: 75,
 		bonusMeleeResist: 0.3,
 		passiveEffect: "Passive: When in close range to your target, gain Weapon Damage and your bullets apply a Movement Slow. [Slow Duration 2s, Close Range Bonus Damage Range 15m, Close Range Bonus Weapon Power 50, Slow Percent 20]",
-		buildsFrom: "closeQuarters"
+		buildsFrom: ["closeQuarters"]
 	}),
 	shadowWeave: new Item({
 		name: "Shadow Weave",
@@ -6122,7 +6122,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed. [Cooldown 37s,Spotted Radius 20m, Invis Move Speed Mod 5m, Ability Duration 13s] | Active: Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Fire Rate, Spirit Power and Melee Damage. [Ambush Duration 5s, Ambush Bonus Fire Rate 25, Ambush Bonus Spirit Power 25, Ambush Bonus Melee Damage 25]",
 		itemActiveCooldown: 37,
 		itemDuration: 13,
-		buildsFrom: "sprintBoots"
+		buildsFrom: ["sprintBoots"]
 	}),
 	sharpshooter: new Item({
 		name: "Sharpshooter",
@@ -6134,7 +6134,7 @@ const SHOP_ITEMS = {
 		bonusMovementSpeed: -0.7,
 		bonusFalloffRange: 0.18,
 		passiveEffect: "Also: Bonus Zoom Percent 25 | Passive: Deal additional Weapon Damage when beyond a minimum distance from your target. [Long Range Bonus Weapon Power Min Range 15m, Long Range Bonus Weapon Power 60]",
-		buildsFrom: "longRange"
+		buildsFrom: ["longRange", "highVelocityRounds"]
 	}),
 	spiritRend: new Item({
 		name: "Spirit Rend",
@@ -6142,7 +6142,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusMaxHealth: 75,
 		passiveEffect: "Effect: Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them. [Spirit Armor Damage Reduction -8, Ability Lifesteal Percent Hero 10] | Passive: Landing headshots against the target reduces their Spirit Resist further. [Cooldown 2s, Debuff Duration 8s, Max Stacks 4, Proc Cooldown 2s, Magic Resist Reduction -7]",
-		buildsFrom: "spiritShredder"
+		buildsFrom: ["spiritShredder"]
 	}),
 	teslaBullets: new Item({
 		name: "Tesla Bullets",
@@ -6165,7 +6165,7 @@ const SHOP_ITEMS = {
 		bonusMovementSpeed: -0.5,
 		bonusWeaponDamage: 0.3,
 		passiveEffect: "Passive: Your bullets build up a Movement Slow on enemies. [Ground Dash Reduction Percent -20, Slow Duration 3.5s, Build Up Per Shot 0.7, Slow Percent 24]",
-		buildsFrom: "slowingBullets"
+		buildsFrom: ["slowingBullets"]
 	}),
 
 	// ----- Weapon 6400 -----
@@ -6176,7 +6176,7 @@ const SHOP_ITEMS = {
 		bonusVelocity: 0.6,
 		bonusWeaponDamage: 0.08,
 		passiveEffect: "Effect: Your Bullets have a chance to become unavoidable, piercing through enemies and ignoring their Bullet Resistance. [Proc Chance 55]",
-		buildsFrom: "highVelocityRounds"
+		buildsFrom: ["highVelocityRounds"]
 	}),
 	capacitor: new Item({
 		name: "Capacitor",
@@ -6186,7 +6186,7 @@ const SHOP_ITEMS = {
 		bonusFireRate: 0.05,
 		passiveEffect: "Passive: Your bullets have a chance to shock your target. The shock will jump to a nearby enemy. [Proc Cooldown 0.2s, Chain Count 6, Chain Radius 10m, Damage Per Chain 43 (+0.19x spirit), Proc Chance 20] | Active: Launch a projectile that deals Spirit Icondamage, applies a strong slow that recovers over time, prevents Stamina usage and Silences their movement-based items and abilities. [Slow Duration 3s, Damage 100, Max Slow Percent 60]",
 		itemActiveCooldown: 40,
-		buildsFrom: "teslaBullets"
+		buildsFrom: ["teslaBullets"]
 	}),
 	cripplingHeadshot: new Item({
 		name: "Crippling Headshot",
@@ -6194,7 +6194,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusMaxHealth: 125,
 		passiveEffect: "Passive: Landing a Headshot will reduce their Bullet, Spirit Resist, and Incoming Healing. [Debuff Duration 12s, Bullet Resist Reduction -16, Magic Resist Reduction -16, Heal Amp Regen Penalty Percent -35]",
-		buildsFrom: "weakeningHeadshot"
+		buildsFrom: ["weakeningHeadshot"]
 	}),
 	crushingFists: new Item({
 		name: "Crushing Fists",
@@ -6205,7 +6205,7 @@ const SHOP_ITEMS = {
 		bonusMeleeDistance: 0.6,
 		passiveEffect: "Passive: Your next Heavy Melee attack against an enemy deals increased damage. [Cooldown 5s, Bonus Heavy Melee Damage 25] | Passive: Your Melee Damage will restore ammo and apply a stacking bullet resist debuff on enemies. Heavy melee applies 2 stacks. If the target reaches max stacks, they will be stunned. [Stun Duration 0.75, Debuff Duration 8s, Light Melee Ammo 15, Bullet Resist Reduction -5, Max Stacks 6]",
 		itemPassiveCooldown: 5,
-		buildsFrom: "meleeCharge"
+		buildsFrom: ["meleeCharge"]
 	}),
 	frenzy: new Item({
 		name: "Frenzy",
@@ -6264,7 +6264,7 @@ const SHOP_ITEMS = {
 		bonusSpiritPower: 8,
 		passiveEffect: "Passive: Gain bonus Fire Rate, Spirit Power and Spirit Lifesteal by charging up when shooting enemy heroes. [Build Up Per Shot 1.08, Ability Duration 15s, Bonus Fire Rate 25, Bonus Spirit 30, Bonus Spirit Lifesteal 10]",
 		itemDuration: 15,
-		buildsFrom: "spiritLifesteal"
+		buildsFrom: ["spiritLifesteal"]
 	}),
 	// ----- Vitality 800 -----
 	extraHealth: new Item({
@@ -6369,7 +6369,7 @@ const SHOP_ITEMS = {
 		bonusOutOfCombatRegen: 2,
 		bonusMovementSpeed: 2,
 		passiveEffect: "Passive: Reduces the effect of enemy Move Speed penalties. [Slow Resistance Percent 25]",
-		buildsFrom: "sprintBoots"
+		buildsFrom: ["sprintBoots"]
 	}),
 	guardianWard: new Item({
 		name: "Guardian Ward",
@@ -6381,7 +6381,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Provide the target with a Barrier and temporary Move Speed. Can be self-cast. Cooldown is reduced by half when cast on someone else. [Buff Duration 6s, Ability Cast Range 40m, Guardian Ward Combat Barrier 250, Bonus Move Speed 2.75m]",
 		itemActiveCooldown: 60,
 		itemActiveCastRange: 40,
-		buildsFrom: "grit"
+		buildsFrom: ["grit"]
 	}),
 	healbane: new Item({
 		name: "Healbane",
@@ -6398,7 +6398,7 @@ const SHOP_ITEMS = {
 		bonusHealthRegen: 3,
 		bonusOutOfCombatRegen: 2,
 		passiveEffect: "Passive: Increases the effectiveness of your healing. [Heal Amp Cast Percent 20]",
-		buildsFrom: "extraRegen"
+		buildsFrom: ["extraRegen"]
 	}),
 	reactiveBarrier: new Item({
 		name: "Reactive Barrier",
@@ -6408,7 +6408,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Passive: Gain a Barrier when you are Stunned, Chained, Immobilized, Slept or Silenced. [Ability Duration 10s, Vex Barrier Combat Barrier 325 (+1.8x spirit)]",
 		itemPassiveCooldown: 55,
 		itemDuration: 10,
-		buildsFrom: "grit"
+		buildsFrom: ["grit"]
 	}),
 	restorativeLocket: new Item({
 		name: "Restorative Locket",
@@ -6445,7 +6445,7 @@ const SHOP_ITEMS = {
 		bonusOutOfCombatRegen: 2.5,
 		passiveEffect: "Passive: Gain a Barrier whenever you take significant Spirit Damage from enemy Heroes in a small time frame. [Damage Threshold 225, Damage Window 3.5s, Barrier Duration 8s, Combat Barrier 300, Spirit Resist 18]",
 		itemPassiveCooldown: 45,
-		buildsFrom: "grit"
+		buildsFrom: ["grit"]
 	}),
 	trophyCollector: new Item({
 		name: "Trophy Collector",
@@ -6454,7 +6454,7 @@ const SHOP_ITEMS = {
 		bonusSprintSpeed: 2,
 		bonusOutOfCombatRegen: 2,
 		passiveEffect: "Also: Non Player Bonus Weapon Power -15 | Passive: Whenever you score an assist or kill, gain extra sprint, ability range and passive soul generation. This effect stacks and persists through death. [Max Stacks 16, Stacking Bonus Sprint Speed 0.15m, Stacking Spirit Range Multiplier 0.75, Stacking Gold Per Minute 16]",
-		buildsFrom: "sprintBoots"
+		buildsFrom: ["sprintBoots"]
 	}),
 	weaponShielding: new Item({
 		name: "Weapon Shielding",
@@ -6463,7 +6463,7 @@ const SHOP_ITEMS = {
 		bonusOutOfCombatRegen: 2.5,
 		passiveEffect: "Passive: Gain a Barrier whenever you take significant Weapon Damage from enemy Heroes in a small time frame. [Damage Threshold 250, Damage Window 4s, Barrier Duration 8s, Combat Barrier 300, Bullet Resist 18]",
 		itemPassiveCooldown: 35,
-		buildsFrom: "grit"
+		buildsFrom: ["grit"]
 	}),
 
 	// ----- Vitality 3200 -----
@@ -6499,7 +6499,7 @@ const SHOP_ITEMS = {
 		category: "Vitality",
 		bonusMaxHealth: 375,
 		passiveEffect: "Passive: After not taking damage for a period, gain health regen. [Restore Delay 10, Heal Life Percent Out Of Combat 2.25] | Passive: When you are above 75% health, you have bonus Move Speed. [Bonus Move Speed 1.5m]",
-		buildsFrom: "extraHealth"
+		buildsFrom: ["extraHealth"]
 	}),
 	furyTrance: new Item({
 		name: "Fury Trance",
@@ -6512,7 +6512,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Grants Fire Rate, Spirit Resistance and Move Speed, and removes the Move Speed penalty while shooting, but Silences you and disables stamina usage and regeneration. [Ability Duration 6.5s, Active Bonus Fire Rate 32, Active Bonus Move Speed 1m, Spirit Resist 40]",
 		itemActiveCooldown: 18,
 		itemDuration: 6.5,
-		buildsFrom: "bulletLifesteal"
+		buildsFrom: ["bulletLifesteal"]
 	}),
 	healingNova: new Item({
 		name: "Healing Nova",
@@ -6523,7 +6523,7 @@ const SHOP_ITEMS = {
 		bonusSpiritPower: 8,
 		passiveEffect: "Active: Heal yourself and nearby allies. [Regen Duration 2s, Aura Radius 18m, Total Health Regen 325]",
 		itemActiveCooldown: 60,
-		buildsFrom: "healingRite"
+		buildsFrom: ["healingRite"]
 	}),
 	lifestrike: new Item({
 		name: "Lifestrike",
@@ -6533,7 +6533,7 @@ const SHOP_ITEMS = {
 		bonusMeleeDamage: 0.16,
 		passiveEffect: "Passive: Your Melee Attack applies Movement Slow and heals you for a percentage of the Melee Damage dealt plus a fixed amount. This heal is 40% effective vs non-heroes. Cooldown is 1.5x as long for Light Melee hits. [Slow Duration 2.5s, Slow Percent 48, Lifesteal Heal 120, Lifesteal Heal Percent 35]",
 		itemPassiveCooldown: 4,
-		buildsFrom: "meleeLifesteal"
+		buildsFrom: ["meleeLifesteal"]
 	}),
 	majesticLeap: new Item({
 		name: "Majestic Leap",
@@ -6563,7 +6563,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Heals a target allied hero and yourself for a percentage of Max Health. Once while healing, you can Pull the target towards you. Can be self-cast. [Ability Channel Time 2.5, Ability Cast Range 35m, Heal Percent Amount 20]",
 		itemActiveCooldown: 60,
 		itemActiveCastRange: 35,
-		buildsFrom: "healingRite"
+		buildsFrom: ["healingRite"]
 	}),
 	spiritResilience: new Item({
 		name: "Spirit Resilience",
@@ -6580,7 +6580,7 @@ const SHOP_ITEMS = {
 		bonusStamina: 2,
 		bonusStaminaRecovery: 0.18,
 		passiveEffect: "Also: Air Move Increase Percent 23 | Passive: Allows an additional use of Air Jump or Air Dash before landing.",
-		buildsFrom: "extraStamina"
+		buildsFrom: ["extraStamina"]
 	}),
 	veilWalker: new Item({
 		name: "Veil Walker",
@@ -6622,7 +6622,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Grow larger in size, gaining Bullet Resist, Spirit Resist, and Melee Damage. Nearby enemies suffer from Slow and have reduced dash speed. [Radius 14m, Ability Duration 7s, Model Scale Growth Tooltip 20, Buff Bullet Resist 35, Buff Spirit Resist 35, Bonus Melee Damage Percent 30, Slow Percent 24]",
 		itemActiveCooldown: 37,
 		itemDuration: 7,
-		buildsFrom: "extraHealth"
+		buildsFrom: ["extraHealth"]
 	}),
 	divineBarrier: new Item({
 		name: "Divine Barrier",
@@ -6634,7 +6634,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Remove all non-stun debuffs from the target and provide them with a Barrier and Move Speed. Can be self-cast. Cooldown is reduced by half when cast on someone else. [Buff Duration 6s, Ability Cast Range 40m, Combat Barrier 600, Bonus Move Speed 2.75m]",
 		itemActiveCooldown: 55,
 		itemActiveCastRange: 40,
-		buildsFrom: "guardianWard"
+		buildsFrom: ["guardianWard"]
 	}),
 	divinersKevlar: new Item({
 		name: "Diviner's Kevlar",
@@ -6654,7 +6654,7 @@ const SHOP_ITEMS = {
 		bonusHealing: 0.25,
 		passiveEffect: "Effect: Applying Heal to yourself or an ally grants the target Bonus Fire Rate and Bonus Move Speed. Does not apply on innate Regen or passive Bullet/Spirit Lifesteals. [Buff Duration 7, Bonus Fire Rate 35, Bonus Move Speed 1.25m]",
 		itemPassiveCooldown: 1,
-		buildsFrom: "healingBooster"
+		buildsFrom: ["healingBooster"]
 	}),
 	indomitable: new Item({
 		name: "Indomitable",
@@ -6666,7 +6666,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Effect: The next Stun, Chain, Immobilize, Sleep or Silence is automatically cleansed. When this happens, you gain a barrier and all your ability cooldowns get reduced by 20%. [Ability Duration 10s, Vex Barrier Combat Barrier 325 (+2x spirit)]",
 		itemPassiveCooldown: 55,
 		itemDuration: 10,
-		buildsFrom: "reactiveBarrier"
+		buildsFrom: ["reactiveBarrier"]
 	}),
 	infuser: new Item({
 		name: "Infuser",
@@ -6680,7 +6680,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Gain Spirit Lifesteal and Spirit Power. [Ability Duration 7s, Ability Lifesteal Percent Hero 70, Bonus Spirit 30]",
 		itemActiveCooldown: 30,
 		itemDuration: 7,
-		buildsFrom: "spiritLifesteal"
+		buildsFrom: ["spiritLifesteal"]
 	}),
 	inhibitor: new Item({
 		name: "Inhibitor",
@@ -6698,7 +6698,7 @@ const SHOP_ITEMS = {
 		bonusMeleeResist: 0.25,
 		bonusHealthRegen: 15,
 		passiveEffect: "Also: Slow Resistance Percent 50 | Effect: Enemies that shoot you have their Fire Rate slowed. [Fire Rate Slow Duration 4s, Fire Rate Slow 40]",
-		buildsFrom: "enduringSpeed"
+		buildsFrom: ["enduringSpeed"]
 	}),
 	leech: new Item({
 		name: "Leech",
@@ -6709,7 +6709,7 @@ const SHOP_ITEMS = {
 		bonusSpiritPower: 12,
 		bonusSpiritLifeSteal: 0.3,
 		bonusWeaponLifeSteal: 0.3,
-		buildsFrom: "bulletLifesteal"
+		buildsFrom: ["bulletLifesteal", "spiritLifesteal"]
 	}),
 	phantomStrike: new Item({
 		name: "Phantom Strike",
@@ -6747,7 +6747,7 @@ const SHOP_ITEMS = {
 		bonusDebuffResistance: 0.25,
 		passiveEffect: "Passive: The next instance of high Spirit Damage you take is significantly reduced. [Damage Threshold 175, Spirit Damage Reduction Proc 65]",
 		itemPassiveCooldown: 9,
-		buildsFrom: "debuffReducer"
+		buildsFrom: ["debuffReducer"]
 	}),
 	unstoppable: new Item({
 		name: "Unstoppable",
@@ -6759,7 +6759,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Temporarily suppress negative status effects and become immune to Stun, Silence, Sleep, Root, and Disarm. Cannot be used while Stunned or Slept. [Ability Duration 5.5s]",
 		itemActiveCooldown: 60,
 		itemDuration: 5.5,
-		buildsFrom: "debuffReducer"
+		buildsFrom: ["debuffReducer"]
 	}),
 	vampiricBurst: new Item({
 		name: "Vampiric Burst",
@@ -6773,7 +6773,7 @@ const SHOP_ITEMS = {
 		passiveEffect: "Active: Grants Lifesteal, Fire Rate, and Ammo. This added Ammo is not limited by your max magazine size. [Active Reload Percent 75, Ability Duration 5s, Active Bonus Lifesteal 70, Active Bonus Fire Rate 34]",
 		itemActiveCooldown: 30,
 		itemDuration: 5,
-		buildsFrom: "bulletLifesteal"
+		buildsFrom: ["bulletLifesteal"]
 	}),
 	witchmail: new Item({
 		name: "Witchmail",
@@ -6788,7 +6788,7 @@ const SHOP_ITEMS = {
 };
 //---Build Math---
 function isAbsorbed(key, build) {
-	return build.some(otherKey => SHOP_ITEMS[otherKey].buildsFrom === key);
+	return build.some(otherKey => SHOP_ITEMS[otherKey].buildsFrom.includes(key));
 }
 function buildBonuses(build) {
 	const totals = { cost: 0, categorySouls: { Weapon:0, Spirit:0, Vitality:0 } };
