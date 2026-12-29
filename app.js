@@ -2,6 +2,7 @@ const heroSelect = document.querySelector("#hero");
 const enemySelect = document.querySelector("#enemy-hero");
 const itemsBox = document.querySelector("#items");
 const previewWindow = document.querySelector("#preview-window");
+let userBuild = [];
 const STAT_DISPLAY = {
   // Vitality
   hp:           { label: "Health", group: "Vitality" },
@@ -71,7 +72,7 @@ function createItemSlots(box) {
     }
         return selects;     
 }                                   
-const itemSelects = createItemSlots(itemsBox);
+
 const enemySelects = createItemSlots(document.querySelector("#enemy-items"));
 
 function itemSearchText(key) {
@@ -84,9 +85,7 @@ function itemSearchText(key) {
 function showItemPreview(key) {
   const hero = roster[heroSelect.value];
   if (!hero) return;
-  const build = itemSelects
-    .map(sel => sel.value)
-    .filter(v => v !== ""); 
+  const build = userBuild;
   const previewData = previewItemStats(hero, build, key);
   const previewText = Object.keys(previewData)
     .map(k => `${STAT_DISPLAY[k].label}: ${formatStat(k, previewData[k])}`);
@@ -161,11 +160,39 @@ for (let slot = 0; slot < 4; slot++) {
     upgrades: box.querySelector(".ab-upgrades"),
   });
 }
+function renderBuild() {
+  itemsBox.innerHTML = "";
+  for (const key of userBuild) {
+    const itemTile = document.createElement("div");
+    itemTile.className = "build-tile";
+    const itemName = document.createElement("div");
+    itemName.textContent = SHOP_ITEMS[key].name;
+    const img = document.createElement("img");
+    img.src = ITEM_IMAGE_ROOT + ITEM_IMAGES[key];
+    itemTile.addEventListener("click", () => removeItem(key));
+    itemTile.appendChild(itemName);
+    itemTile.appendChild(img);
+    itemsBox.appendChild(itemTile);
+  }
+}
 function addItem(key) {
-  const slot = itemSelects.find(sel => sel.value === "");    
-  if (!slot) return;                             
-  slot.value = key;                              
-  update();                                      
+  // Guard clause: if the item is already in the build stop
+  if (userBuild.includes(key)) return;
+  // Guard clause: if the clicked item is a component of another item that is already in the build, stop
+  if (userBuild.some(k => SHOP_ITEMS[k].buildsFrom === key)) return;
+  // Remove the component this item builds from from the current build if it exists
+  const component = SHOP_ITEMS[key].buildsFrom;
+  userBuild = userBuild.filter(k => k !== component);  
+  // Guard clause: if the build is full stop
+  if (userBuild.length >= 12) return;
+  userBuild.push(key);
+  renderBuild();
+  update();
+}
+function removeItem(key) {
+  userBuild = userBuild.filter(k => k !== key);
+  renderBuild();
+  update();
 }
 function formatStat(key, value) {
   const d = STAT_DISPLAY[key];
@@ -220,12 +247,7 @@ function previewItemStats(hero, currentBuild, itemKey) {
 function update() {
     const hero = roster[heroSelect.value];  
     if (!hero) return;     
-    const build = itemSelects
-        .map(sel => sel.value)
-        .filter(v => v !== "");  
-    itemSelects.forEach(colorSelect);
-
-
+    const build = userBuild;
 
     const base = buildStats(hero, []);
     const cur  = buildStats(hero, build);

@@ -10,11 +10,6 @@ body {
   max-width: 900px;
 }
 
-#items select {
-  width: 100%;
-  padding: 4px;
-}
-
 .panels {
   display: flex;
   gap: 24px;
@@ -61,6 +56,8 @@ tr:nth-child(even) td { background: #f4f4f4; }
 .shop-row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
 .shop-tile { width: 56px; height: 56px; border-radius: 4px; cursor: pointer; }
 .shop-tile:hover { outline: 2px solid #333; }
+.build-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; font-size: 12px; cursor: pointer; }
+.build-tile img { width: 56px; height: 56px; border-radius: 4px; }
 #shop h3 { margin: 6px 0 4px; font-size: 0.85rem; }
 
 .disclaimer { margin-top: 24px; font-size: 0.75rem; color: #777; }
