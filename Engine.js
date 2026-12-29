@@ -5804,7 +5804,7 @@ const SHOP_ITEMS = {
 		cost: 800,
 		category: "Weapon",
 		bonusMeleeResist: 0.2,
-		passiveEffect: "Passive: Deal additional Weapon Damage when in close range to your target. [Close Range Bonus Damage Range 15m, Close Range Bonus Weapon Power 20]"
+		passiveEffect: "Passive: Deal additional Weapon Damage when in close range to your target. [Close Range Bonus Damage Range 15m, Close Range Bonus Weapon Power 20%]"
 	}),
 	extendedMagazine: new Item({
 		name: "Extended Magazine",
@@ -5833,7 +5833,7 @@ const SHOP_ITEMS = {
 		cost: 800,
 		category: "Weapon",
 		bonusOutOfCombatRegen: 1,
-		passiveEffect: "Also: Non Player Bonus Weapon Power 25, Non Player Bullet Resist 25"
+		passiveEffect: "+25% Weapon Damage vs. NPCs +25% Bullet Resist vs. NPCs +1 Out of Combat Regen"
 	}),
 	rapidRounds: new Item({
 		name: "Rapid Rounds",
@@ -5846,7 +5846,7 @@ const SHOP_ITEMS = {
 		cost: 800,
 		category: "Weapon",
 		bonusWeaponDamage: 0.06,
-		passiveEffect: "Effect: Your next bullet will heal you based on what target you hit. [Heal From Hero 50, Heal From NPC 20]",
+		passiveEffect: "Effect: Your next bullet will heal you based on what target you hit. [Heal From Hero 50, Heal From NPC 20, Cooldown 6s]",
 		itemPassiveCooldown: 6
 	}),
 
@@ -5856,7 +5856,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Weapon",
 		bonusAmmoPercent: 0.2,
-		passiveEffect: "Passive: While reloading, pressing during the highlighted portion will instantly finish your reload and grant you Fire Rate, Bullet Lifesteal and Move Speed. [Ability Duration 7s, Bonus Fire Rate 25, Bullet Lifesteal Percent 16, Bonus Move Speed 0.75m]",
+		passiveEffect: "Passive: While reloading, pressing reload during the highlighted portion will instantly finish your reload and grant you Fire Rate, Bullet Lifesteal and Move Speed. [Ability Duration 7s, Cooldown 12s, Bonus Fire Rate 25, Bullet Lifesteal Percent 16, Bonus Move Speed 0.75m]",
 		itemPassiveCooldown: 12,
 		itemDuration: 7
 	}),
@@ -5868,7 +5868,7 @@ const SHOP_ITEMS = {
 		bonusWeaponDamage: 0.06,
 		bonusSlideDistance: 0.35,
 		bonusWeaponResistance: 0.06,
-		passiveEffect: "Passive: Removes the Move Speed penalty while shooting. | Active: Gain bonus Move Speed and Slow Resistance. [Ability Duration 5s, Active Bonus Move Speed 3m, Slow Resistance Percent 40]",
+		passiveEffect: "Passive: Removes the Move Speed penalty while shooting. | Active: Gain bonus Move Speed and Slow Resistance. [Ability Duration 5s, Cooldown 16s, Active Bonus Move Speed 3m, Slow Resistance Percent 40]",
 		itemActiveCooldown: 16,
 		itemDuration: 5
 	}),
@@ -5904,7 +5904,7 @@ const SHOP_ITEMS = {
 		bonusMeleeDamage: 0.1,
 		bonusWeaponResistance: 0.06,
 		bonusMeleeDistance: 0.5,
-		passiveEffect: "Passive: Your next Heavy Melee attack against an enemy deals increased damage. [Bonus Heavy Melee Damage 25]",
+		passiveEffect: "Passive: Your next Heavy Melee attack against an enemy deals increased damage. [Cooldown 5s, Bonus Heavy Melee Damage 25]",
 		itemPassiveCooldown: 5
 	}),
 	mysticShot: new Item({
@@ -5912,7 +5912,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Weapon",
 		bonusSpiritPower: 7,
-		passiveEffect: "Effect: Your next bullet deals bonus Spirit Damage. [Proc Bonus Magic Damage 40 (+0.9x spirit)]",
+		passiveEffect: "Effect: Your next bullet deals bonus Spirit Damage. [Cooldown 8s,Proc Bonus Magic Damage 40 (+0.9x spirit)]",
 		itemPassiveCooldown: 8
 	}),
 	openingRounds: new Item({
@@ -5931,7 +5931,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusAmmoPercent: 0.2,
 		bonusWeaponDamage: 0.1,
-		passiveEffect: "Effect: Dealing significant Weapon Damage replenishes a charge for each of your charged abilities. [Damage Window 3.5, Damage Threshold 200]",
+		passiveEffect: "Effect: Dealing significant Weapon Damage replenishes a charge for each of your charged abilities. [Cooldown 25s,Damage Window 3.5s, Damage Threshold 200]",
 		itemPassiveCooldown: 25
 	}),
 	slowingBullets: new Item({
@@ -5951,7 +5951,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Weapon",
 		type: "Active",
-		passiveEffect: "Active: Make your weapon fire multishot. Hitting more than one Hero per attack will grant a stacking weapon damage bonus. Targets can only be hit once per multishot. [Bonus Shots Duration 5, Max Stacks 5, Weapon Damage Bonus Duration 12, Bullet Split Shot 5, Weapon Damage Per Stack 8]",
+		passiveEffect: "Active: Make your weapon fire multishot. Hitting more than one Hero per attack will grant a stacking weapon damage bonus. Targets can only be hit once per multishot. [Cooldown 27s,Bonus Shots Duration 5, Max Stacks 5, Weapon Damage Bonus Duration 12, Bullet Split Shot 5, Weapon Damage Per Stack 8]",
 		itemActiveCooldown: 27
 	}),
 	stalker: new Item({
@@ -5959,7 +5959,7 @@ const SHOP_ITEMS = {
 		cost: 1600,
 		category: "Weapon",
 		bonusMaxHealth: 50,
-		passiveEffect: "Also: Reduce Footstep Sound -50 | Effect: Dealing Weapon Damage at close range opens a wound and grants you Bonus Move Speed. Wounded enemies take Spirit DPS, have reduced Bullet Resist, and are revealed through walls. [Debuff Duration 5, Proc Radius 8m, DPS 17, Bullet Resist Reduction -6, Bonus Move Speed 1.5m]",
+		passiveEffect: "Also: Reduce Footstep Sound -50 | Effect: Dealing Weapon Damage at close range opens a wound and grants you Bonus Move Speed. Wounded enemies take Spirit DPS, have reduced Bullet Resist, and are revealed through walls. [Cooldown 6s,Debuff Duration 5, Proc Radius 8m, DPS 17, Bullet Resist Reduction -6, Bonus Move Speed 1.5m]",
 		itemPassiveCooldown: 6,
 		itemDuration: 5
 	}),
@@ -5994,7 +5994,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		type: "Active",
 		bonusSpiritPower: 10,
-		passiveEffect: "Active: Throw a flask that explodes on contact, creating an area that does increasing Spirit Damage per second and reduces enemy Bullet Resist. 50% less effective vs non-heroes. [DPSMax 95 (+0.4x spirit), Radius 10m, Ability Duration 5s, DPS 45 (+0.2x spirit), Bullet Armor Reduction -7 (+-0.055x spirit)]",
+		passiveEffect: "Active: Throw a flask that explodes on contact, creating an area that does increasing Spirit Damage per second and reduces enemy Bullet Resist. 50% less effective vs non-heroes. [Cooldown 30s, DPSMax 95 (+0.4x spirit), Radius 10m, Ability Duration 5s, DPS 45 (+0.2x spirit), Bullet Armor Reduction -7 (+-0.055x spirit)]",
 		itemActiveCooldown: 30,
 		itemDuration: 5
 	}),
@@ -6030,7 +6030,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusSlideDistance: 0.5,
 		bonusFireRate: 0.1,
-		passiveEffect: "Effect: Briefly gain Fire Rate and Move Speed when one of your bullets hits an enemy hero. [Ability Duration 4.5s, Activated Fire Rate 32, Bonus Move Speed 1.25m]",
+		passiveEffect: "Effect: Briefly gain Fire Rate and Move Speed when one of your bullets hits an enemy hero. [Cooldown 9s,Ability Duration 4.5s, Activated Fire Rate 32, Bonus Move Speed 1.25m]",
 		itemPassiveCooldown: 9,
 		itemDuration: 4.5,
 		buildsFrom: "rapidRounds"
@@ -6041,7 +6041,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		type: "Active",
 		bonusOutOfCombatRegen: 2,
-		passiveEffect: "Also: Non Player Bonus Weapon Power 30, Non Player Bullet Resist 30 | Active: Target an enemy NPC and consume it for 170% Bonus Souls and grants a powerful long lasting buff. [Ability Duration 160s, Base Attack Damage Percent 10, Bonus Health 50, Spirit Range Multiplier 12]",
+		passiveEffect: "Also: Non Player Bonus Weapon Power 30, Non Player Bullet Resist 30 | Active: Target an enemy NPC and consume it for 170% Bonus Souls and grants a powerful long lasting buff. [Cooldown 270s, Ability Duration 160s, Base Attack Damage Percent 10, Bonus Health 50, Spirit Range Multiplier 12]",
 		itemActiveCooldown: 270,
 		itemDuration: 160,
 		itemActiveCastRange: 7,
@@ -6063,7 +6063,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusWeaponDamage: 0.08,
 		bonusVelocity: 0.6,
-		passiveEffect: "Passive: Your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo. [Proc Bullet Velocity 100, Proc Ammo Consumed 2, Proc Base Attack Damage Percent 125, Proc Base Attack Damage Percent Alt Fire 40]",
+		passiveEffect: "Passive: Your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo. [Cooldown 8s,Proc Bullet Velocity 100, Proc Ammo Consumed 2, Proc Base Attack Damage Percent 125, Proc Base Attack Damage Percent Alt Fire 40]",
 		itemPassiveCooldown: 8,
 		buildsFrom: "highVelocityRounds"
 	}),
@@ -6073,7 +6073,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		bonusWeaponDamage: 0.05,
 		bonusMaxHealth: 50,
-		passiveEffect: "Passive: Your next headshot against an enemy Hero deals Bonus Weapon Damage, Heal you, and briefly grants Bonus Move Speed. [Bonus Move Speed 1.75m, Movement Speed Bonus Duration 3s, Head Shot Bonus Damage 75, Heal Percent Per Headshot 4]",
+		passiveEffect: "Passive: Your next headshot against an enemy Hero deals Bonus Weapon Damage, Heal you, and briefly grants Bonus Move Speed. [Cooldown 8s, Bonus Move Speed 1.75m, Movement Speed Bonus Duration 3s, Head Shot Bonus Damage 75, Heal Percent Per Headshot 4]",
 		itemPassiveCooldown: 8,
 		buildsFrom: "headshotBooster"
 	}),
@@ -6083,7 +6083,7 @@ const SHOP_ITEMS = {
 		category: "Weapon",
 		type: "Active",
 		bonusSprintSpeed: 1.5,
-		passiveEffect: "Passive: Provides Bullet Resist to nearby friendly units. [Radius 35m, Bullet Resist 17] | Active: Provides Move Speed and Fire Rate to you and nearby allies. Minions get double value. [Active Radius 35m, Ability Duration 7s, Active Bonus Move Speed 2.25m, Bonus Fire Rate 26]",
+		passiveEffect: "Passive: Provides Bullet Resist to nearby friendly units. [Radius 35m, Bullet Resist 17] | Active: Provides Move Speed and Fire Rate to you and nearby allies. Minions get double value. [Cooldown 22s,Active Radius 35m, Ability Duration 7s, Active Bonus Move Speed 2.25m, Bonus Fire Rate 26]",
 		itemActiveCooldown: 22,
 		itemDuration: 7
 	}),
@@ -6119,7 +6119,7 @@ const SHOP_ITEMS = {
 		type: "Active",
 		bonusOutOfCombatRegen: 5,
 		bonusSprintSpeed: 2,
-		passiveEffect: "Active: Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed. [Spotted Radius 20m, Invis Move Speed Mod 5m, Ability Duration 13s] | Active: Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Fire Rate, Spirit Power and Melee Damage. [Ambush Duration 5s, Ambush Bonus Fire Rate 25, Ambush Bonus Spirit Power 25, Ambush Bonus Melee Damage 25]",
+		passiveEffect: "Active: Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed. [Cooldown 37s,Spotted Radius 20m, Invis Move Speed Mod 5m, Ability Duration 13s] | Active: Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Fire Rate, Spirit Power and Melee Damage. [Ambush Duration 5s, Ambush Bonus Fire Rate 25, Ambush Bonus Spirit Power 25, Ambush Bonus Melee Damage 25]",
 		itemActiveCooldown: 37,
 		itemDuration: 13,
 		buildsFrom: "sprintBoots"
@@ -6141,7 +6141,7 @@ const SHOP_ITEMS = {
 		cost: 3200,
 		category: "Weapon",
 		bonusMaxHealth: 75,
-		passiveEffect: "Effect: Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them. [Spirit Armor Damage Reduction -8, Ability Lifesteal Percent Hero 10] | Passive: Landing headshots against the target reduces their Spirit Resist further. [Debuff Duration 8s, Max Stacks 4, Proc Cooldown 2s, Magic Resist Reduction -7]",
+		passiveEffect: "Effect: Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them. [Spirit Armor Damage Reduction -8, Ability Lifesteal Percent Hero 10] | Passive: Landing headshots against the target reduces their Spirit Resist further. [Cooldown 2s, Debuff Duration 8s, Max Stacks 4, Proc Cooldown 2s, Magic Resist Reduction -7]",
 		buildsFrom: "spiritShredder"
 	}),
 	teslaBullets: new Item({
@@ -6203,7 +6203,7 @@ const SHOP_ITEMS = {
 		bonusMeleeDamage: 0.22,
 		bonusWeaponResistance: 0.12,
 		bonusMeleeDistance: 0.6,
-		passiveEffect: "Passive: Your next Heavy Melee attack against an enemy deals increased damage. [Bonus Heavy Melee Damage 25] | Passive: Your Melee Damage will restore ammo and apply a stacking bullet resist debuff on enemies. Heavy melee applies 2 stacks. If the target reaches max stacks, they will be stunned. [Stun Duration 0.75, Debuff Duration 8s, Light Melee Ammo 15, Bullet Resist Reduction -5, Max Stacks 6]",
+		passiveEffect: "Passive: Your next Heavy Melee attack against an enemy deals increased damage. [Cooldown 5s, Bonus Heavy Melee Damage 25] | Passive: Your Melee Damage will restore ammo and apply a stacking bullet resist debuff on enemies. Heavy melee applies 2 stacks. If the target reaches max stacks, they will be stunned. [Stun Duration 0.75, Debuff Duration 8s, Light Melee Ammo 15, Bullet Resist Reduction -5, Max Stacks 6]",
 		itemPassiveCooldown: 5,
 		buildsFrom: "meleeCharge"
 	}),
@@ -6214,7 +6214,7 @@ const SHOP_ITEMS = {
 		bonusMaxHealth: 160,
 		bonusFireRate: 0.15,
 		bonusWeaponLifeSteal: 0.1,
-		passiveEffect: "Passive: While you are below 50% health, you gain stat bonuses for a duration and existing debuffs on you are reduced. [Ability Duration 10s, Fervor Movespeed 4m, Fervor Fire Rate 40, Fervor Status Resistance Percent 40s]",
+		passiveEffect: "Passive: While you are below 50% health, you gain stat bonuses for a duration and existing debuffs on you are reduced. [Cooldown 16s, Ability Duration 10s, Fervor Movespeed 4m, Fervor Fire Rate 40, Fervor Status Resistance Percent 40s]",
 		itemPassiveCooldown: 16,
 		itemDuration: 10
 	}),

@@ -78,6 +78,7 @@ tr:nth-child(even) td { background: #f4f4f4; }
   padding: 8px 12px;
   border: 1px solid #555;
   border-radius: 6px;
+  max-width: 300px;
   font-size: 14px;
   display: none;
   z-index: 1000;

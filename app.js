@@ -90,7 +90,8 @@ function showItemPreview(key) {
   const previewData = previewItemStats(hero, build, key);
   const previewText = Object.keys(previewData)
     .map(k => `${STAT_DISPLAY[k].label}: ${formatStat(k, previewData[k])}`);
-  previewWindow.innerHTML = `<strong>${SHOP_ITEMS[key].name}</strong><br>` + previewText.join("<br>");
+  const hoverItemText = itemTooltip(key).replaceAll("\n", "<br>");
+  previewWindow.innerHTML = `<strong>${SHOP_ITEMS[key].name}</strong><br>${hoverItemText}<hr>` + previewText.join("<br>");
   previewWindow.style.display = "block";
 }
 const shopBox = document.querySelector("#shop");
@@ -109,7 +110,6 @@ for (const cat of ITEM_CATEGORIES) {
         for (const key of sortedItemKeys.filter(k => SHOP_ITEMS[k].category === cat && SHOP_ITEMS[k].cost === tier)) {
             const img = document.createElement("img");
             img.src = ITEM_IMAGE_ROOT + ITEM_IMAGES[key];
-            img.title = [SHOP_ITEMS[key].name, itemTooltip(key)].filter(Boolean).join("\n\n");
             img.className = "shop-tile";
             img.dataset.search = itemSearchText(key);
             shopTiles.push(img);
