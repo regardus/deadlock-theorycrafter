@@ -371,7 +371,9 @@ Item.DEFAULTS = {
 	bonusAmmoPercent: 0,            // % max ammo (bonusAmmo is flat)
 	bonusChargeRecharge: 0,         // % faster time between charges
 	bonusChargedCooldown: 0,        // % cooldown reduction for charged abilities
-	itemPassiveCooldown: 0          // cooldown on a passive proc, in seconds
+	itemPassiveCooldown: 0,         // cooldown on a passive proc, in seconds
+	procStats: {},                  // stats the item grants while its effect is active (one stack), e.g. { bonusFireRate: 0.20 }
+	procMaxStacks: 1                // how many times procStats can stack
 };
 //---Data---
 const roster = {
@@ -5343,6 +5345,7 @@ const SHOP_ITEMS = {
 	arcaneSurge: new Item({
 		name: "Arcane Surge",
 		cost: 1600,
+		procStats: { bonusSpiritPower: 20, bonusAbilityDuration: 0.15, bonusAbilityRange: 0.12 },
 		category: "Spirit",
 		type: "Basic",
 		buildsFrom: ["extraStamina"], // vitality item, not added yet
@@ -5424,6 +5427,7 @@ const SHOP_ITEMS = {
 	quicksilverReload: new Item({
 		name: "Quicksilver Reload",
 		cost: 1600,
+		procStats: { bonusFireRate: 0.1 },
 		category: "Spirit",
 		type: "Imbue",
 		chargeUpTime: 18, //seconds
@@ -5515,6 +5519,7 @@ const SHOP_ITEMS = {
 	radiantRegeneration: new Item({
 		name: "Radiant Regeneration",
 		cost: 3200,
+		procStats: { bonusMovementSpeed: 1.75 },
 		category: "Spirit",
 		type: "Basic",
 		buildsFrom: ["mysticRegeneration"],
@@ -5553,6 +5558,7 @@ const SHOP_ITEMS = {
 	spiritSnatch: new Item({
 		name: "Spirit Snatch",
 		cost: 3200,
+		procStats: { bonusSpiritResistance: 0.12, bonusSpiritPower: 25 },
 		category: "Spirit",
 		type: "Basic",
 		buildsFrom: ["spiritStrike"],
@@ -5586,6 +5592,7 @@ const SHOP_ITEMS = {
 	surgeOfPower: new Item({
 		name: "Surge of Power",
 		cost: 3200,
+		procStats: { bonusFireRate: 0.2, bonusMovementSpeed: 1.75 },
 		category: "Spirit",
 		type: "Imbue",
 		buildsFrom: ["extraSpirit"],
@@ -5678,6 +5685,7 @@ const SHOP_ITEMS = {
 	etherealShift: new Item({
 		name: "Ethereal Shift",
 		cost: 6400,
+		procStats: { bonusSpiritPower: 20, bonusSpiritResistance: 0.3, bonusMovementSpeed: 3 },
 		itemActiveCooldown: 37, //seconds
 		category: "Spirit",
 		type: "Active",
@@ -5724,6 +5732,7 @@ const SHOP_ITEMS = {
 	mercurialMagnum: new Item({
 		name: "Mercurial Magnum",
 		cost: 6400,
+		procStats: { bonusFireRate: 0.22 },
 		category: "Spirit",
 		type: "Imbue",
 		buildsFrom: ["quicksilverReload"],
@@ -5756,6 +5765,7 @@ const SHOP_ITEMS = {
 	scourge: new Item({
 		name: "Scourge",
 		cost: 6400,
+		procStats: { bonusSpiritResistance: 0.4, bonusDebuffResistance: 0.2 },
 		category: "Spirit",
 		type: "Active",
 		bonusMaxHealth: 100,
@@ -5803,6 +5813,7 @@ const SHOP_ITEMS = {
 	closeQuarters: new Item({
 		name: "Close Quarters",
 		cost: 800,
+		procStats: { bonusWeaponDamage: 0.2 },
 		category: "Weapon",
 		bonusMeleeResist: 0.2,
 		passiveEffect: "Passive: Deal additional Weapon Damage when in close range to your target. [Close Range Bonus Damage Range 15m, Close Range Bonus Weapon Power 20%]"
@@ -5855,6 +5866,7 @@ const SHOP_ITEMS = {
 	activeReload: new Item({
 		name: "Active Reload",
 		cost: 1600,
+		procStats: { bonusFireRate: 0.25, bonusMovementSpeed: 0.75 },
 		category: "Weapon",
 		bonusAmmoPercent: 0.2,
 		passiveEffect: "Passive: While reloading, pressing reload during the highlighted portion will instantly finish your reload and grant you Fire Rate, Bullet Lifesteal and Move Speed. [Ability Duration 7s, Cooldown 12s, Bonus Fire Rate 25, Bullet Lifesteal Percent 16, Bonus Move Speed 0.75m]",
@@ -5864,6 +5876,7 @@ const SHOP_ITEMS = {
 	fleetfoot: new Item({
 		name: "Fleetfoot",
 		cost: 1600,
+		procStats: { bonusMovementSpeed: 3 },
 		category: "Weapon",
 		type: "Active",
 		bonusWeaponDamage: 0.06,
@@ -5876,6 +5889,7 @@ const SHOP_ITEMS = {
 	intensifyingMagazine: new Item({
 		name: "Intensifying Magazine",
 		cost: 1600,
+		procStats: { bonusWeaponDamage: 0.45 },
 		category: "Weapon",
 		bonusAmmoPercent: 0.2,
 		passiveEffect: "Passive: Increases Weapon Damage as you continuously fire your weapon. [Base Attack Damage Percent At Max Duration 45, Shoot Duration For Max 2.5]"
@@ -5883,6 +5897,7 @@ const SHOP_ITEMS = {
 	kineticDash: new Item({
 		name: "Kinetic Dash",
 		cost: 1600,
+		procStats: { bonusFireRate: 0.25, bonusAmmo: 6 },
 		category: "Weapon",
 		bonusStamina: 1,
 		bonusStaminaRecovery: 0.12,
@@ -5893,6 +5908,7 @@ const SHOP_ITEMS = {
 	longRange: new Item({
 		name: "Long Range",
 		cost: 1600,
+		procStats: { bonusWeaponDamage: 0.4 },
 		category: "Weapon",
 		bonusFalloffRange: 0.08,
 		bonusSprintSpeed: 0.75,
@@ -5919,6 +5935,7 @@ const SHOP_ITEMS = {
 	openingRounds: new Item({
 		name: "Opening Rounds",
 		cost: 1600,
+		procStats: { bonusWeaponDamage: 0.25 },
 		category: "Weapon",
 		bonusVelocity: 0.6,
 		bonusWeaponDamage: 0.08,
@@ -5950,6 +5967,8 @@ const SHOP_ITEMS = {
 	splitShot: new Item({
 		name: "Split Shot",
 		cost: 1600,
+		procStats: { bonusWeaponDamage: 0.08 },
+		procMaxStacks: 5,
 		category: "Weapon",
 		type: "Active",
 		passiveEffect: "Active: Make your weapon fire multishot. Hitting more than one Hero per attack will grant a stacking weapon damage bonus. Targets can only be hit once per multishot. [Cooldown 27s, Bonus Shots Duration 5, Max Stacks 5, Weapon Damage Bonus Duration 12, Bullet Split Shot 5, Weapon Damage Per Stack 8]",
@@ -5958,6 +5977,7 @@ const SHOP_ITEMS = {
 	stalker: new Item({
 		name: "Stalker",
 		cost: 1600,
+		procStats: { bonusMovementSpeed: 1.5 },
 		category: "Weapon",
 		bonusMaxHealth: 50,
 		passiveEffect: "Also: Reduce Footstep Sound -50 | Effect: Dealing Weapon Damage at close range opens a wound and grants you Bonus Move Speed. Wounded enemies take Spirit DPS, have reduced Bullet Resist, and are revealed through walls. [Cooldown 6s, Debuff Duration 5, Proc Radius 8m, DPS 17, Bullet Resist Reduction -6, Bonus Move Speed 1.5m]",
@@ -6002,6 +6022,8 @@ const SHOP_ITEMS = {
 	ballisticEnchantment: new Item({
 		name: "Ballistic Enchantment",
 		cost: 3200,
+		procStats: { bonusWeaponDamage: 0.2 },
+		procMaxStacks: 6,
 		category: "Weapon",
 		type: "Imbue",
 		passiveEffect: "Passive: Imbue an ability with increased range. Dealing damage with that ability grants you increased weapon damage per unique hero hit. Has reduced effect on non-heroes. [Ability Duration 20s, Weapon Power Per Stack Non Hero 5, Non Hero Stack Limit 8, Weapon Power Per Stack 20, Spirit Range Multiplier 22]",
@@ -6011,6 +6033,8 @@ const SHOP_ITEMS = {
 	berserker: new Item({
 		name: "Berserker",
 		cost: 3200,
+		procStats: { bonusWeaponDamage: 0.07 },
+		procMaxStacks: 10,
 		category: "Weapon",
 		bonusWeaponResistance: 0.08,
 		passiveEffect: "Effect: Your Weapon Damage increases as you take sustained damage. [Damage To Stack 120, Max Stacks 10, Damage Duration 10s, Weapon Power Per Stack 7]"
@@ -6018,6 +6042,7 @@ const SHOP_ITEMS = {
 	bloodTribute: new Item({
 		name: "Blood Tribute",
 		cost: 3200,
+		procStats: { bonusFireRate: 0.35, bonusDebuffResistance: 0.35, bonusMovementSpeed: 2 },
 		category: "Weapon",
 		type: "Active",
 		bonusDebuffResistance: 0.08,
@@ -6028,6 +6053,7 @@ const SHOP_ITEMS = {
 	burstFire: new Item({
 		name: "Burst Fire",
 		cost: 3200,
+		procStats: { bonusFireRate: 0.32, bonusMovementSpeed: 1.25 },
 		category: "Weapon",
 		bonusSlideDistance: 0.5,
 		bonusFireRate: 0.1,
@@ -6039,6 +6065,7 @@ const SHOP_ITEMS = {
 	cultistSacrifice: new Item({
 		name: "Cultist Sacrifice",
 		cost: 3200,
+		procStats: { bonusWeaponDamage: 0.1, bonusMaxHealth: 50, bonusAbilityRange: 0.12 },
 		category: "Weapon",
 		type: "Active",
 		bonusOutOfCombatRegen: 2,
@@ -6051,6 +6078,8 @@ const SHOP_ITEMS = {
 	escalatingResilience: new Item({
 		name: "Escalating Resilience",
 		cost: 3200,
+		procStats: { bonusWeaponResistance: 0.02 },
+		procMaxStacks: 30,
 		category: "Weapon",
 		bonusMaxHealth: 75,
 		bonusWeaponDamage: 0.18,
@@ -6071,6 +6100,7 @@ const SHOP_ITEMS = {
 	headhunter: new Item({
 		name: "Headhunter",
 		cost: 3200,
+		procStats: { bonusMovementSpeed: 1.75 },
 		category: "Weapon",
 		bonusWeaponDamage: 0.05,
 		bonusMaxHealth: 50,
@@ -6081,6 +6111,7 @@ const SHOP_ITEMS = {
 	heroicAura: new Item({
 		name: "Heroic Aura",
 		cost: 3200,
+		procStats: { bonusMovementSpeed: 2.25, bonusFireRate: 0.26 },
 		category: "Weapon",
 		type: "Active",
 		bonusSprintSpeed: 1.5,
@@ -6091,6 +6122,7 @@ const SHOP_ITEMS = {
 	hollowPoint: new Item({
 		name: "Hollow Point",
 		cost: 3200,
+		procStats: { bonusWeaponDamage: 0.35 },
 		category: "Weapon",
 		bonusOutOfCombatRegen: 4.5,
 		bonusMaxHealth: 125,
@@ -6107,6 +6139,7 @@ const SHOP_ITEMS = {
 	pointBlank: new Item({
 		name: "Point Blank",
 		cost: 3200,
+		procStats: { bonusWeaponDamage: 0.5 },
 		category: "Weapon",
 		bonusMaxHealth: 75,
 		bonusMeleeResist: 0.3,
@@ -6116,6 +6149,7 @@ const SHOP_ITEMS = {
 	shadowWeave: new Item({
 		name: "Shadow Weave",
 		cost: 3200,
+		procStats: { bonusWeaponDamage: 0.5, bonusSpiritPower: 25 },
 		category: "Weapon",
 		type: "Active",
 		bonusOutOfCombatRegen: 5,
@@ -6128,6 +6162,7 @@ const SHOP_ITEMS = {
 	sharpshooter: new Item({
 		name: "Sharpshooter",
 		cost: 3200,
+		procStats: { bonusWeaponDamage: 0.6 },
 		category: "Weapon",
 		bonusVelocity: 0.6,
 		bonusWeaponDamage: 0.1,
@@ -6214,6 +6249,7 @@ const SHOP_ITEMS = {
 	frenzy: new Item({
 		name: "Frenzy",
 		cost: 6400,
+		procStats: { bonusMovementSpeed: 4, bonusFireRate: 0.4, bonusDebuffResistance: 0.4 },
 		category: "Weapon",
 		bonusMaxHealth: 160,
 		bonusFireRate: 0.15,
@@ -6225,6 +6261,8 @@ const SHOP_ITEMS = {
 	glassCannon: new Item({
 		name: "Glass Cannon",
 		cost: 6400,
+		procStats: { bonusFireRate: 0.07 },
+		procMaxStacks: 8,
 		category: "Weapon",
 		bonusWeaponDamage: 0.85,
 		bonusBaseHealth: -0.13,
@@ -6254,6 +6292,8 @@ const SHOP_ITEMS = {
 	spellslinger: new Item({
 		name: "Spellslinger",
 		cost: 6400,
+		procStats: { bonusFireRate: 0.11 },
+		procMaxStacks: 6,
 		category: "Weapon",
 		bonusAbilityCooldown: 0.05,
 		passiveEffect: "Passive: While in-combat whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed. Each stack refreshes the duration. [Max Stacks 6, Buff Duration 18s, Bonus Fire Rate 11, Reload Speed Multipler -10]"
@@ -6261,6 +6301,7 @@ const SHOP_ITEMS = {
 	spiritualOverflow: new Item({
 		name: "Spiritual Overflow",
 		cost: 6400,
+		procStats: { bonusFireRate: 0.25, bonusSpiritPower: 30, bonusSpiritLifeSteal: 0.1 },
 		category: "Weapon",
 		bonusAbilityDuration: 0.13,
 		bonusSpiritLifeSteal: 0.15,
@@ -6303,6 +6344,7 @@ const SHOP_ITEMS = {
 	healingRite: new Item({
 		name: "Healing Rite",
 		cost: 800,
+		procStats: { bonusSprintSpeed: 2 },
 		category: "Vitality",
 		type: "Active",
 		passiveEffect: "Active: Grant Regen and Sprint Speed to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast. [Cooldown 70s, Regen Duration 20s, Ability Cast Range 30m, Total Health Regen 300, Bonus Sprint Speed 2m]",
@@ -6337,6 +6379,7 @@ const SHOP_ITEMS = {
 	battleVest: new Item({
 		name: "Battle Vest",
 		cost: 1600,
+		procStats: { bonusWeaponDamage: 0.22, bonusFireRate: 0.07 },
 		category: "Vitality",
 		bonusOutOfCombatRegen: 3,
 		bonusWeaponResistance: 0.18,
@@ -6361,6 +6404,7 @@ const SHOP_ITEMS = {
 	enchantersEmblem: new Item({
 		name: "Enchanter's Emblem",
 		cost: 1600,
+		procStats: { bonusSpiritPower: 15, bonusAbilityCooldown: 0.05 },
 		category: "Vitality",
 		bonusOutOfCombatRegen: 2,
 		bonusSpiritResistance: 0.18,
@@ -6378,6 +6422,7 @@ const SHOP_ITEMS = {
 	guardianWard: new Item({
 		name: "Guardian Ward",
 		cost: 1600,
+		procStats: { bonusMovementSpeed: 2.75 },
 		category: "Vitality",
 		type: "Active",
 		bonusOutOfCombatRegen: 1.5,
@@ -6445,6 +6490,7 @@ const SHOP_ITEMS = {
 	spiritShielding: new Item({
 		name: "Spirit Shielding",
 		cost: 1600,
+		procStats: { bonusSpiritResistance: 0.15 },
 		category: "Vitality",
 		bonusOutOfCombatRegen: 2.5,
 		passiveEffect: "Passive: Gain a Barrier whenever you take significant Spirit Damage from enemy Heroes in a small time frame. [Cooldown 45s, Damage Threshold 225, Damage Window 3.5s, Barrier Duration 8s, Combat Barrier 300, Spirit Resist 18]",
@@ -6454,6 +6500,8 @@ const SHOP_ITEMS = {
 	trophyCollector: new Item({
 		name: "Trophy Collector",
 		cost: 1600,
+		procStats: { bonusSprintSpeed: 0.15, bonusAbilityRange: 0.0075 },
+		procMaxStacks: 16,
 		category: "Vitality",
 		bonusSprintSpeed: 2,
 		bonusOutOfCombatRegen: 2,
@@ -6463,6 +6511,7 @@ const SHOP_ITEMS = {
 	weaponShielding: new Item({
 		name: "Weapon Shielding",
 		cost: 1600,
+		procStats: { bonusWeaponResistance: 0.18 },
 		category: "Vitality",
 		bonusOutOfCombatRegen: 2.5,
 		passiveEffect: "Passive: Gain a Barrier whenever you take significant Weapon Damage from enemy Heroes in a small time frame. [Cooldown 35s, Damage Threshold 250, Damage Window 4s, Barrier Duration 8s, Combat Barrier 300, Bullet Resist 18]",
@@ -6474,6 +6523,7 @@ const SHOP_ITEMS = {
 	bulletResilience: new Item({
 		name: "Bullet Resilience",
 		cost: 3200,
+		procStats: { bonusWeaponResistance: 0.15 },
 		category: "Vitality",
 		bonusOutOfCombatRegen: 5,
 		bonusWeaponResistance: 0.35,
@@ -6482,6 +6532,7 @@ const SHOP_ITEMS = {
 	counterspell: new Item({
 		name: "Counterspell",
 		cost: 3200,
+		procStats: { bonusSpiritPower: 20, bonusMovementSpeed: 1.75 },
 		category: "Vitality",
 		bonusMaxHealth: 50,
 		bonusSpiritPower: 5,
@@ -6491,6 +6542,7 @@ const SHOP_ITEMS = {
 	dispelMagic: new Item({
 		name: "Dispel Magic",
 		cost: 3200,
+		procStats: { bonusMovementSpeed: 2 },
 		category: "Vitality",
 		type: "Active",
 		bonusSpiritResistance: 0.1,
@@ -6500,6 +6552,7 @@ const SHOP_ITEMS = {
 	fortitude: new Item({
 		name: "Fortitude",
 		cost: 3200,
+		procStats: { bonusMovementSpeed: 1.5 },
 		category: "Vitality",
 		bonusMaxHealth: 375,
 		passiveEffect: "Passive: After not taking damage for a period, gain health regen. [Restore Delay 10, Heal Life Percent Out Of Combat 2.25] | Passive: When you are above 75% health, you have bonus Move Speed. [Bonus Move Speed 1.5m]",
@@ -6508,6 +6561,7 @@ const SHOP_ITEMS = {
 	furyTrance: new Item({
 		name: "Fury Trance",
 		cost: 3200,
+		procStats: { bonusFireRate: 0.32, bonusMovementSpeed: 1.5, bonusSpiritResistance: 0.4 },
 		category: "Vitality",
 		type: "Active",
 		bonusWeaponLifeSteal: 0.15,
@@ -6550,6 +6604,7 @@ const SHOP_ITEMS = {
 	metalSkin: new Item({
 		name: "Metal Skin",
 		cost: 3200,
+		procStats: { bonusMovementSpeed: -1.5 },
 		category: "Vitality",
 		type: "Active",
 		bonusWeaponResistance: 0.12,
@@ -6572,6 +6627,7 @@ const SHOP_ITEMS = {
 	spiritResilience: new Item({
 		name: "Spirit Resilience",
 		cost: 3200,
+		procStats: { bonusSpiritResistance: 0.15 },
 		category: "Vitality",
 		bonusOutOfCombatRegen: 3,
 		bonusSpiritResistance: 0.3,
@@ -6589,6 +6645,7 @@ const SHOP_ITEMS = {
 	veilWalker: new Item({
 		name: "Veil Walker",
 		cost: 3200,
+		procStats: { bonusMovementSpeed: 3.5 },
 		category: "Vitality",
 		bonusMaxHealth: 125,
 		bonusSpiritPower: 6,
@@ -6599,6 +6656,7 @@ const SHOP_ITEMS = {
 	warpStone: new Item({
 		name: "Warp Stone",
 		cost: 3200,
+		procStats: { bonusWeaponResistance: 0.3 },
 		category: "Vitality",
 		type: "Active",
 		passiveEffect: "Active: Teleport straight ahead, gaining Bullet Resist. [Cooldown 16s, Caster Buff Duration 6s, Ability Cast Range 11m, Bullet Resist 30]",
@@ -6619,6 +6677,7 @@ const SHOP_ITEMS = {
 	colossus: new Item({
 		name: "Colossus",
 		cost: 6400,
+		procStats: { bonusWeaponResistance: 0.35, bonusSpiritResistance: 0.35, bonusMeleeDamage: 0.3 },
 		category: "Vitality",
 		type: "Active",
 		bonusWeaponDamage: 0.15,
@@ -6631,6 +6690,7 @@ const SHOP_ITEMS = {
 	divineBarrier: new Item({
 		name: "Divine Barrier",
 		cost: 6400,
+		procStats: { bonusMovementSpeed: 2.75 },
 		category: "Vitality",
 		type: "Active",
 		bonusAbilityRange: 0.1,
@@ -6643,6 +6703,7 @@ const SHOP_ITEMS = {
 	divinersKevlar: new Item({
 		name: "Diviner's Kevlar",
 		cost: 6400,
+		procStats: { bonusSpiritPower: 40 },
 		category: "Vitality",
 		bonusAbilityDuration: 0.15,
 		passiveEffect: "Also: Ultimate Cooldown Reduction 10s | Passive: Upon casting an ultimate ability gain a Barrier and temporary Spirit Power. [Cooldown 40s, Buff Duration 20s, Combat Barrier 1000, Spirit Power 40]",
@@ -6651,6 +6712,7 @@ const SHOP_ITEMS = {
 	healingTempo: new Item({
 		name: "Healing Tempo",
 		cost: 6400,
+		procStats: { bonusFireRate: 0.35, bonusMovementSpeed: 1.25 },
 		category: "Vitality",
 		bonusSpiritResistance: 0.1,
 		bonusHealthRegen: 6,
@@ -6675,6 +6737,7 @@ const SHOP_ITEMS = {
 	infuser: new Item({
 		name: "Infuser",
 		cost: 6400,
+		procStats: { bonusSpiritPower: 30, bonusSpiritLifeSteal: 0.75 },
 		category: "Vitality",
 		type: "Active",
 		bonusSpiritLifeSteal: 0.15,
@@ -6769,6 +6832,7 @@ const SHOP_ITEMS = {
 	vampiricBurst: new Item({
 		name: "Vampiric Burst",
 		cost: 6400,
+		procStats: { bonusFireRate: 0.34 },
 		category: "Vitality",
 		type: "Active",
 		bonusWeaponLifeSteal: 0.15,
@@ -6796,29 +6860,26 @@ function isAbsorbed(key, build) {
 	return build.some(otherKey => SHOP_ITEMS[otherKey].buildsFrom.includes(key));
 }
 function buildBonuses(build, procs = {}) {
-	
 	const totals = { cost: 0, categorySouls: { Weapon:0, Spirit:0, Vitality:0 } };
 	const ADDED = [...PERCENT_BASED_BONUSES, ...FLAT_BONUSES];
 
 	for (const stat of ADDED) totals[stat] = 0;
 	for (const stat of MULTIPLIED_BONUSES) totals[stat] = 1;
-		
 
 	for (const key of build) {
 		if (isAbsorbed(key, build)) continue;
 		const item = SHOP_ITEMS[key];
-		const stacks = procs[key] ?? 0;
 		totals.cost += item.cost;
 		totals.categorySouls[item.category] += item.cost;
 		for (const stat of ADDED) totals[stat] += item[stat];
 		for (const stat of MULTIPLIED_BONUSES) totals[stat] *= (1 - item[stat]);
+		const stacks = procs[key] ?? 0;
 		for (const stat in item.procStats) {
 			if(MULTIPLIED_BONUSES.includes(stat))
 				totals[stat] *= (1 - item.procStats[stat] * stacks);
 			else
 				totals[stat] += item.procStats[stat] * stacks;
 		}
-		
 	}
 
 	for (const stat of MULTIPLIED_BONUSES) totals[stat] = (1 - totals[stat]);
