@@ -6795,27 +6795,37 @@ const SHOP_ITEMS = {
 function isAbsorbed(key, build) {
 	return build.some(otherKey => SHOP_ITEMS[otherKey].buildsFrom.includes(key));
 }
-function buildBonuses(build) {
+function buildBonuses(build, procs = {}) {
+	
 	const totals = { cost: 0, categorySouls: { Weapon:0, Spirit:0, Vitality:0 } };
 	const ADDED = [...PERCENT_BASED_BONUSES, ...FLAT_BONUSES];
 
 	for (const stat of ADDED) totals[stat] = 0;
 	for (const stat of MULTIPLIED_BONUSES) totals[stat] = 1;
+		
 
 	for (const key of build) {
 		if (isAbsorbed(key, build)) continue;
 		const item = SHOP_ITEMS[key];
+		const stacks = procs[key] ?? 0;
 		totals.cost += item.cost;
 		totals.categorySouls[item.category] += item.cost;
 		for (const stat of ADDED) totals[stat] += item[stat];
 		for (const stat of MULTIPLIED_BONUSES) totals[stat] *= (1 - item[stat]);
+		for (const stat in item.procStats) {
+			if(MULTIPLIED_BONUSES.includes(stat))
+				totals[stat] *= (1 - item.procStats[stat] * stacks);
+			else
+				totals[stat] += item.procStats[stat] * stacks;
+		}
+		
 	}
 
 	for (const stat of MULTIPLIED_BONUSES) totals[stat] = (1 - totals[stat]);
 	return totals;
 }
-function buildStats(hero, build) {
-	const b = buildBonuses(build);
+function buildStats(hero, build, procs = {}) {
+	const b = buildBonuses(build, procs);
 	const boons = soulsToBoons(b.cost);
 
 	
@@ -6838,6 +6848,8 @@ function buildStats(hero, build) {
 	stats.souls = b.cost;
 	
 	stats.hp = stats.hp * boostMultiplier(b.bonusBaseHealth + vitalityInvest) + b.bonusMaxHealth;
+	stats.moveSpeed += b.bonusMovementSpeed;
+	stats.sprintSpeed += b.bonusSprintSpeed;
 	stats.ammo = Math.ceil((stats.ammo + b.bonusAmmo) * boostMultiplier(b.bonusAmmoPercent));
 	stats.bulletResist = stackPercents(stats.bulletResist, b.bonusWeaponResistance);
 	stats.spiritResist = stackPercents(stats.spiritResist, b.bonusSpiritResistance);

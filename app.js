@@ -251,19 +251,33 @@ function update() {
 
     const base = buildStats(hero, []);
     const cur  = buildStats(hero, build);
-    
+    const procsMin = {};
+    const procsMax = {};
+    for (const key of build) {
+      procsMin[key] = 1;
+      procsMax[key] = SHOP_ITEMS[key].procMaxStacks;
+    }
+    const curProcMin = buildStats(hero, build, procsMin);
+    const curProcMax = buildStats(hero, build, procsMax);
 
     const keys = Object.keys(STAT_DISPLAY);
+    const procByItem = {};
+    for (const key of build) {
+        procByItem[key] = buildStats(hero, build, {[key]: SHOP_ITEMS[key].procMaxStacks});
+    }
     const rows = keys.map((k, i) => {
         const group = STAT_DISPLAY[k].group;
         const prevGroup = STAT_DISPLAY[keys[i -1]]?.group;
+        const procCell = curProcMin[k] === curProcMax[k]
+          ? formatStat(k, curProcMin[k])
+          : `${formatStat(k, curProcMin[k])} - ${formatStat(k, curProcMax[k])}`;
         const header = group !== prevGroup
-            ? `<tr><th colspan="4" class="group-header">${group}</th></tr>`
+            ? `<tr><th colspan="5" class="group-header">${group}</th></tr>`
         : "";
-      return header + `<tr><td>${STAT_DISPLAY[k].label}</td><td>${formatStat(k, base[k])}</td><td>${formatStat(k, cur[k])}</td><td>${formatStat(k, cur[k] - base[k])}</td></tr>`;
+      return header + `<tr><td>${STAT_DISPLAY[k].label}</td><td>${formatStat(k, base[k])}</td><td>${formatStat(k, cur[k])}</td><td>${formatStat(k, cur[k] - base[k])}</td><td>${procCell}</td></tr>`;
     });
 
-    const b = buildBonuses(build);
+    const b = buildBonuses(build)
     const investRows = INVEST_SHOPS.map(shop => {
     const souls = b.categorySouls[shop.cat];
     const bonus =  findShopInvestmentBonus(souls,shop.table);
@@ -275,7 +289,7 @@ function update() {
         return `<tr><td>${shop.cat}</td><td>${souls}</td><td>${shown} ${shop.label}</td><td>${next}</td></tr>`;
     });
         document.querySelector("#stats").innerHTML =
-        "<tr><th>Stat</th><th>Base</th><th>Build</th><th>Change</th></tr>" + rows.join("");
+        "<tr><th>Stat</th><th>Base</th><th>Build</th><th>Change</th><th>Proc'd</th></tr>" + rows.join("");
         
         document.querySelector("#invest").innerHTML = 
         "<tr><th>Shop</th><th>Souls</th><th>Bonus</th><th>Next</th></tr>" + investRows.join("") +
