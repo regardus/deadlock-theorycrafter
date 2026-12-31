@@ -82,17 +82,31 @@ function itemSearchText(key) {
     .map(k => STAT_LABELS[k] ?? k);
   return [item.name, ...(ITEM_KEYWORDS[key] ?? []), ...stats, item.passiveEffect ?? ""].join(" ").toLowerCase();
 }
-function showItemPreview(key) {
+function positionPreview(e) {
+    let left = e.clientX + 15;
+    let top = e.clientY + 15;
+    if (top + previewWindow.offsetHeight > window.innerHeight) {
+      top = e.clientY - previewWindow.offsetHeight - 15;
+    }
+    if (left + previewWindow.offsetWidth > window.innerWidth) {
+      left = e.clientX - previewWindow.offsetWidth - 15;
+    }
+    previewWindow.style.left = left + "px";
+    previewWindow.style.top = top + "px";
+}
+function showItemPreview(key, remove = false) {
   const hero = roster[heroSelect.value];
   if (!hero) return;
   const build = userBuild;
-  const previewData = previewItemStats(hero, build, key);
+  const previewData = remove ? previewItemRemoval(hero, build, key) : previewItemStats(hero, build, key);
   const previewText = Object.keys(previewData)
     .map(k => `${STAT_DISPLAY[k].label}: ${formatStat(k, previewData[k])}`);
   const hoverItemText = itemTooltip(key).replaceAll("\n", "<br>");
-  previewWindow.innerHTML = `<strong>${SHOP_ITEMS[key].name}</strong><br>${hoverItemText}<hr>` + previewText.join("<br>");
+  const actionText = remove ? "(if removed)" : "(if added)";
+  previewWindow.innerHTML = `<strong>${SHOP_ITEMS[key].name}</strong> ${actionText}<br>${hoverItemText}<hr>` + previewText.join("<br>");
   previewWindow.style.display = "block";
 }
+
 const shopBox = document.querySelector("#shop");
 const shopTiles = [];   
 
@@ -116,18 +130,7 @@ for (const cat of ITEM_CATEGORIES) {
             img.addEventListener("click", () => addItem(key));
             img.addEventListener("mouseenter", () => showItemPreview(key));
             img.addEventListener("mouseleave", () => previewWindow.style.display = "none");
-            img.addEventListener("mousemove", (e) => {
-                let left = e.clientX + 15;
-                let top = e.clientY + 15;
-                if (top + previewWindow.offsetHeight > window.innerHeight) {
-                  top = e.clientY - previewWindow.offsetHeight - 15;
-                }
-                if (left + previewWindow.offsetWidth > window.innerWidth) {
-                  left = e.clientX - previewWindow.offsetWidth - 15;
-                }
-                previewWindow.style.left = left + "px";
-                previewWindow.style.top = top + "px";
-            });
+            img.addEventListener("mousemove", positionPreview);
             row.appendChild(img);
         }
         shopBox.appendChild(row);
@@ -177,10 +180,16 @@ function renderBuild() {
     itemName.textContent = SHOP_ITEMS[key].name;
     const img = document.createElement("img");
     img.src = ITEM_IMAGE_ROOT + ITEM_IMAGES[key];
-    itemTile.addEventListener("click", () => removeItem(key));
     itemTile.appendChild(itemName);
     itemTile.appendChild(img);
     itemsBox.appendChild(itemTile);
+    itemTile.addEventListener("mousemove", positionPreview);
+    itemTile.addEventListener("mouseenter", () => showItemPreview(key, true));
+    itemTile.addEventListener("mouseleave", () => previewWindow.style.display = "none");
+    itemTile.addEventListener("click", () => {
+      previewWindow.style.display = "none";
+      removeItem(key);
+    });
   }
 }
 function addItem(key) {
@@ -235,6 +244,22 @@ function itemTooltip(key) {
 
   return [item.passiveEffect, stats].filter(Boolean).join("\n\n");
 }
+function compareStats(statsBefore, statsAfter) {
+  const statDiff = {};
+  for (const stat in statsAfter) {
+      const change = round2(statsAfter[stat] - statsBefore[stat]);
+      if (change !== 0) {
+          statDiff[stat] = change;
+      }
+  }
+  return statDiff;
+}
+function previewItemRemoval(hero, currentBuild, itemKey) {
+  const statsBefore = buildStats(hero, currentBuild);
+  const statsAfter = buildStats(hero, currentBuild.filter(k => k !== itemKey));
+  return compareStats(statsBefore, statsAfter); 
+}
+//-----------------------------------------------------------------------------------
 function previewItemStats(hero, currentBuild, itemKey) {
     //Guard Clause: if the item is already in the current build, return an empty object.
     if (currentBuild.includes(itemKey)) {
@@ -243,15 +268,9 @@ function previewItemStats(hero, currentBuild, itemKey) {
     //-----------------------------------------------------------------------------------
     const statsBefore = buildStats(hero, currentBuild);
     const statsAfter = buildStats(hero, [...currentBuild, itemKey]);
-    const statChanges = {};
-    for (const stat in statsAfter) {
-        const change = round2(statsAfter[stat] - statsBefore[stat]);
-        if (change !== 0) {
-            statChanges[stat] = change;
-        }
-    }
-    return statChanges;
+    return compareStats(statsBefore, statsAfter);
 }
+//-----------------------------------------------------------------------------------
 function update() {
     const hero = roster[heroSelect.value];  
     if (!hero) return;     
