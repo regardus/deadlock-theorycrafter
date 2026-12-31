@@ -117,8 +117,16 @@ for (const cat of ITEM_CATEGORIES) {
             img.addEventListener("mouseenter", () => showItemPreview(key));
             img.addEventListener("mouseleave", () => previewWindow.style.display = "none");
             img.addEventListener("mousemove", (e) => {
-                previewWindow.style.left = e.clientX + 15 + "px";
-                previewWindow.style.top = e.clientY + 15 + "px";
+                let left = e.clientX + 15;
+                let top = e.clientY + 15;
+                if (top + previewWindow.offsetHeight > window.innerHeight) {
+                  top = e.clientY - previewWindow.offsetHeight - 15;
+                }
+                if (left + previewWindow.offsetWidth > window.innerWidth) {
+                  left = e.clientX - previewWindow.offsetWidth - 15;
+                }
+                previewWindow.style.left = left + "px";
+                previewWindow.style.top = top + "px";
             });
             row.appendChild(img);
         }
