@@ -298,10 +298,14 @@ function update() {
         const procCell = curProcMin[k] === curProcMax[k]
           ? formatStat(k, curProcMin[k])
           : `${formatStat(k, curProcMin[k])} - ${formatStat(k, curProcMax[k])}`;
+        const sources = build
+        .filter(key => procByItem[key][k] !== cur[k])
+        .map(key => `<span class="proc-${SHOP_ITEMS[key].category.toLowerCase()}">${SHOP_ITEMS[key].name}</span>`)
+        .join(", ");
         const header = group !== prevGroup
             ? `<tr><th colspan="5" class="group-header">${group}</th></tr>`
         : "";
-      return header + `<tr><td>${STAT_DISPLAY[k].label}</td><td>${formatStat(k, base[k])}</td><td>${formatStat(k, cur[k])}</td><td>${formatStat(k, cur[k] - base[k])}</td><td>${procCell}</td></tr>`;
+      return header + `<tr><td>${STAT_DISPLAY[k].label}</td><td>${formatStat(k, base[k])}</td><td>${formatStat(k, cur[k])}</td><td>${formatStat(k, cur[k] - base[k])}</td><td>${procCell}${sources ? "<br>" + sources : ""}</td></tr>`;
     });
 
     const b = buildBonuses(build)
